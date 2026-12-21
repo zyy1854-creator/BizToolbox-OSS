@@ -1,0 +1,8 @@
+{
+  "completed": true,
+  "duration_24h": false,
+  "warmup_anomalies": 0,
+  "steady_anomalies": 0,
+  "scheduled_requests": 180,
+  "scheduled_jobs": 9
+}

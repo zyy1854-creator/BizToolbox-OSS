@@ -1,0 +1,12 @@
+{
+  "id": "password-generator",
+  "name": "密码生成",
+  "category": "文本与编码",
+  "description": "用安全随机数生成 8 至 64 位密码，至少包含每组所选字符。",
+  "aliases": ["随机", "密码", "password"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "image-to-pdf",
+  "name": "图片转 PDF",
+  "category": "文档",
+  "description": "排列多张图片，合并为一份 PDF 文档。",
+  "aliases": ["照片", "jpg", "png", "合并", "图片转pdf"],
+  "capabilities": ["image-pdf"],
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

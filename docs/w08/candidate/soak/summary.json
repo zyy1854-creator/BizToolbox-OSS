@@ -1,0 +1,52 @@
+{
+  "profile": "mixed",
+  "checked_tools": {
+    "image-to-pdf": 14,
+    "word-to-pdf": 4,
+    "pdf-to-word": 2
+  },
+  "tools_under_100": [
+    "image-to-pdf",
+    "word-to-pdf",
+    "pdf-to-word"
+  ],
+  "sample_hashes": {
+    "i": "e92b0a409a3997f2bec9abd7af68ae397bd330d20a7d4c5131726a24f2d30efb",
+    "o": "edf51c0a65970d3b36eda0e36ed62c57f4806f0123edae17136a6f60adbe8dd6",
+    "s": "2843c3c6a0f2dd6ee17ad392f92060cd1f6e5e1600e79340271a4a5aa04278a3"
+  },
+  "host": {
+    "samples": 28,
+    "span_s": 144.7,
+    "host_cpu_pct": 2.35,
+    "peak": {
+      "queued": 1,
+      "running": 1,
+      "failed": 0,
+      "retried": 0,
+      "bad_outputs": 0,
+      "overdue_purge": 0,
+      "connections": 8,
+      "oldest_wait_s": 1,
+      "bytes": 551665664,
+      "restarts": 0,
+      "oom": 0,
+      "memory_pct": 8.71
+    },
+    "memory_delta_bytes": 34369536,
+    "min_free_bytes": 1008988647424,
+    "queue_delta": 0,
+    "alerts": []
+  },
+  "alerts": [],
+  "steady_seconds": 100,
+  "steady_requests": 200,
+  "request_errors": 0,
+  "steady_jobs": 20,
+  "checked_deleted": 20,
+  "renewals": 15,
+  "worst_window_api_p95_ms": 5.58,
+  "jobs_under_100": true,
+  "under_24h": true,
+  "windows_under_100_requests": 5
+}

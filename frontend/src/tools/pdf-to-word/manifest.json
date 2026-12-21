@@ -1,0 +1,12 @@
+{
+  "id": "pdf-to-word",
+  "name": "PDF 转 Word",
+  "category": "文档",
+  "description": "提取可编辑文字、表格与插图，最多 50 页。扫描件可启用本地 OCR，最多 10 页。",
+  "aliases": ["docx", "识别", "OCR"],
+  "icon": "document",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

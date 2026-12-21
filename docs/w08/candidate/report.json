@@ -1,0 +1,77 @@
+{
+  "file_entries": 29729,
+  "inventory": {
+    "api": {
+      "expected_pin_count": 37,
+      "installed": 105,
+      "no_license_filename": [],
+      "outside_selected_lock": [
+        "pip"
+      ],
+      "python_pin_mismatches": [],
+      "unmatched_or_unspecified": 6
+    },
+    "postgres": {
+      "installed": 155,
+      "unmatched_or_unspecified": 25
+    },
+    "web": {
+      "empty_notices": [],
+      "installed": 151,
+      "missing_direct_notices": [],
+      "notice_count": 16,
+      "notice_lock_mismatch": [],
+      "unmatched_or_unspecified": 9
+    },
+    "worker": {
+      "expected_pin_count": 58,
+      "installed": 243,
+      "no_license_filename": [],
+      "outside_selected_lock": [
+        "pip"
+      ],
+      "python_pin_mismatches": [],
+      "unmatched_or_unspecified": 144
+    }
+  },
+  "layer_blobs": 48,
+  "manifest_sha256": "c94bf2c321732be3991e008e1a65c73c7f989bf4d34fd7e14f42fdf6cf44023d",
+  "onnx_in_layers": [
+    "usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx",
+    "usr/local/lib/python3.12/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx",
+    "usr/local/lib/python3.12/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx"
+  ],
+  "services": {
+    "api": {
+      "additional_layers": 14,
+      "base": "python",
+      "image": "sha256:658abca126fb59e3824c8aa1980dc3c494651be7f283245ad200cb25c6b232ba"
+    },
+    "maintenance": {
+      "additional_layers": 14,
+      "base": "python",
+      "image": "sha256:658abca126fb59e3824c8aa1980dc3c494651be7f283245ad200cb25c6b232ba"
+    },
+    "migrate": {
+      "additional_layers": 14,
+      "base": "python",
+      "image": "sha256:658abca126fb59e3824c8aa1980dc3c494651be7f283245ad200cb25c6b232ba"
+    },
+    "postgres": {
+      "additional_layers": 0,
+      "base": "postgres",
+      "image": "sha256:99c20cb9919daff453336666d3f23204fbb32796d3a2d7f8dccb8aa92c8f8b52"
+    },
+    "web": {
+      "additional_layers": 2,
+      "base": "nginx",
+      "image": "sha256:66f724ec7ccdd6873949b73601a0bd73f95fe9582290572fb618ad50fd920687"
+    },
+    "worker": {
+      "additional_layers": 14,
+      "base": "python",
+      "image": "sha256:f5a19223cce2549e6145e5b16a7ce7e0d3aa5444b93e62daf0b6b7ba67cba3d9"
+    }
+  },
+  "test_secret_count": 3
+}

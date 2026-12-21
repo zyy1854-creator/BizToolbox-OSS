@@ -1,0 +1,17 @@
+# Lab override only. Pre-create this limited cgroup v2 parent on the lab host.
+x-lab: &lab
+  cgroup_parent: /bizoss-w04
+  restart: "no"
+services:
+  postgres: *lab
+  migrate: *lab
+  maintenance: *lab
+  web: *lab
+  api:
+    <<: *lab
+    command: ["python", "-m", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "${LAB_API:-1}", "--no-access-log"]
+  worker:
+    <<: *lab
+    environment:
+      BIZ_WORKER_SLOTS: "${LAB_SLOTS:-1}"
+    scale: ${LAB_SLOTS:-1}

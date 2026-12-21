@@ -1,0 +1,12 @@
+{
+  "id": "character-count",
+  "name": "字数统计",
+  "category": "文本与编码",
+  "description": "按 Unicode 码点统计，包含空白、换行与表情。",
+  "aliases": ["字数", "字符数"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

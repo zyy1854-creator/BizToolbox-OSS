@@ -1,0 +1,816 @@
+{
+  "web_notices_sha256": "7bea89e2f694d3673fc5d1bae258cd6aa79f39d89191a0a8e7613f2cb4ebd917",
+  "vite_entries": 16,
+  "missing_root_files": [
+    "node_modules/@esbuild/linux-x64",
+    "node_modules/@esbuild/win32-x64",
+    "node_modules/dingtalk-jsapi",
+    "node_modules/lodash-unified"
+  ],
+  "packages": {
+    "node_modules/@babel/helper-string-parser": {
+      "name": "@babel/helper-string-parser",
+      "version": "7.29.20",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.20.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      }
+    },
+    "node_modules/@babel/helper-validator-identifier": {
+      "name": "@babel/helper-validator-identifier",
+      "version": "7.29.20",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      }
+    },
+    "node_modules/@babel/parser": {
+      "name": "@babel/parser",
+      "version": "7.29.20",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@babel/parser/-/parser-7.29.20.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "2e97627cb278aa7556fb9e8817368302301a595b6c7582512b8d74c57b773652"
+      }
+    },
+    "node_modules/@babel/types": {
+      "name": "@babel/types",
+      "version": "7.29.20",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@babel/types/-/types-7.29.20.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      }
+    },
+    "node_modules/@ctrl/tinycolor": {
+      "name": "@ctrl/tinycolor",
+      "version": "4.3.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@ctrl/tinycolor/-/tinycolor-4.3.2.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "40623170cffa92890b9a2decc5456de6bba6d4f75a7a7b7abc60cc9fdaf78b65"
+      }
+    },
+    "node_modules/@element-plus/icons-vue": {
+      "name": "@element-plus/icons-vue",
+      "version": "2.3.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@element-plus/icons-vue/-/icons-vue-2.3.2.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "5db4ebb3abd8353774ae148723ccc14087d6dab99473f77a7b799b55defd8dfe"
+      }
+    },
+    "node_modules/@esbuild/linux-x64": {
+      "name": "@esbuild/linux-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.28.2.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {}
+    },
+    "node_modules/@esbuild/win32-x64": {
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {}
+    },
+    "node_modules/@floating-ui/core": {
+      "name": "@floating-ui/core",
+      "version": "1.8.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@floating-ui/core/-/core-1.8.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
+      }
+    },
+    "node_modules/@floating-ui/dom": {
+      "name": "@floating-ui/dom",
+      "version": "1.8.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.8.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
+      }
+    },
+    "node_modules/@floating-ui/utils": {
+      "name": "@floating-ui/utils",
+      "version": "0.2.12",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.12.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
+      }
+    },
+    "node_modules/@jridgewell/sourcemap-codec": {
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
+      }
+    },
+    "node_modules/@popperjs/core": {
+      "name": "@sxzz/popperjs-es",
+      "version": "2.11.8",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@sxzz/popperjs-es/-/popperjs-es-2.11.8.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "bf67e2c9b7974543bb18ced3a0b37f53729aaff953b442dd89a3adaf90fd93e8"
+      }
+    },
+    "node_modules/@rolldown/pluginutils": {
+      "name": "@rolldown/pluginutils",
+      "version": "1.1.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.1.2.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "e1919b3b98b8bf6c1b99fcc60a0ed46027c97ac947432e1278446c9606f50161"
+      }
+    },
+    "node_modules/@rollup/rollup-linux-x64-gnu": {
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.71.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.71.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      }
+    },
+    "node_modules/@rollup/rollup-linux-x64-musl": {
+      "name": "@rollup/rollup-linux-x64-musl",
+      "version": "4.71.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.71.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      }
+    },
+    "node_modules/@rollup/rollup-win32-x64-gnu": {
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.71.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.71.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      }
+    },
+    "node_modules/@rollup/rollup-win32-x64-msvc": {
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.71.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.71.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      }
+    },
+    "node_modules/@types/estree": {
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@types/estree/-/estree-1.0.11.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      }
+    },
+    "node_modules/@types/lodash": {
+      "name": "@types/lodash",
+      "version": "4.17.28",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@types/lodash/-/lodash-4.17.28.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      }
+    },
+    "node_modules/@types/lodash-es": {
+      "name": "@types/lodash-es",
+      "version": "4.17.12",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@types/lodash-es/-/lodash-es-4.17.12.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      }
+    },
+    "node_modules/@types/web-bluetooth": {
+      "name": "@types/web-bluetooth",
+      "version": "0.0.21",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@types/web-bluetooth/-/web-bluetooth-0.0.21.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      }
+    },
+    "node_modules/@vitejs/plugin-vue": {
+      "name": "@vitejs/plugin-vue",
+      "version": "6.1.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vitejs/plugin-vue/-/plugin-vue-6.1.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "29b68325fe026047d13e187b44c33b2acacf7dc647dec4583702e59f235e13b5"
+      }
+    },
+    "node_modules/@vue/compiler-core": {
+      "name": "@vue/compiler-core",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/compiler-core/-/compiler-core-3.5.47.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vue/compiler-dom": {
+      "name": "@vue/compiler-dom",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/compiler-dom/-/compiler-dom-3.5.47.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vue/compiler-sfc": {
+      "name": "@vue/compiler-sfc",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/compiler-sfc/-/compiler-sfc-3.5.47.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vue/compiler-ssr": {
+      "name": "@vue/compiler-ssr",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/compiler-ssr/-/compiler-ssr-3.5.47.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vue/devtools-api": {
+      "name": "@vue/devtools-api",
+      "version": "7.7.10",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/devtools-api/-/devtools-api-7.7.10.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "d0ac09e8df2b54625ea1606dfae75d5b6af1cbc5d28a17eca1350be9c367175c"
+      }
+    },
+    "node_modules/@vue/devtools-kit": {
+      "name": "@vue/devtools-kit",
+      "version": "7.7.10",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/devtools-kit/-/devtools-kit-7.7.10.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "d0ac09e8df2b54625ea1606dfae75d5b6af1cbc5d28a17eca1350be9c367175c"
+      }
+    },
+    "node_modules/@vue/devtools-shared": {
+      "name": "@vue/devtools-shared",
+      "version": "7.7.10",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/devtools-shared/-/devtools-shared-7.7.10.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "d0ac09e8df2b54625ea1606dfae75d5b6af1cbc5d28a17eca1350be9c367175c"
+      }
+    },
+    "node_modules/@vue/reactivity": {
+      "name": "@vue/reactivity",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/reactivity/-/reactivity-3.5.47.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vue/runtime-core": {
+      "name": "@vue/runtime-core",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/runtime-core/-/runtime-core-3.5.47.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vue/runtime-dom": {
+      "name": "@vue/runtime-dom",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/runtime-dom/-/runtime-dom-3.5.47.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vue/server-renderer": {
+      "name": "@vue/server-renderer",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/server-renderer/-/server-renderer-3.5.47.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vue/shared": {
+      "name": "@vue/shared",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vue/shared/-/shared-3.5.47.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/@vueuse/core": {
+      "name": "@vueuse/core",
+      "version": "15.0.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vueuse/core/-/core-15.0.0.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "0f844b1160603552a01662ac2999c14e5fb4df487e65619b9ed4406e43eb3c0b"
+      }
+    },
+    "node_modules/@vueuse/metadata": {
+      "name": "@vueuse/metadata",
+      "version": "15.0.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vueuse/metadata/-/metadata-15.0.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "0f844b1160603552a01662ac2999c14e5fb4df487e65619b9ed4406e43eb3c0b"
+      }
+    },
+    "node_modules/@vueuse/shared": {
+      "name": "@vueuse/shared",
+      "version": "15.0.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/@vueuse/shared/-/shared-15.0.0.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "0f844b1160603552a01662ac2999c14e5fb4df487e65619b9ed4406e43eb3c0b"
+      }
+    },
+    "node_modules/ajv": {
+      "name": "ajv",
+      "version": "8.20.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "a05350a88e318e4f5f2c2a1ff1e2e88daa4dd38e6e78b71cccae422bdc762cc3"
+      }
+    },
+    "node_modules/async-validator": {
+      "name": "async-validator",
+      "version": "4.2.5",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/async-validator/-/async-validator-4.2.5.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "5d0427088e37071c4b942de990f6365d5c2d195f3e957ce925322d184784e2eb"
+      }
+    },
+    "node_modules/birpc": {
+      "name": "birpc",
+      "version": "2.9.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/birpc/-/birpc-2.9.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "67cd5e903c1f908edfa27c25606fa806ce629d9a8ddb7d83019d9fd1f83f7fde"
+      }
+    },
+    "node_modules/copy-anything": {
+      "name": "copy-anything",
+      "version": "4.1.5",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/copy-anything/-/copy-anything-4.1.5.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "91d090a8e06fd0f8b599f7bd5bc9e3d97896548037ef43ee1926c6109b7cd342"
+      }
+    },
+    "node_modules/csstype": {
+      "name": "csstype",
+      "version": "3.2.4",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e"
+      }
+    },
+    "node_modules/dayjs": {
+      "name": "dayjs",
+      "version": "1.11.23",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/dayjs/-/dayjs-1.11.23.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "5faab7526d055651be3aab769d58897be6bd91f3d39d137f25f12dba1b31d5dc"
+      }
+    },
+    "node_modules/dingtalk-jsapi": {
+      "name": "dingtalk-jsapi",
+      "version": "3.2.9",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/dingtalk-jsapi/-/dingtalk-jsapi-3.2.9.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {}
+    },
+    "node_modules/element-plus": {
+      "name": "element-plus",
+      "version": "2.14.9",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/element-plus/-/element-plus-2.14.9.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "0790118bb4d66681db1d63181f72ef68e632d632f6db0373ef87cf328561af27"
+      }
+    },
+    "node_modules/entities": {
+      "name": "entities",
+      "version": "7.0.1",
+      "license": "BSD-2-Clause",
+      "tarball": "https://registry.npmjs.org/entities/-/entities-7.0.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164"
+      }
+    },
+    "node_modules/esbuild": {
+      "name": "esbuild",
+      "version": "0.28.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/esbuild/-/esbuild-0.28.2.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
+      }
+    },
+    "node_modules/estree-walker": {
+      "name": "estree-walker",
+      "version": "2.0.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/estree-walker/-/estree-walker-2.0.2.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "8a6dcbabe7179f9c8489c08a7d874d0f1e093ae7449e03756ccf87cb9d0e296e"
+      }
+    },
+    "node_modules/fast-deep-equal": {
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+      }
+    },
+    "node_modules/fast-uri": {
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "license": "BSD-3-Clause",
+      "tarball": "https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "b010b0dfdfdb23d7396e03b82cd4621fc9bb8f95d6b0aea70b9c24e12074c786"
+      }
+    },
+    "node_modules/fdir": {
+      "name": "fdir",
+      "version": "6.5.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "9a39f2aadab11a3697edd668ff2d8ad885b649737b7ab4d3bf12b34e5ada0c86"
+      }
+    },
+    "node_modules/hookable": {
+      "name": "hookable",
+      "version": "5.5.3",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/hookable/-/hookable-5.5.3.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "3555f8c47cbff86d199d5a5033afd5ef9560e0095927296af670a886b8b1988d"
+      }
+    },
+    "node_modules/json-schema-traverse": {
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+      }
+    },
+    "node_modules/jsqr": {
+      "name": "jsqr",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "tarball": "https://registry.npmjs.org/jsqr/-/jsqr-1.4.0.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+      }
+    },
+    "node_modules/lodash": {
+      "name": "lodash",
+      "version": "4.18.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc"
+      }
+    },
+    "node_modules/lodash-es": {
+      "name": "lodash-es",
+      "version": "4.18.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/lodash-es/-/lodash-es-4.18.1.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc"
+      }
+    },
+    "node_modules/lodash-unified": {
+      "name": "lodash-unified",
+      "version": "1.0.3",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/lodash-unified/-/lodash-unified-1.0.3.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {}
+    },
+    "node_modules/magic-string": {
+      "name": "magic-string",
+      "version": "0.30.21",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
+      }
+    },
+    "node_modules/memoize-one": {
+      "name": "memoize-one",
+      "version": "6.0.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/memoize-one/-/memoize-one-6.0.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "b1c501095de70182748cb8e8d97ac5577701a4ef3b755ba30d59fd87b24bdb0f"
+      }
+    },
+    "node_modules/mitt": {
+      "name": "mitt",
+      "version": "3.0.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+      }
+    },
+    "node_modules/nanoid": {
+      "name": "nanoid",
+      "version": "3.3.20",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "da4db1480d9beea3483a2eda5c53b22238d0827d57da162b48f122e04d2d9987"
+      }
+    },
+    "node_modules/normalize-wheel-es": {
+      "name": "normalize-wheel-es",
+      "version": "1.2.0",
+      "license": "BSD-3-Clause",
+      "tarball": "https://registry.npmjs.org/normalize-wheel-es/-/normalize-wheel-es-1.2.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "658d037c5c078a24c27ab1e0f37050d407ad6628be94886a4e48f3e761f47f7d"
+      }
+    },
+    "node_modules/perfect-debounce": {
+      "name": "perfect-debounce",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/perfect-debounce/-/perfect-debounce-1.0.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "46231df5a7733c3f52f11b71f3df61813007745b62b09031acfb45fb42d75082"
+      }
+    },
+    "node_modules/picocolors": {
+      "name": "picocolors",
+      "version": "1.1.1",
+      "license": "ISC",
+      "tarball": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750"
+      }
+    },
+    "node_modules/picomatch": {
+      "name": "picomatch",
+      "version": "4.0.7",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "d0cd141b0c322fded5dfad1d4645bb2fedfc05b7321fe1009469638190d59ef9"
+      }
+    },
+    "node_modules/pinia": {
+      "name": "pinia",
+      "version": "3.0.4",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/pinia/-/pinia-3.0.4.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "91a2845c4db44e7497b514b98634a674c737986ad0db81599307cf733bf850b2"
+      }
+    },
+    "node_modules/playwright-core": {
+      "name": "playwright-core",
+      "version": "1.61.1",
+      "license": "Apache-2.0",
+      "tarball": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.61.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+        "NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d",
+        "ThirdPartyNotices.txt": "a549d329bad8806fe279f0ecae0fc0270dec7e7c2dc8ec10f90e394f7c32b144"
+      }
+    },
+    "node_modules/postcss": {
+      "name": "postcss",
+      "version": "8.5.35",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/postcss/-/postcss-8.5.35.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "5be1f3465bba68a626777f984878814aaf35e7ef8e9fd314d469bcf887050fb8"
+      }
+    },
+    "node_modules/promise-polyfill": {
+      "name": "promise-polyfill",
+      "version": "7.1.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/promise-polyfill/-/promise-polyfill-7.1.2.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "453a712c58161b74efa998578aaf10fd7ad8204120730de38ca04d7f47f3ea46"
+      }
+    },
+    "node_modules/require-from-string": {
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "license": "6ee0feb1f6ef996ff5a68600f8cf98909cf412d39ef3cdceaefd87d636fa1b7f"
+      }
+    },
+    "node_modules/rfdc": {
+      "name": "rfdc",
+      "version": "1.4.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "1ce941682a96c7b898ecd125d0f2e22319758ea6f3adbf498a65d649b0f3f7dd"
+      }
+    },
+    "node_modules/rollup": {
+      "name": "rollup",
+      "version": "4.71.1",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/rollup/-/rollup-4.71.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      }
+    },
+    "node_modules/source-map-js": {
+      "name": "source-map-js",
+      "version": "1.3.0",
+      "license": "BSD-3-Clause",
+      "tarball": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd"
+      }
+    },
+    "node_modules/speakingurl": {
+      "name": "speakingurl",
+      "version": "14.0.1",
+      "license": "BSD-3-Clause",
+      "tarball": "https://registry.npmjs.org/speakingurl/-/speakingurl-14.0.1.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "4cf85d9fa395446ce467f60711fe8154a374bd6c86e3fd44b847bcadec86fe33"
+      }
+    },
+    "node_modules/superjson": {
+      "name": "superjson",
+      "version": "2.2.7",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/superjson/-/superjson-2.2.7.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "d6b3a220bde9bf72fd0f9aecf71cd48c43ddc652abea727fc98a9b21a9534bb9"
+      }
+    },
+    "node_modules/tinyglobby": {
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "22c68811e174cbbfb3813d4135918df4f540959c14d872e601d9abe83d3cde8f"
+      }
+    },
+    "node_modules/uqr": {
+      "name": "uqr",
+      "version": "0.1.3",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/uqr/-/uqr-0.1.3.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "b39d50e24727f341a0ebdb2ab040c57efaf4076a8ad5b1d0c8c45beb975b4571"
+      }
+    },
+    "node_modules/vite": {
+      "name": "vite",
+      "version": "7.3.8",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/vite/-/vite-7.3.8.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE.md": "a77a1c089806b39ad339535bdf3677f636c91d96693e8ad7b11fe733f650ea64"
+      }
+    },
+    "node_modules/vue": {
+      "name": "vue",
+      "version": "3.5.47",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/vue/-/vue-3.5.47.tgz",
+      "vite_notice": true,
+      "root_files_sha256": {
+        "LICENSE": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+      }
+    },
+    "node_modules/vue-component-type-helpers": {
+      "name": "vue-component-type-helpers",
+      "version": "3.4.3",
+      "license": "MIT",
+      "tarball": "https://registry.npmjs.org/vue-component-type-helpers/-/vue-component-type-helpers-3.4.3.tgz",
+      "vite_notice": false,
+      "root_files_sha256": {
+        "LICENSE": "ac07310d94980d9819cf2c28b3a2f63d11db283f48f02f67208b549f44860ac0"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "phase": "after",
+  "utc": 1797754052.2882903,
+  "ok": true,
+  "engine": "29.1.3",
+  "compose": "2.40.3+ds1-0ubuntu1~24.04.1",
+  "kernel": "6.18.33.2-microsoft-standard-WSL2",
+  "cpus": 12,
+  "memory_bytes": 16631078912,
+  "disk_available": 1008988295168,
+  "cgroup": "2",
+  "manifest": "c94bf2c321732be3991e008e1a65c73c7f989bf4d34fd7e14f42fdf6cf44023d",
+  "images": {
+    "api": "sha256:658abca126fb59e3824c8aa1980dc3c494651be7f283245ad200cb25c6b232ba",
+    "maintenance": "sha256:658abca126fb59e3824c8aa1980dc3c494651be7f283245ad200cb25c6b232ba",
+    "migrate": "sha256:658abca126fb59e3824c8aa1980dc3c494651be7f283245ad200cb25c6b232ba",
+    "postgres": "sha256:99c20cb9919daff453336666d3f23204fbb32796d3a2d7f8dccb8aa92c8f8b52",
+    "web": "sha256:66f724ec7ccdd6873949b73601a0bd73f95fe9582290572fb618ad50fd920687",
+    "worker": "sha256:f5a19223cce2549e6145e5b16a7ce7e0d3aa5444b93e62daf0b6b7ba67cba3d9"
+  },
+  "web_notices": "7bea89e2f694d3673fc5d1bae258cd6aa79f39d89191a0a8e7613f2cb4ebd917",
+  "offline": true,
+  "anonymous_admin_denied": true
+}

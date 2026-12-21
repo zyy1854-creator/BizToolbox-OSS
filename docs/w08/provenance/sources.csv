@@ -1,0 +1,16 @@
+file,sha256,bytes,source
+gcc-4.8.5-44.el7.src.rpm,642c4085f6af9565e39583e54a9d7a5d9e6b93dd8c8e9474aec8a892d6c7aa36,79314655,https://vault.centos.org/7.9.2009/os/Source/SPackages/gcc-4.8.5-44.el7.src.rpm
+gcc-libraries-8.3.1-2.1.1.el7.src.rpm,cf2a1d2c2e5a56eb2e495c2638e64769b73db07555e1f7ce34cbd9feff6891f5,137336608,https://vault.centos.org/7.9.2009/os/Source/SPackages/gcc-libraries-8.3.1-2.1.1.el7.src.rpm
+libXau-1.0.9-3.el8.src.rpm,f9e5775417473caa6b5699171eec64253ef90473f36f0efe81d020b52a5de49a,340502,https://repo.almalinux.org/vault/8.10/AppStream/Source/Packages/libXau-1.0.9-3.el8.src.rpm
+libXau-1.0.9-3.el8.x86_64.rpm,09c85c9941434b51302e2818d1739931219342e21a62803ca2a221ac4be0caec,37880,https://repo.almalinux.org/almalinux/8/AppStream/x86_64/os/Packages/libXau-1.0.9-3.el8.x86_64.rpm
+libgfortran-4.8.5-44.el7.x86_64.rpm,fcb704ac8a8c78ac003a7cc630918237ed74b1e02832ab79f127da2a551d96ae,308088,https://vault.centos.org/7.9.2009/os/x86_64/Packages/libgfortran-4.8.5-44.el7.x86_64.rpm
+libgfortran5-8.3.1-2.1.1.el7.x86_64.rpm,f0bebfc9c53dbbd867f3e6a509afb3352a7a9bd2bee0f34f798f7d17b7ff9f66,815396,https://vault.centos.org/7.9.2009/os/x86_64/Packages/libgfortran5-8.3.1-2.1.1.el7.x86_64.rpm
+libquadmath-4.8.5-44.el7.x86_64.rpm,72c210666a44092430a965f8319492faf4950959d56650067d0629ee71caa2ab,194944,https://vault.centos.org/7.9.2009/os/x86_64/Packages/libquadmath-4.8.5-44.el7.x86_64.rpm
+libxcb-1.17.0.tar.xz,599ebf9996710fea71622e6e184f3a8ad5b43d0e5fa8c4e407123c88a59a6d55,455208,https://xorg.freedesktop.org/archive/individual/lib/libxcb-1.17.0.tar.xz
+littlecms-lcms2.19.1.tar.gz,267705e278e2f7c2fb886c259dadcbaeb2be52748bcbc71c79f08aacacb7a709,5731108,https://codeload.github.com/mm2/Little-CMS/tar.gz/refs/tags/lcms2.19.1
+openblas-0.3.3-2.el7.src.rpm,b413cdc1542e71bb50c06aaef7cbdce186c738f124794c8d34ed59f49ed90114,11607002,https://archives.fedoraproject.org/pub/archive/epel/7/SRPMS/Packages/o/openblas-0.3.3-2.el7.src.rpm
+openblas-c2f4bdbb.tar.gz,39733784bdbe90d2634d94e276a5180577ebc1c69447aaed8191d865edb616a7,24239902,https://codeload.github.com/OpenMathLib/OpenBLAS/tar.gz/c2f4bdbb
+openblas-serial-0.3.3-2.el7.x86_64.rpm,867f9b873795aa61a3eeb9f4592e94740ab9193b21688910f86f1da865af6d0b,4486004,https://archives.fedoraproject.org/pub/archive/epel/7/x86_64/Packages/o/openblas-serial-0.3.3-2.el7.x86_64.rpm
+openssl-1.1.1w.tar.gz,2130e8c2fb3b79d1086186f78e59e8bc8d1a6aedf17ab3907f4cb9ae20918c41,10070335,https://codeload.github.com/openssl/openssl/tar.gz/refs/tags/OpenSSL_1_1_1w
+pillow-deps,6408b160bacc969023a6d7e45cb7db8d248948ec59750e2c0ce41a359342877a,16988,https://raw.githubusercontent.com/python-pillow/Pillow/13.0.0/.github/workflows/wheels-dependencies.sh
+pillow-versions.json,63413d6dccf72367fc4c04c2560999e7a40ea14cf226dcc995d238cf3d25533b,376,https://raw.githubusercontent.com/python-pillow/Pillow/13.0.0/.github/dependencies.json

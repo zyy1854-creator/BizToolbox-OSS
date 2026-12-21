@@ -1,0 +1,12 @@
+{
+  "id": "excel-convert",
+  "name": "Excel 格式转换",
+  "category": "表格",
+  "description": "在 XLS 与 XLSX 之间转换，保留工作表顺序。",
+  "aliases": ["xls", "xlsx", "互转"],
+  "icon": "table",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

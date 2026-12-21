@@ -1,0 +1,44 @@
+{
+  "all_package_rows": 654,
+  "archive_sha256": "5c15b36d9c9b8f2f01750f0f3a388df8b624533a6754c377c8f388aa744d8d74",
+  "asset_count": 46,
+  "bytes": 1551175680,
+  "cached_package_rows": 169,
+  "cached_versions": 96,
+  "debian_files": 308,
+  "distribution_approved": false,
+  "files_excluding_manifest": 841,
+  "manifest_sha256": "c94bf2c321732be3991e008e1a65c73c7f989bf4d34fd7e14f42fdf6cf44023d",
+  "missing_versions": 204,
+  "models": {
+    "PP-OCRv6_det_small.onnx": {
+      "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+      "source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/det/PP-OCRv6_det_small.onnx"
+    },
+    "PP-OCRv6_rec_small.onnx": {
+      "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+      "source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_small.onnx"
+    },
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": {
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+      "source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/cls/ch_ppocr_mobile_v2.0_cls_mobile.onnx"
+    }
+  },
+  "native_files": 19,
+  "native_notices": 52,
+  "python_files": 7,
+  "references": {
+    "common": 65,
+    "deb": 654,
+    "example": 3,
+    "office": 2,
+    "registry": 1,
+    "runtime": 2,
+    "web": 1,
+    "wheel": 163
+  },
+  "supplement_files": 15,
+  "supplement_notices": 28,
+  "system_versions": 300,
+  "unique_texts": 385
+}

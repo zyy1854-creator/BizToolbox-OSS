@@ -1,0 +1,12 @@
+{
+  "id": "image-resize",
+  "name": "图片尺寸调整",
+  "category": "图片",
+  "description": "根据指定宽度等比缩放，自动校正照片方向。",
+  "aliases": ["宽度", "缩放", "缩略图"],
+  "icon": "image",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

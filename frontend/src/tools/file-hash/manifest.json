@@ -1,0 +1,12 @@
+{
+  "id": "file-hash",
+  "name": "文件哈希校验",
+  "category": "文本与编码",
+  "description": "计算文件 SHA-256 摘要，支持空文件。最大 64 MB。",
+  "aliases": ["SHA-256", "摘要", "hash"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

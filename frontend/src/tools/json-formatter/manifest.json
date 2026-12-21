@@ -1,0 +1,13 @@
+{
+  "id": "json-formatter",
+  "name": "JSON 格式化",
+  "category": "文本与编码",
+  "description": "整理缩进、压缩 JSON，展开层级查看每个字段。",
+  "aliases": ["美化", "压缩", "树形预览", "json"],
+  "capabilities": ["json"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

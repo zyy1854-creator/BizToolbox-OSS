@@ -1,0 +1,18 @@
+backend/notices/xlwt-1.3.0/licenses.rst -text
+tests/deployment/*.sh text eol=lf
+docs/w08/distribution/native*.json text eol=lf
+docs/w08/distribution/native-sources.csv text eol=lf
+docs/w08/distribution/runtime-versions.json text eol=lf
+docs/w08/distribution/libraries.csv text eol=lf
+docs/w08/provenance/*.json text eol=lf
+docs/w08/provenance/*.csv text eol=lf
+docs/w08/candidate/checksums.json text eol=lf
+docs/w08/candidate/images.json text eol=lf
+research/w08/*.sh text eol=lf
+docs/w08/round10/*.csv text eol=lf
+docs/w08/round10/*.json text eol=lf
+docs/release/Apache-2.0.txt -text
+docs/release/ACKNOWLEDGMENTS.txt text eol=lf
+docs/w08/round11/* text eol=lf
+docs/release/public-files.txt text eol=lf
+docs/w08/round12/* text eol=lf

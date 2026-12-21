@@ -1,0 +1,2343 @@
+{
+  "common_licenses": {
+    "Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "Artistic": "b7fd9b73ea99602016a326e0b62e6646060d18febdd065ceca8bb482208c3d88",
+    "BSD": "5d588eb3b157d52112afea935c88a7ff9efddc1e2d95a42c25d3b96ad9055008",
+    "CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "GFDL": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4",
+    "GFDL-1.2": "d8e94ae5fdb5433fcae2961aeb1a8cf17174d6f4a0465d24bf37dd8a038bd439",
+    "GFDL-1.3": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4",
+    "GPL": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "GPL-1": "d77d235e41d54594865151f4751e835c5a82322b0e87ace266567c3391a4b912",
+    "GPL-2": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "GPL-3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "LGPL": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+    "LGPL-2": "681e386e44a19d7d0674b4320272c90e66b6610b741e7e6305f8219c42e85366",
+    "LGPL-2.1": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+    "LGPL-3": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+    "MPL-1.1": "f849fc26a7a99981611a3a370e83078deb617d12a45776d6c4cada4d338be469",
+    "MPL-2.0": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+  },
+  "fonts": {
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf": "0d977336a6d5fba34eab8e3199eb218327161b5143749f802982c2bc34df0c96",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf": "abdc775b21b1bc470d50c97e790d276f2054b7504e56e5bd3e64f48d68582322",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf": "2964f6dac8e6e9d71613928340f17bf868e9ea51692cca333c79e74962f02233",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf": "0f5db4f1749979d961019838b160bec74abdf7f9eca69553fe1aa856bbff49a4",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf": "e2fd85eba2de65ac270d1cdb1685e252eb827f600850cf62af2d20c41b22e945",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf": "13e61509f5c81d7c3132810f4f903e3523df89c802bf6e0674621e8f659cdfe1",
+    "/usr/share/fonts/truetype/libreoffice/opens___.ttf": "4db4db8686f398ba630fcd3d726f61132a6bf08f35cbc2f9f1d250cafa136296",
+    "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc": "79c18ebe7b811951e8311bad7103ebeae8c337ed9988ea69e8a78a66cfe029b9"
+  },
+  "models": {
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+  },
+  "native_libraries": {
+    "numpy.libs/libgfortran-040039e1.so.5.0.0": "14afb3129b1a8b50bc40a3b0820c7f1152ea9bc10121aab152943f7057472886",
+    "numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+    "numpy.libs/libquadmath-96973f99.so.0.0.0": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+    "opencv_python_headless.libs/libavcodec-76c43bf0.so.59.37.100": "0a39cd4fbb6e7261c70fa98e72fa09cce7dfcd6d1fb9f74b17ad58640787b0ed",
+    "opencv_python_headless.libs/libavformat-d296e685.so.59.27.100": "71bbf605de259ea96b5cd8149c81a2cbb328d8a0c5e81389570177d508a3b4be",
+    "opencv_python_headless.libs/libavutil-734d06dd.so.57.28.100": "b207c6d08f72e7bc047e3d17fac1a9f23c61059ffd30cba8040489e8ad79ae33",
+    "opencv_python_headless.libs/libcrypto-8c1ab3ad.so.1.1": "d562e9ddc5621cad39f1d4a989fb233e6ebd59178b2a54fe06e8bc23a7389600",
+    "opencv_python_headless.libs/libgfortran-91cc3cb1.so.3.0.0": "55e3eb67306c2ff17e6f8a0810eaa0dcb26e94cd83924c5065d5040e87814608",
+    "opencv_python_headless.libs/libopenblas-r0-f650aae0.3.3.so": "79ec02b53f573cd7116a89f04c397473018e7fda05720b354d43505c19d47958",
+    "opencv_python_headless.libs/libpng16-ef62451c.so.16.44.0": "39e236462d06ff259b3d6b94eeda6c16311a139e5cc5a30a035f6ae8631d6319",
+    "opencv_python_headless.libs/libquadmath-96973f99.so.0.0.0": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+    "opencv_python_headless.libs/libssl-28bef1ac.so.1.1": "cf90306b659880ae21114a928d1a3421c66715f16e49a824fb9ee55113d2b767",
+    "opencv_python_headless.libs/libswresample-3e7db482.so.4.7.100": "e1870006793d8396a4aa7a6db3e228aa0a30ae4781a639787bc1dc78f76bc220",
+    "opencv_python_headless.libs/libswscale-95ddd674.so.6.7.100": "72155ab5149130621f244a9c22259713208f25e0a5b295957479b9d3bc185be1",
+    "opencv_python_headless.libs/libvpx-9f572e11.so.9.1.0": "f9c123327bfa2e9c0e393a34b792a932462c2f102ac1a6805575c1395484ef76",
+    "pillow.libs/libXau-154567c4.so.6.0.0": "8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b",
+    "pillow.libs/libavif-c6062d5f.so.16.4.2": "d12ec0b696860b292114b130ecac6082fc75c198c1b4fa57b26089e9b0a7eb6a",
+    "pillow.libs/libbrotlicommon-53534446.so.1.2.0": "72c1ab487e4bd44c906336747bf1926cbf5f164f9d05e0b4fd18b7d8d113b7fe",
+    "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0": "1b497acc3d8d8e1fc286088f0c288be7c0c54bf5a8fa94b12b23e54de205d48c",
+    "pillow.libs/libfreetype-57f805ba.so.6.20.6": "5be086dea47fd1c3fadd431ee79fe0b5e5a0c6c38e78f1db55cf2dad17dea430",
+    "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0": "4a30b9e3a12a72691b70b14945f3e8adaa8c2bc191bd8b706aae6ed0f0fa9fc0",
+    "pillow.libs/libjpeg-6dc8d115.so.62.4.0": "cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048",
+    "pillow.libs/liblcms2-88eaba2f.so.2.0.19": "4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d",
+    "pillow.libs/liblzma-de26b416.so.5.8.4": "ab4d2f260d6777088cc4bd96ce4997a5199d20b94e146a764b02c37d42477ce9",
+    "pillow.libs/libopenjp2-e530e1bf.so.2.5.4": "eea7a2058e0f2084d41ba88c561bddc866bd38e74f76b5ca4fccb965e2fb1c24",
+    "pillow.libs/libpng16-1d1ba958.so.16.58.0": "38d5a01026f61afba1bb94698846722840067fc87b2ee9003fe8dcccf1bc155f",
+    "pillow.libs/libsharpyuv-0066295b.so.0.1.2": "8abd5c39ee3b26330288b2e833d4d9b5d4b5ed4c881649057354df17326b6996",
+    "pillow.libs/libtiff-20b7e810.so.6.3.0": "729883f61144533eb3215d405e4daad528a68f89e9a1fccf51e9862819f30020",
+    "pillow.libs/libwebp-51b0b3f7.so.7.2.0": "6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259",
+    "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17": "5d728787db553c48c74dccd93d2763ec88234850a5f2f821df11483c8d28d2a7",
+    "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2": "6bdb41f738f088e7420374d67a4a6523cc4786f340d355d2bf4f124dcf3d5820",
+    "pillow.libs/libxcb-9065bb12.so.1.1.0": "f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63",
+    "pillow.libs/libzstd-40ad5e7e.so.1.5.7": "95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea",
+    "shapely.libs/libgeos-e4f0e0c1.so.3.11.4": "0740bcd8875d89da579e6e26c4dbf6db3433b3c612c036f94bf095f109f0dfb8",
+    "shapely.libs/libgeos_c-1e72bdae.so.1.17.4": "8e95999d99584eb610f218d73a9d01cfcede1988363986d35891783754fce068"
+  },
+  "office": "LibreOffice 7.4.7.2 40(Build:2)",
+  "packages": {
+    "dirmngr": {
+      "copyright": "/usr/share/doc/dirmngr/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "fontconfig": {
+      "copyright": "/usr/share/doc/fontconfig/copyright",
+      "license_headers": [],
+      "sha256": "b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db",
+      "version": "2.14.1-4"
+    },
+    "fontconfig-config": {
+      "copyright": "/usr/share/doc/fontconfig-config/copyright",
+      "license_headers": [],
+      "sha256": "b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db",
+      "version": "2.14.1-4"
+    },
+    "fonts-dejavu-core": {
+      "copyright": "/usr/share/doc/fonts-dejavu-core/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "bitstream-vera"
+      ],
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "version": "2.37-6"
+    },
+    "fonts-opensymbol": {
+      "copyright": "/usr/share/doc/fonts-opensymbol/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:102.12+LibO7.4.7-1+deb12u14"
+    },
+    "fonts-wqy-zenhei": {
+      "copyright": "/usr/share/doc/fonts-wqy-zenhei/copyright",
+      "license_headers": [
+        "GPL-2 with Font embedding exception",
+        "GPL-2 with Font embedding exception and M+ FONTS License",
+        "M+ FONTS License"
+      ],
+      "sha256": "d183af7db6d782fe7009eeafef0cef67099ef50ef18dd81513de8004b0361cb7",
+      "version": "0.9.45-8"
+    },
+    "gnupg": {
+      "copyright": "/usr/share/doc/gnupg/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "gnupg-l10n": {
+      "copyright": "/usr/share/doc/gnupg-l10n/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "gnupg-utils": {
+      "copyright": "/usr/share/doc/gnupg-utils/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "gpg": {
+      "copyright": "/usr/share/doc/gpg/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "gpg-agent": {
+      "copyright": "/usr/share/doc/gpg-agent/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "gpg-wks-client": {
+      "copyright": "/usr/share/doc/gpg-wks-client/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "gpg-wks-server": {
+      "copyright": "/usr/share/doc/gpg-wks-server/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "gpgconf": {
+      "copyright": "/usr/share/doc/gpgconf/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "gpgsm": {
+      "copyright": "/usr/share/doc/gpgsm/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC0-1.0",
+        "Expat",
+        "GPL-3+",
+        "GPL-3+ or BSD-3-clause",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "RFC-Reference",
+        "TinySCHEME",
+        "permissive"
+      ],
+      "sha256": "84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    "iso-codes": {
+      "copyright": "/usr/share/doc/iso-codes/copyright",
+      "license_headers": [
+        "LGPL-2.1+"
+      ],
+      "sha256": "029d2b219782fb99b7c8f2f736cdf8a6907397110c36f5a851b976a844479b75",
+      "version": "4.15.0-1"
+    },
+    "libabsl20220623": {
+      "copyright": "/usr/share/doc/libabsl20220623/copyright",
+      "license_headers": [
+        "Apache-2.0"
+      ],
+      "sha256": "99befb809ebab87d8e4bdd686788f50cc2eb01705d8744bd7e740f73f931e501",
+      "version": "20220623.1-1+deb12u2"
+    },
+    "libabw-0.1-1": {
+      "copyright": "/usr/share/doc/libabw-0.1-1/copyright",
+      "license_headers": [
+        "MPL-1.1 | GPL-3 | LGPL-3",
+        "MPL-2.0"
+      ],
+      "sha256": "5311b6038e3174d5db92e7646ea42681b584b26b860d3a4bd17427d60214f576",
+      "version": "0.1.3-1"
+    },
+    "libassuan0": {
+      "copyright": "/usr/share/doc/libassuan0/copyright",
+      "license_headers": [
+        "GAP",
+        "GAP~FSF",
+        "GPL-2+",
+        "GPL-2+ with libtool exception",
+        "GPL-3+",
+        "LGPL-2.1+",
+        "LGPL-3+"
+      ],
+      "sha256": "4ebaa5bc59e454e68f4acd5af948938b9a0759cef31cc8d6afcec9c9fd1d10eb",
+      "version": "2.5.5-5"
+    },
+    "libavahi-client3": {
+      "copyright": "/usr/share/doc/libavahi-client3/copyright",
+      "license_headers": [],
+      "sha256": "66849d0ab7cbf0d770e40e00276ed8d264ed8974c0e064fb12814c0f80430c5d",
+      "version": "0.8-10+deb12u1"
+    },
+    "libavahi-common-data": {
+      "copyright": "/usr/share/doc/libavahi-common-data/copyright",
+      "license_headers": [],
+      "sha256": "66849d0ab7cbf0d770e40e00276ed8d264ed8974c0e064fb12814c0f80430c5d",
+      "version": "0.8-10+deb12u1"
+    },
+    "libavahi-common3": {
+      "copyright": "/usr/share/doc/libavahi-common3/copyright",
+      "license_headers": [],
+      "sha256": "66849d0ab7cbf0d770e40e00276ed8d264ed8974c0e064fb12814c0f80430c5d",
+      "version": "0.8-10+deb12u1"
+    },
+    "libboost-filesystem1.74.0": {
+      "copyright": "/usr/share/doc/libboost-filesystem1.74.0/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "Apache-2.0 and BSL-1.0",
+        "BSD2",
+        "BSD2 and BSL-1.0",
+        "BSD3_DEShaw",
+        "BSD3_DEShaw and BSL-1.0",
+        "BSD3_Google",
+        "BSL-1.0",
+        "BSL-1.0 and CrystalClear",
+        "BSL-1.0 and HP and SGI",
+        "BSL-1.0 and Jam",
+        "BSL-1.0 and Kempf",
+        "BSL-1.0 and MIT",
+        "BSL-1.0 and NIST",
+        "BSL-1.0 and OldBoost1",
+        "BSL-1.0 and OldBoost2",
+        "BSL-1.0 and Python",
+        "BSL-1.0 and SGI",
+        "BSL-1.0 and Zlib",
+        "Caramel",
+        "CrystalClear",
+        "HP",
+        "Jam",
+        "Kempf",
+        "MIT",
+        "NIST",
+        "OldBoost1",
+        "OldBoost2",
+        "OldBoost3",
+        "Python",
+        "SGI",
+        "Spencer",
+        "Zlib"
+      ],
+      "sha256": "a5b14e71f8c30e113a41b09109a08a0c6371f9085aaeeff53c764eb4f6fa19b9",
+      "version": "1.74.0+ds1-21"
+    },
+    "libboost-iostreams1.74.0": {
+      "copyright": "/usr/share/doc/libboost-iostreams1.74.0/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "Apache-2.0 and BSL-1.0",
+        "BSD2",
+        "BSD2 and BSL-1.0",
+        "BSD3_DEShaw",
+        "BSD3_DEShaw and BSL-1.0",
+        "BSD3_Google",
+        "BSL-1.0",
+        "BSL-1.0 and CrystalClear",
+        "BSL-1.0 and HP and SGI",
+        "BSL-1.0 and Jam",
+        "BSL-1.0 and Kempf",
+        "BSL-1.0 and MIT",
+        "BSL-1.0 and NIST",
+        "BSL-1.0 and OldBoost1",
+        "BSL-1.0 and OldBoost2",
+        "BSL-1.0 and Python",
+        "BSL-1.0 and SGI",
+        "BSL-1.0 and Zlib",
+        "Caramel",
+        "CrystalClear",
+        "HP",
+        "Jam",
+        "Kempf",
+        "MIT",
+        "NIST",
+        "OldBoost1",
+        "OldBoost2",
+        "OldBoost3",
+        "Python",
+        "SGI",
+        "Spencer",
+        "Zlib"
+      ],
+      "sha256": "a5b14e71f8c30e113a41b09109a08a0c6371f9085aaeeff53c764eb4f6fa19b9",
+      "version": "1.74.0+ds1-21"
+    },
+    "libboost-locale1.74.0": {
+      "copyright": "/usr/share/doc/libboost-locale1.74.0/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "Apache-2.0 and BSL-1.0",
+        "BSD2",
+        "BSD2 and BSL-1.0",
+        "BSD3_DEShaw",
+        "BSD3_DEShaw and BSL-1.0",
+        "BSD3_Google",
+        "BSL-1.0",
+        "BSL-1.0 and CrystalClear",
+        "BSL-1.0 and HP and SGI",
+        "BSL-1.0 and Jam",
+        "BSL-1.0 and Kempf",
+        "BSL-1.0 and MIT",
+        "BSL-1.0 and NIST",
+        "BSL-1.0 and OldBoost1",
+        "BSL-1.0 and OldBoost2",
+        "BSL-1.0 and Python",
+        "BSL-1.0 and SGI",
+        "BSL-1.0 and Zlib",
+        "Caramel",
+        "CrystalClear",
+        "HP",
+        "Jam",
+        "Kempf",
+        "MIT",
+        "NIST",
+        "OldBoost1",
+        "OldBoost2",
+        "OldBoost3",
+        "Python",
+        "SGI",
+        "Spencer",
+        "Zlib"
+      ],
+      "sha256": "a5b14e71f8c30e113a41b09109a08a0c6371f9085aaeeff53c764eb4f6fa19b9",
+      "version": "1.74.0+ds1-21"
+    },
+    "libboost-thread1.74.0": {
+      "copyright": "/usr/share/doc/libboost-thread1.74.0/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "Apache-2.0 and BSL-1.0",
+        "BSD2",
+        "BSD2 and BSL-1.0",
+        "BSD3_DEShaw",
+        "BSD3_DEShaw and BSL-1.0",
+        "BSD3_Google",
+        "BSL-1.0",
+        "BSL-1.0 and CrystalClear",
+        "BSL-1.0 and HP and SGI",
+        "BSL-1.0 and Jam",
+        "BSL-1.0 and Kempf",
+        "BSL-1.0 and MIT",
+        "BSL-1.0 and NIST",
+        "BSL-1.0 and OldBoost1",
+        "BSL-1.0 and OldBoost2",
+        "BSL-1.0 and Python",
+        "BSL-1.0 and SGI",
+        "BSL-1.0 and Zlib",
+        "Caramel",
+        "CrystalClear",
+        "HP",
+        "Jam",
+        "Kempf",
+        "MIT",
+        "NIST",
+        "OldBoost1",
+        "OldBoost2",
+        "OldBoost3",
+        "Python",
+        "SGI",
+        "Spencer",
+        "Zlib"
+      ],
+      "sha256": "a5b14e71f8c30e113a41b09109a08a0c6371f9085aaeeff53c764eb4f6fa19b9",
+      "version": "1.74.0+ds1-21"
+    },
+    "libbrotli1": {
+      "copyright": "/usr/share/doc/libbrotli1/copyright",
+      "license_headers": [
+        "MIT"
+      ],
+      "sha256": "24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1",
+      "version": "1.0.9-2+deb12u1"
+    },
+    "libbsd0": {
+      "copyright": "/usr/share/doc/libbsd0/copyright",
+      "license_headers": [
+        "BSD-2-clause",
+        "BSD-2-clause-NetBSD",
+        "BSD-2-clause-author",
+        "BSD-2-clause-verbatim",
+        "BSD-3-clause",
+        "BSD-3-clause-John-Birrell",
+        "BSD-3-clause-Regents",
+        "BSD-3-clause-Regents and BSD-2-clause-NetBSD",
+        "BSD-3-clause-author",
+        "BSD-4-clause-Niels-Provos",
+        "Beerware",
+        "Expat",
+        "ISC",
+        "ISC-Original",
+        "libutil-David-Nugent",
+        "public-domain"
+      ],
+      "sha256": "00fd7be5d907a6bcc409a80f2d565f508673db4761d54623691f89ae3aa20fc7",
+      "version": "0.11.7-2"
+    },
+    "libcairo2": {
+      "copyright": "/usr/share/doc/libcairo2/copyright",
+      "license_headers": [],
+      "sha256": "408fb9e704e875cd42d432e7c9b3b378f568e3c89db2b5c5ef3d11c025319574",
+      "version": "1.16.0-7"
+    },
+    "libcap2-bin": {
+      "copyright": "/usr/share/doc/libcap2-bin/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "BSD-3-clause or GPL-2",
+        "BSD-3-clause or GPL-2+",
+        "GPL-2",
+        "GPL-2+"
+      ],
+      "sha256": "e60a5642e12e340060e4e519a65b2eb0330be2917854841c644e36268f607d54",
+      "version": "1:2.66-4+deb12u3+b1"
+    },
+    "libclucene-contribs1v5": {
+      "copyright": "/usr/share/doc/libclucene-contribs1v5/copyright",
+      "license_headers": [
+        "LGPL-2.1 or Apache-2.0",
+        "Reuters-21578 - Distribution 1.0"
+      ],
+      "sha256": "f846618e7747a100cc2c4d7674a01d757687e83555af19138a5289cdc929eb1e",
+      "version": "2.3.3.4+dfsg-1.1"
+    },
+    "libclucene-core1v5": {
+      "copyright": "/usr/share/doc/libclucene-core1v5/copyright",
+      "license_headers": [
+        "LGPL-2.1 or Apache-2.0",
+        "Reuters-21578 - Distribution 1.0"
+      ],
+      "sha256": "f846618e7747a100cc2c4d7674a01d757687e83555af19138a5289cdc929eb1e",
+      "version": "2.3.3.4+dfsg-1.1"
+    },
+    "libcups2": {
+      "copyright": "/usr/share/doc/libcups2/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "Apache-2.0-with-GPL2-LGPL2-Exception",
+        "Apache-2.0-with-GPL2-LGPL2-Exception or BSD-2-clause",
+        "BSD-2-Clause",
+        "FSFUL",
+        "Zlib"
+      ],
+      "sha256": "adf89b2f8c8abb8cd0770184a4536266e5b816e59cf78a3d2bdaf8916067de6e",
+      "version": "2.4.2-3+deb12u11"
+    },
+    "libcurl3-gnutls": {
+      "copyright": "/usr/share/doc/libcurl3-gnutls/copyright",
+      "license_headers": [
+        "BSD-3-Clause",
+        "BSD-3-clause",
+        "BSD-4-Clause-UC",
+        "FSFULLR",
+        "GPL-2+ with Autoconf-data exception",
+        "GPL-2+ with Libtool exception",
+        "GPL-3+ with Autoconf-data exception",
+        "ISC",
+        "OLDAP-2.8",
+        "X11",
+        "curl"
+      ],
+      "sha256": "a7c131b21e6e73b3b085a7d9f1637b68f5f92b832cc6f462e0c978fbe7841ccb",
+      "version": "7.88.1-10+deb12u15"
+    },
+    "libdbus-1-3": {
+      "copyright": "/usr/share/doc/libdbus-1-3/copyright",
+      "license_headers": [
+        "AFL-2.1",
+        "BSD-3-clause",
+        "BSD-3-clause and BSD-3-clause-generic",
+        "BSD-3-clause-generic",
+        "Expat",
+        "FSF-unlimited-permission",
+        "GPL-2+",
+        "GPL-2+ or AFL-2.1, and Expat and Tcl-BSDish",
+        "GPL-2+ with Autoconf exception",
+        "LGPL-2.1+",
+        "Tcl-BSDish",
+        "autoconf-archive-permissive",
+        "g10-permissive"
+      ],
+      "sha256": "4cfc9f33368f3b95429992704c96fa598818ec796046426a9979ce4d9b8b1900",
+      "version": "1.14.10-1~deb12u2"
+    },
+    "libdconf1": {
+      "copyright": "/usr/share/doc/libdconf1/copyright",
+      "license_headers": [
+        "GPL-3",
+        "LGPL-2+"
+      ],
+      "sha256": "a9d427b6a6e5cb665da3b4115039750c9d1092f558d6dee391d20800fb5c850e",
+      "version": "0.40.0-4"
+    },
+    "libdeflate0": {
+      "copyright": "/usr/share/doc/libdeflate0/copyright",
+      "license_headers": [
+        "Expat"
+      ],
+      "sha256": "06b1e73b344fa5ad4c24a79547dd787623f3d118d681d6c9bd3fdc10a7070381",
+      "version": "1.14-1"
+    },
+    "libdw1": {
+      "copyright": "/usr/share/doc/libdw1/copyright",
+      "license_headers": [
+        "BSD-2-clause",
+        "GFDL-NIV-1.3",
+        "GPL-3+",
+        "GPL-3+ with Bison exception",
+        "LGPL-2.1+",
+        "LGPL-3+ or GPL-2+"
+      ],
+      "sha256": "d754a0edec1a510561aa643040456266536e3ec26bdb22e69a11c3f7b5de2339",
+      "version": "0.188-2.1"
+    },
+    "libe-book-0.1-1": {
+      "copyright": "/usr/share/doc/libe-book-0.1-1/copyright",
+      "license_headers": [
+        "MPL-2.0"
+      ],
+      "sha256": "45da3eb0c003e5eac3c72c58e52729bcd1cded6e6349571547eb45beeadbab3b",
+      "version": "0.1.3-2+b2"
+    },
+    "libelf1": {
+      "copyright": "/usr/share/doc/libelf1/copyright",
+      "license_headers": [
+        "BSD-2-clause",
+        "GFDL-NIV-1.3",
+        "GPL-3+",
+        "GPL-3+ with Bison exception",
+        "LGPL-2.1+",
+        "LGPL-3+ or GPL-2+"
+      ],
+      "sha256": "d754a0edec1a510561aa643040456266536e3ec26bdb22e69a11c3f7b5de2339",
+      "version": "0.188-2.1"
+    },
+    "libeot0": {
+      "copyright": "/usr/share/doc/libeot0/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "45c992d3cb89cff57afbeabe2ee9d583734483c7818b79957346417c95337655",
+      "version": "0.01-5+deb12u1"
+    },
+    "libepoxy0": {
+      "copyright": "/usr/share/doc/libepoxy0/copyright",
+      "license_headers": [
+        "Expat"
+      ],
+      "sha256": "a8be83fe8a66a6ecc1a9fbcec9cf1b43aacca69d38220a94fb37632f090b611e",
+      "version": "1.5.10-1"
+    },
+    "libepubgen-0.1-1": {
+      "copyright": "/usr/share/doc/libepubgen-0.1-1/copyright",
+      "license_headers": [
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9239bafe241a84c9556d9608b6d2e28b8926bfc72065384cead68ede3ecfc5d9",
+      "version": "0.1.1-1"
+    },
+    "libetonyek-0.1-1": {
+      "copyright": "/usr/share/doc/libetonyek-0.1-1/copyright",
+      "license_headers": [
+        "MPL 2.0"
+      ],
+      "sha256": "e3bfa6abfe72f7519d89ad82906409ceba8924ebece33f37b2890d841be11e0a",
+      "version": "0.1.10-3+b1"
+    },
+    "libexpat1": {
+      "copyright": "/usr/share/doc/libexpat1/copyright",
+      "license_headers": [
+        "MIT"
+      ],
+      "sha256": "60919fe1a156395ff14511bb6ff79756c50ade2fff59ac60c9bae1d8a7fe6292",
+      "version": "2.5.0-1+deb12u5"
+    },
+    "libexttextcat-2.0-0": {
+      "copyright": "/usr/share/doc/libexttextcat-2.0-0/copyright",
+      "license_headers": [],
+      "sha256": "d366e07dc27346697664a413ef875ac920b3336ebc18f8decec7d7e19e14f5c1",
+      "version": "3.4.5-1"
+    },
+    "libexttextcat-data": {
+      "copyright": "/usr/share/doc/libexttextcat-data/copyright",
+      "license_headers": [],
+      "sha256": "d366e07dc27346697664a413ef875ac920b3336ebc18f8decec7d7e19e14f5c1",
+      "version": "3.4.5-1"
+    },
+    "libfontconfig1": {
+      "copyright": "/usr/share/doc/libfontconfig1/copyright",
+      "license_headers": [],
+      "sha256": "b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db",
+      "version": "2.14.1-4"
+    },
+    "libfreetype6": {
+      "copyright": "/usr/share/doc/libfreetype6/copyright",
+      "license_headers": [
+        "BSD-3-Clause",
+        "BSL-1.0",
+        "FSFAP",
+        "FTL",
+        "FTL and MIT",
+        "GPL-2+",
+        "GPL-3+",
+        "MIT",
+        "OpenGroup-BSD-like",
+        "Public-Domain",
+        "Zlib"
+      ],
+      "sha256": "70a7a0a06e6440777417f6875476cb712b03943010abed1c32297798c8cc8ed8",
+      "version": "2.12.1+dfsg-5+deb12u4"
+    },
+    "libglib2.0-0": {
+      "copyright": "/usr/share/doc/libglib2.0-0/copyright",
+      "license_headers": [
+        "AFL-2.0",
+        "AFL-2.0 or LGPL-2.1+",
+        "Apache-2.0 with LLVM exception",
+        "BSD-3-clause-pcre",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "FSFULLR",
+        "GPL-2+",
+        "GPL-2+ with Autoconf exception",
+        "Iconv-PD",
+        "Janik-permissive",
+        "Kuchling-PD",
+        "LGPL-2+",
+        "LGPL-2+ and LGPL-2.1+ and FSFULLR and CC0-1.0 and Janik-permissive and Iconv-PD and Mingw-PD and Old-GLib-Tests-permissive",
+        "LGPL-2.1+",
+        "LGPL-2.1+ and BSD-3-clause-pcre",
+        "LGPL-2.1+ and Expat",
+        "LGPL-2.1+ and Kuchling-PD and Plumb-PD",
+        "LGPL-3+",
+        "Mingw-PD",
+        "Old-GLib-Tests-permissive",
+        "Plumb-PD",
+        "Unicode-DFS-2016",
+        "bzip2-1.0.6"
+      ],
+      "sha256": "03cbcd6142c92bb14c997af557b8c73b1534710c34fe7f69788f8e8fc5fd941d",
+      "version": "2.74.6-2+deb12u9"
+    },
+    "libgpgme11": {
+      "copyright": "/usr/share/doc/libgpgme11/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2+",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "LGPL-3+ or GPL-2+"
+      ],
+      "sha256": "51deca7ec94e2ffd48d9e399b4481258f857e451c30a5a9c586bde962794c40c",
+      "version": "1.18.0-3+deb12u1"
+    },
+    "libgpgmepp6": {
+      "copyright": "/usr/share/doc/libgpgmepp6/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2+",
+        "LGPL-2.1+",
+        "LGPL-3+",
+        "LGPL-3+ or GPL-2+"
+      ],
+      "sha256": "51deca7ec94e2ffd48d9e399b4481258f857e451c30a5a9c586bde962794c40c",
+      "version": "1.18.0-3+deb12u1"
+    },
+    "libgraphite2-3": {
+      "copyright": "/usr/share/doc/libgraphite2-3/copyright",
+      "license_headers": [
+        "Artistic",
+        "Artistic or GPL-1+",
+        "GPL-1+",
+        "GPL-2+",
+        "LGPL-2.1+",
+        "LGPL-2.1+ or GPL-2+ or MPL-1.1",
+        "LGPL-2.1+ or MPL-1.1 or GPL-2+",
+        "MPL-1.1",
+        "custom-sil-open-font-license",
+        "public-domain"
+      ],
+      "sha256": "a33017ba0308c41bdbde4751bff349ab7b26af45fadbb1e3e7ac67c372985572",
+      "version": "1.3.14-1+deb12u1"
+    },
+    "libgstreamer-plugins-base1.0-0": {
+      "copyright": "/usr/share/doc/libgstreamer-plugins-base1.0-0/copyright",
+      "license_headers": [
+        "BSD (2 clause)",
+        "BSD (3 clause)",
+        "GPL-2+",
+        "LGPL-2+",
+        "MIT/X11 (BSD like) LGPL-2+"
+      ],
+      "sha256": "1562456a438eb6d92bd04548bc136c5459edc486eea33230470a2ca13c18a9ed",
+      "version": "1.22.0-3+deb12u7"
+    },
+    "libgstreamer1.0-0": {
+      "copyright": "/usr/share/doc/libgstreamer1.0-0/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2+",
+        "LGPL-2.1+"
+      ],
+      "sha256": "de00f8e299a9ed1bd23e7a0c2fe31051c8f99546359be75f33b98e3f0328d68a",
+      "version": "1.22.0-2+deb12u1"
+    },
+    "libharfbuzz-icu0": {
+      "copyright": "/usr/share/doc/libharfbuzz-icu0/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "CC0-1.0",
+        "Expat",
+        "FSFAP",
+        "FSFUL",
+        "FSFULLR",
+        "GPL-2+ with AutoConf exception",
+        "GPL-2+ with Font exception",
+        "GPL-2+ with LibTool exception",
+        "GPL-3+",
+        "GPL-3+ with AutoConf exception",
+        "ISC",
+        "LGPL-2.1+",
+        "MIT",
+        "Monotype",
+        "OFL-1.1",
+        "UFL-1.0",
+        "Unicode"
+      ],
+      "sha256": "31cfabe2acdcc9cc9dcda6b93185cffc50424d817ae20dd8efd8bcdac5396148",
+      "version": "6.0.0+dfsg-3"
+    },
+    "libharfbuzz0b": {
+      "copyright": "/usr/share/doc/libharfbuzz0b/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "CC0-1.0",
+        "Expat",
+        "FSFAP",
+        "FSFUL",
+        "FSFULLR",
+        "GPL-2+ with AutoConf exception",
+        "GPL-2+ with Font exception",
+        "GPL-2+ with LibTool exception",
+        "GPL-3+",
+        "GPL-3+ with AutoConf exception",
+        "ISC",
+        "LGPL-2.1+",
+        "MIT",
+        "Monotype",
+        "OFL-1.1",
+        "UFL-1.0",
+        "Unicode"
+      ],
+      "sha256": "31cfabe2acdcc9cc9dcda6b93185cffc50424d817ae20dd8efd8bcdac5396148",
+      "version": "6.0.0+dfsg-3"
+    },
+    "libhunspell-1.7-0": {
+      "copyright": "/usr/share/doc/libhunspell-1.7-0/copyright",
+      "license_headers": [],
+      "sha256": "8f5b0b3dbf9cbe743d3156b59a43ade68e80f4ac33bdfc0119581c1a1c28049b",
+      "version": "1.7.1-1"
+    },
+    "libhyphen0": {
+      "copyright": "/usr/share/doc/libhyphen0/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "GPL-2+ or LGPL-2.1+ or MPL-1.1+",
+        "LGPL-2.1+",
+        "MPL-1.1+"
+      ],
+      "sha256": "3419e19f01880c9b319a6e80d89b5975185706a2b568aa634eb0efd6bde0856e",
+      "version": "2.8.8-7"
+    },
+    "libice6": {
+      "copyright": "/usr/share/doc/libice6/copyright",
+      "license_headers": [],
+      "sha256": "fc16500a74acc2d0a7bb2fa1005956a52551abdce2afe0642a9a8dc2b6af53c6",
+      "version": "2:1.0.10-1"
+    },
+    "libicu72": {
+      "copyright": "/usr/share/doc/libicu72/copyright",
+      "license_headers": [
+        "GPL-3",
+        "MIT"
+      ],
+      "sha256": "5bbff5f646ce750ac0a347e7f91793279b7422a1119820b5f75d98879c201c68",
+      "version": "72.1-3+deb12u1"
+    },
+    "libjbig0": {
+      "copyright": "/usr/share/doc/libjbig0/copyright",
+      "license_headers": [
+        "GPL-2+"
+      ],
+      "sha256": "89ab20c324a191652e94598f2144a65442faed4f14f77bbd10516130ee20f05a",
+      "version": "2.1-6.1"
+    },
+    "libjpeg62-turbo": {
+      "copyright": "/usr/share/doc/libjpeg62-turbo/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "BSD-BY-LC-NE",
+        "Expat",
+        "NTP",
+        "Zlib"
+      ],
+      "sha256": "3821184e23385bf2cdc01f56bd999b34036fc3aa03d5135d41680374eb81bf8a",
+      "version": "1:2.1.5-2"
+    },
+    "libksba8": {
+      "copyright": "/usr/share/doc/libksba8/copyright",
+      "license_headers": [
+        "FSFUL",
+        "LGPL-2.1-or-later"
+      ],
+      "sha256": "b84c864ba35df1f3160ad00a4e4ee32e8a95783c3d3604301b2909163ff198cf",
+      "version": "1.6.3-2"
+    },
+    "liblangtag-common": {
+      "copyright": "/usr/share/doc/liblangtag-common/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "LGPL | MPL"
+      ],
+      "sha256": "6450eedb5217948e1aca0fc84195566010661d89eea6214e5bf43854ab45b4ea",
+      "version": "0.6.4-2"
+    },
+    "liblangtag1": {
+      "copyright": "/usr/share/doc/liblangtag1/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "LGPL | MPL"
+      ],
+      "sha256": "6450eedb5217948e1aca0fc84195566010661d89eea6214e5bf43854ab45b4ea",
+      "version": "0.6.4-2"
+    },
+    "liblcms2-2": {
+      "copyright": "/usr/share/doc/liblcms2-2/copyright",
+      "license_headers": [
+        "GPL-2+",
+        "GPL-3",
+        "IJG",
+        "MIT"
+      ],
+      "sha256": "420fd2c72204652c08a48548a0d1002edab3d9b180d3c416578c61f74092f460",
+      "version": "2.14-2+deb12u1"
+    },
+    "libldap-2.5-0": {
+      "copyright": "/usr/share/doc/libldap-2.5-0/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "BSD-3-clause-California",
+        "BSD-3-clause-variant",
+        "BSD-4-clause-California",
+        "Beerware",
+        "Expat",
+        "Expat-ISC",
+        "Expat-UNM",
+        "F5",
+        "FSF-unlimited",
+        "FSF-unlimited and GPL-2+ with Autoconf exception",
+        "FSF-unlimited and GPL-2+ with Libtool exception",
+        "FSF-unlimited and OpenLDAP-2.8",
+        "GPL-2+",
+        "GPL-2+ with Autoconf exception",
+        "GPL-2+ with Libtool exception",
+        "GPL-2+ with Libtool exception and GPL-3+ with Libtool exception and GPL-3+",
+        "GPL-3+",
+        "GPL-3+ with Autoconf exception",
+        "GPL-3+ with Libtool exception",
+        "JCG",
+        "MIT-XC",
+        "NeoSoft-permissive",
+        "OpenLDAP-2.8",
+        "OpenLDAP-2.8 and BSD-3-clause",
+        "OpenLDAP-2.8 and BSD-3-clause-variant",
+        "OpenLDAP-2.8 and BSD-4-clause-California",
+        "OpenLDAP-2.8 and Beerware",
+        "OpenLDAP-2.8 and Expat",
+        "OpenLDAP-2.8 and Expat-ISC",
+        "OpenLDAP-2.8 and Expat-UNM",
+        "OpenLDAP-2.8 and FSF-unlimited and GPL-2+ with Libtool exception",
+        "OpenLDAP-2.8 and JCG and UMich",
+        "OpenLDAP-2.8 and UMich",
+        "OpenLDAP-2.8 and UMich and F5",
+        "UMich",
+        "public-domain"
+      ],
+      "sha256": "b4081907f0d9a4110736fa6540dc8ca9d7d60a20878b5d78f84916cc04907bdc",
+      "version": "2.5.13+dfsg-5"
+    },
+    "liblerc4": {
+      "copyright": "/usr/share/doc/liblerc4/copyright",
+      "license_headers": [
+        "Apache-2.0"
+      ],
+      "sha256": "6c55caa8cb2c87c4f6fbe23c21e887a506455d81b5a8e98a7a62e6c81af39daf",
+      "version": "4.0.0+ds-2"
+    },
+    "libltdl7": {
+      "copyright": "/usr/share/doc/libltdl7/copyright",
+      "license_headers": [
+        "GFDL-NIV-1.3+",
+        "GPL-2+"
+      ],
+      "sha256": "89186d1b870fc70e23f3cac2ccfa657c1697a53c1386e85dbaaa2042d4b76048",
+      "version": "2.4.7-7~deb12u1"
+    },
+    "libmhash2": {
+      "copyright": "/usr/share/doc/libmhash2/copyright",
+      "license_headers": [],
+      "sha256": "7d2676617b1b9bf607818390727339cea90fe94fbafb36ee0db398f38ca876bd",
+      "version": "0.9.9.9-9"
+    },
+    "libmwaw-0.3-3": {
+      "copyright": "/usr/share/doc/libmwaw-0.3-3/copyright",
+      "license_headers": [
+        "BSD",
+        "MPL2.0 | LGPL-2+"
+      ],
+      "sha256": "25b242f47b7b21e9aabd49f0daa3e5efed228015482cff715ce8f33b1259208e",
+      "version": "0.3.21-1"
+    },
+    "libmythes-1.2-0": {
+      "copyright": "/usr/share/doc/libmythes-1.2-0/copyright",
+      "license_headers": [],
+      "sha256": "5220dbb66eb21537c019a7f416f63f222ee415761b3f810b82aceb751dbe5b56",
+      "version": "2:1.2.5-1"
+    },
+    "libnghttp2-14": {
+      "copyright": "/usr/share/doc/libnghttp2-14/copyright",
+      "license_headers": [
+        "BSD-2-clause",
+        "Expat",
+        "GPL-3+ with autoconf exception",
+        "MIT",
+        "all-permissive"
+      ],
+      "sha256": "a34ae32a5eba61e535835a8de7c398f47e420247d339bc400a3b9c618ba29a3d",
+      "version": "1.52.0-1+deb12u3"
+    },
+    "libnpth0": {
+      "copyright": "/usr/share/doc/libnpth0/copyright",
+      "license_headers": [
+        "LGPL-2.1+"
+      ],
+      "sha256": "df6909abb38f4e84d237d8617e948bdbb391b2004ecf573863011d54a88ccf22",
+      "version": "1.6-3"
+    },
+    "libnspr4": {
+      "copyright": "/usr/share/doc/libnspr4/copyright",
+      "license_headers": [
+        "MPL-2.0"
+      ],
+      "sha256": "3c4fcc131809b2b6993513bfe4cf6f1ede391ec84f1d5ceca78fb75537b22452",
+      "version": "2:4.35-1"
+    },
+    "libnss3": {
+      "copyright": "/usr/share/doc/libnss3/copyright",
+      "license_headers": [
+        "BSD-3",
+        "MPL-2.0",
+        "Zlib",
+        "public-domain"
+      ],
+      "sha256": "3f450f9453233852b3a469a36a897cc68fb87be3e8b3a5ba64f63a7904528408",
+      "version": "2:3.87.1-1+deb12u4"
+    },
+    "libnumbertext-1.0-0": {
+      "copyright": "/usr/share/doc/libnumbertext-1.0-0/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC-BY-SA-3.0 or LGPL-3+ or BSD-3-clause",
+        "GPL-2+",
+        "LGPL-3+",
+        "LGPL-3+ or BSD-3-clause"
+      ],
+      "sha256": "0342152344ee057caac0ad25808f619ce42478459d1cf1aeba3557432f1e85a2",
+      "version": "1.0.11-1"
+    },
+    "libnumbertext-data": {
+      "copyright": "/usr/share/doc/libnumbertext-data/copyright",
+      "license_headers": [
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC-BY-SA-3.0 or LGPL-3+ or BSD-3-clause",
+        "GPL-2+",
+        "LGPL-3+",
+        "LGPL-3+ or BSD-3-clause"
+      ],
+      "sha256": "0342152344ee057caac0ad25808f619ce42478459d1cf1aeba3557432f1e85a2",
+      "version": "1.0.11-1"
+    },
+    "libodfgen-0.1-1": {
+      "copyright": "/usr/share/doc/libodfgen-0.1-1/copyright",
+      "license_headers": [
+        "MPL-2.0 | LGPL-2+"
+      ],
+      "sha256": "63f73b7891e9fc1dce229198670a83bc02050958e247dce091e6e50a86dab286",
+      "version": "0.1.8-2"
+    },
+    "libopenjp2-7": {
+      "copyright": "/usr/share/doc/libopenjp2-7/copyright",
+      "license_headers": [
+        "BSD-2",
+        "BSD-3",
+        "LIBPNG",
+        "LIBTIFF",
+        "LIBTIFF-GLARSON",
+        "LIBTIFF-PIXAR",
+        "MIT",
+        "ZLIB",
+        "public-domain"
+      ],
+      "sha256": "eee37e01db9d8eabac77a49dbacb9ea8962e5cfc98a35b87ee02cc81eef94f40",
+      "version": "2.5.0-2+deb12u3"
+    },
+    "liborc-0.4-0": {
+      "copyright": "/usr/share/doc/liborc-0.4-0/copyright",
+      "license_headers": [],
+      "sha256": "3601f6d868864e700ffd87005f75c813a8652db0563f32dc3891f8c3e77ac4ca",
+      "version": "1:0.4.33-2"
+    },
+    "liborcus-0.17-0": {
+      "copyright": "/usr/share/doc/liborcus-0.17-0/copyright",
+      "license_headers": [
+        "Expat",
+        "GPL-2",
+        "GPL-2 or GPL-3",
+        "GPL-2+",
+        "GPL-3",
+        "GPL-3+ with autoconf exception",
+        "MIT",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "897ec29c8bc2e7abe7ba8833ece6c9ffd002cc73c6c0f18bcf5208ec616c460c",
+      "version": "0.17.2-2+b2"
+    },
+    "liborcus-parser-0.17-0": {
+      "copyright": "/usr/share/doc/liborcus-parser-0.17-0/copyright",
+      "license_headers": [
+        "Expat",
+        "GPL-2",
+        "GPL-2 or GPL-3",
+        "GPL-2+",
+        "GPL-3",
+        "GPL-3+ with autoconf exception",
+        "MIT",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "897ec29c8bc2e7abe7ba8833ece6c9ffd002cc73c6c0f18bcf5208ec616c460c",
+      "version": "0.17.2-2+b2"
+    },
+    "libpixman-1-0": {
+      "copyright": "/usr/share/doc/libpixman-1-0/copyright",
+      "license_headers": [],
+      "sha256": "1b3fb5690861e15ca4fd6640fd4def4b2576617942eec04b6fcb7d8bc6c4c9da",
+      "version": "0.42.2-1"
+    },
+    "libpng16-16": {
+      "copyright": "/usr/share/doc/libpng16-16/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-3-clause",
+        "BSD-like-with-advertising-clause",
+        "GPL-2+",
+        "GPL-2+ or BSD-like-with-advertising-clause",
+        "expat",
+        "libpng",
+        "libpng OR Apache-2.0 OR BSD-3-clause"
+      ],
+      "sha256": "68bd3997355bc44ccb97ff5e2bb146360e762c7d9c721945a4fabf77d1349e4a",
+      "version": "1.6.39-2+deb12u6"
+    },
+    "libpoppler126": {
+      "copyright": "/usr/share/doc/libpoppler126/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "GPL-2",
+        "GPL-2 or GPL-3",
+        "GPL-3"
+      ],
+      "sha256": "dad79f8e4b904808e65be744e3cd23303f050573c634a697ccb8696ef291eb63",
+      "version": "22.12.0-2+deb12u3"
+    },
+    "libpsl5": {
+      "copyright": "/usr/share/doc/libpsl5/copyright",
+      "license_headers": [
+        "Chromium",
+        "MIT",
+        "gnulib"
+      ],
+      "sha256": "bbafb0cf52d34465fc69f5ffd22d724224f6a2f28402c88b045c69d88af06aaf",
+      "version": "0.21.2-1"
+    },
+    "libraptor2-0": {
+      "copyright": "/usr/share/doc/libraptor2-0/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2.1+",
+        "LGPL-2.1+ or GPL-2+ or Apache-2.0",
+        "public-domain"
+      ],
+      "sha256": "9f6f0b00bc19dd2c401448178a03dd4a18bf4c3a56331bef4b35aa53f2542093",
+      "version": "2.0.15-4+deb12u1"
+    },
+    "librasqal3": {
+      "copyright": "/usr/share/doc/librasqal3/copyright",
+      "license_headers": [
+        "Apache-2.0+",
+        "GPL-2+",
+        "LGPL-2.1+",
+        "LGPL-2.1+ or GPL-2+ or Apache-2.0+",
+        "public-domain"
+      ],
+      "sha256": "3ce18a45743059032aa5aeda4c5945fb15eaf16a6b37eb7b65262501c0b0c0e1",
+      "version": "0.9.33-2"
+    },
+    "librdf0": {
+      "copyright": "/usr/share/doc/librdf0/copyright",
+      "license_headers": [],
+      "sha256": "45d354f03a3254ce70b6c5c440605cad2e654487e8f6ca4aa3746a59bb636873",
+      "version": "1.0.17-3"
+    },
+    "libreoffice-base-core": {
+      "copyright": "/usr/share/doc/libreoffice-base-core/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libreoffice-common": {
+      "copyright": "/usr/share/doc/libreoffice-common/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libreoffice-core": {
+      "copyright": "/usr/share/doc/libreoffice-core/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libreoffice-style-colibre": {
+      "copyright": "/usr/share/doc/libreoffice-style-colibre/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libreoffice-writer": {
+      "copyright": "/usr/share/doc/libreoffice-writer/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "librevenge-0.0-0": {
+      "copyright": "/usr/share/doc/librevenge-0.0-0/copyright",
+      "license_headers": [
+        "MPL-1.1 | GPL-3+ | LGPL-3+",
+        "MPL-2.0"
+      ],
+      "sha256": "cf2e2537a607b08cfc6ed41242559d057f15a9e7435b87ea3df8d551931737f6",
+      "version": "0.0.5-3"
+    },
+    "librtmp1": {
+      "copyright": "/usr/share/doc/librtmp1/copyright",
+      "license_headers": [],
+      "sha256": "4302abcc1ea1b6cbe8d19c79b892acf78878030220210707c19006828866207c",
+      "version": "2.4+20151223.gitfa8646d.1-2+b2"
+    },
+    "libsasl2-2": {
+      "copyright": "/usr/share/doc/libsasl2-2/copyright",
+      "license_headers": [
+        "BSD-2-clause",
+        "BSD-2-clause and MIT-CMU",
+        "BSD-2.2-clause",
+        "BSD-3-clause",
+        "BSD-3-clause-JANET",
+        "BSD-3-clause-JANET and BSD-4-clause",
+        "BSD-3-clause-PADL",
+        "BSD-3-clause-PADL and MIT-OpenVision",
+        "BSD-4-clause",
+        "BSD-4-clause and BSD-4-clause-KTH",
+        "BSD-4-clause and IBM-as-is",
+        "BSD-4-clause and MIT-Export",
+        "BSD-4-clause-KTH",
+        "BSD-4-clause-UC",
+        "FSFULLR",
+        "FSFULLR and MIT-CMU",
+        "GPL-3",
+        "GPL-3+",
+        "IBM-as-is",
+        "MIT-CMU",
+        "MIT-Export",
+        "MIT-OpenVision",
+        "OpenLDAP",
+        "OpenSSL",
+        "OpenSSL and SSLeay",
+        "RSA-MD",
+        "SSLeay"
+      ],
+      "sha256": "5e77ddcac7fb682d696bc4b034dc2869e5a9011e8c2ed3c570ab8db0f4506931",
+      "version": "2.1.28+dfsg-10+deb12u1"
+    },
+    "libsasl2-modules-db": {
+      "copyright": "/usr/share/doc/libsasl2-modules-db/copyright",
+      "license_headers": [
+        "BSD-2-clause",
+        "BSD-2-clause and MIT-CMU",
+        "BSD-2.2-clause",
+        "BSD-3-clause",
+        "BSD-3-clause-JANET",
+        "BSD-3-clause-JANET and BSD-4-clause",
+        "BSD-3-clause-PADL",
+        "BSD-3-clause-PADL and MIT-OpenVision",
+        "BSD-4-clause",
+        "BSD-4-clause and BSD-4-clause-KTH",
+        "BSD-4-clause and IBM-as-is",
+        "BSD-4-clause and MIT-Export",
+        "BSD-4-clause-KTH",
+        "BSD-4-clause-UC",
+        "FSFULLR",
+        "FSFULLR and MIT-CMU",
+        "GPL-3",
+        "GPL-3+",
+        "IBM-as-is",
+        "MIT-CMU",
+        "MIT-Export",
+        "MIT-OpenVision",
+        "OpenLDAP",
+        "OpenSSL",
+        "OpenSSL and SSLeay",
+        "RSA-MD",
+        "SSLeay"
+      ],
+      "sha256": "5e77ddcac7fb682d696bc4b034dc2869e5a9011e8c2ed3c570ab8db0f4506931",
+      "version": "2.1.28+dfsg-10+deb12u1"
+    },
+    "libsm6": {
+      "copyright": "/usr/share/doc/libsm6/copyright",
+      "license_headers": [],
+      "sha256": "333d829128c80619625f7e43a0ff0e79f36812b2b7ba12696eec9b4b42ce729b",
+      "version": "2:1.2.3-1"
+    },
+    "libssh2-1": {
+      "copyright": "/usr/share/doc/libssh2-1/copyright",
+      "license_headers": [
+        "BSD3"
+      ],
+      "sha256": "98978241c573785aa7c8504e399bb66cfb3c40c1f20507a0d3c7580bfbf9d8d4",
+      "version": "1.10.0-3+deb12u1"
+    },
+    "libstaroffice-0.0-0": {
+      "copyright": "/usr/share/doc/libstaroffice-0.0-0/copyright",
+      "license_headers": [
+        "BSD",
+        "MPL2.0 | LGPL-2+"
+      ],
+      "sha256": "716652f0a3c86f202ad99d3897500bd5280bfb228cda77810514556a08628afb",
+      "version": "0.0.7-1"
+    },
+    "libtiff6": {
+      "copyright": "/usr/share/doc/libtiff6/copyright",
+      "license_headers": [
+        "Hylafax"
+      ],
+      "sha256": "d73e31b03a0d7a515851601c19fee5792c7db03a312efacae146ddf9c91f86f1",
+      "version": "4.5.0-6+deb12u5"
+    },
+    "libuno-cppu3": {
+      "copyright": "/usr/share/doc/libuno-cppu3/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libuno-cppuhelpergcc3-3": {
+      "copyright": "/usr/share/doc/libuno-cppuhelpergcc3-3/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libuno-purpenvhelpergcc3-3": {
+      "copyright": "/usr/share/doc/libuno-purpenvhelpergcc3-3/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libuno-sal3": {
+      "copyright": "/usr/share/doc/libuno-sal3/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libuno-salhelpergcc3-3": {
+      "copyright": "/usr/share/doc/libuno-salhelpergcc3-3/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "libunwind8": {
+      "copyright": "/usr/share/doc/libunwind8/copyright",
+      "license_headers": [
+        "Expat",
+        "GPL-2+"
+      ],
+      "sha256": "977d981f5677652884b09cccef6b62f992aa9c74b7a748bfe9863a703f5aed58",
+      "version": "1.6.2-3"
+    },
+    "libwebp7": {
+      "copyright": "/usr/share/doc/libwebp7/copyright",
+      "license_headers": [],
+      "sha256": "01eb328708a9454061dd13931b19135e1c2c6251a7e6a6d0efc4b9bc436109c7",
+      "version": "1.2.4-0.2+deb12u1"
+    },
+    "libwpd-0.10-10": {
+      "copyright": "/usr/share/doc/libwpd-0.10-10/copyright",
+      "license_headers": [
+        "MPL-2.0 | LGPL-2+"
+      ],
+      "sha256": "27d757fbad1aa6bec2c0b1e3da384860155be846fd5bb1914cecd79e28aa6b94",
+      "version": "0.10.3-2+b1"
+    },
+    "libwpg-0.3-3": {
+      "copyright": "/usr/share/doc/libwpg-0.3-3/copyright",
+      "license_headers": [],
+      "sha256": "63c22a70a80afa6da251eac7946d15865e8f8e6c59f0892c8f940b0c1b0de48e",
+      "version": "0.3.3-1"
+    },
+    "libwps-0.4-4": {
+      "copyright": "/usr/share/doc/libwps-0.4-4/copyright",
+      "license_headers": [
+        "LGPL-2.1+",
+        "MPL-2.0",
+        "MPL-2.0 or LGPL-2.1+"
+      ],
+      "sha256": "8fdf001f6fd3efb437cb4b9c92a5af5a43c9c13d1b587f839e63409af0145daa",
+      "version": "0.4.13-1"
+    },
+    "libx11-6": {
+      "copyright": "/usr/share/doc/libx11-6/copyright",
+      "license_headers": [],
+      "sha256": "0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    "libx11-data": {
+      "copyright": "/usr/share/doc/libx11-data/copyright",
+      "license_headers": [],
+      "sha256": "0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    "libx11-xcb1": {
+      "copyright": "/usr/share/doc/libx11-xcb1/copyright",
+      "license_headers": [],
+      "sha256": "0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    "libxau6": {
+      "copyright": "/usr/share/doc/libxau6/copyright",
+      "license_headers": [],
+      "sha256": "118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a",
+      "version": "1:1.0.9-1"
+    },
+    "libxcb-render0": {
+      "copyright": "/usr/share/doc/libxcb-render0/copyright",
+      "license_headers": [],
+      "sha256": "4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80",
+      "version": "1.15-1"
+    },
+    "libxcb-shm0": {
+      "copyright": "/usr/share/doc/libxcb-shm0/copyright",
+      "license_headers": [],
+      "sha256": "4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80",
+      "version": "1.15-1"
+    },
+    "libxcb1": {
+      "copyright": "/usr/share/doc/libxcb1/copyright",
+      "license_headers": [],
+      "sha256": "4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80",
+      "version": "1.15-1"
+    },
+    "libxdmcp6": {
+      "copyright": "/usr/share/doc/libxdmcp6/copyright",
+      "license_headers": [],
+      "sha256": "1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e",
+      "version": "1:1.1.2-3"
+    },
+    "libxext6": {
+      "copyright": "/usr/share/doc/libxext6/copyright",
+      "license_headers": [],
+      "sha256": "bc57e445ca1d9fe082c8d54189dd411ff26caa8552c9c63d44ea06a982f32124",
+      "version": "2:1.3.4-1+b1"
+    },
+    "libxinerama1": {
+      "copyright": "/usr/share/doc/libxinerama1/copyright",
+      "license_headers": [],
+      "sha256": "e49d9732f261b3ffcb50c40914bd9d144de5557dad9b2ae20dbe8e3c5b3d17fb",
+      "version": "2:1.1.4-3"
+    },
+    "libxml2": {
+      "copyright": "/usr/share/doc/libxml2/copyright",
+      "license_headers": [
+        "ISC",
+        "MIT-1"
+      ],
+      "sha256": "ee746b96cfa5be73c3ea3e4cfb1285e9b315d4c9267f99b2ee9c5d911d9fe3f4",
+      "version": "2.9.14+dfsg-1.3~deb12u6"
+    },
+    "libxmlsec1": {
+      "copyright": "/usr/share/doc/libxmlsec1/copyright",
+      "license_headers": [],
+      "sha256": "c8087695b08db8176cda995f660c4d91ca42ea2aa92f736b59f6a48862921313",
+      "version": "1.2.37-2"
+    },
+    "libxmlsec1-nss": {
+      "copyright": "/usr/share/doc/libxmlsec1-nss/copyright",
+      "license_headers": [],
+      "sha256": "c8087695b08db8176cda995f660c4d91ca42ea2aa92f736b59f6a48862921313",
+      "version": "1.2.37-2"
+    },
+    "libxrandr2": {
+      "copyright": "/usr/share/doc/libxrandr2/copyright",
+      "license_headers": [],
+      "sha256": "6d8e6239cfe9dd25bbeef06dcf0610d802ebbdc8968db87cf5adf00ff98927d4",
+      "version": "2:1.5.2-2+b1"
+    },
+    "libxrender1": {
+      "copyright": "/usr/share/doc/libxrender1/copyright",
+      "license_headers": [],
+      "sha256": "ed2a78123a5076b4f11da38cb1ffb85b5cb9fdc26b5746c517b1d7e7a9029704",
+      "version": "1:0.9.10-1.1"
+    },
+    "libxslt1.1": {
+      "copyright": "/usr/share/doc/libxslt1.1/copyright",
+      "license_headers": [],
+      "sha256": "4b82c8dd6e55001a5921bea1d6db20be5c51e5976d892e870324026c23f37b6f",
+      "version": "1.1.35-1+deb12u4"
+    },
+    "libyajl2": {
+      "copyright": "/usr/share/doc/libyajl2/copyright",
+      "license_headers": [
+        "ISC"
+      ],
+      "sha256": "b0a3a849e4055062939df1de9d957c639a6171188b70b511a76b661771c76775",
+      "version": "2.1.0-3+deb12u2"
+    },
+    "libzxing2": {
+      "copyright": "/usr/share/doc/libzxing2/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "CC0-1.0",
+        "Expat",
+        "LGPL-2.1 with Qt-LGPL-exception-1.1",
+        "LGPL-2.1 with Qt-LGPL-exception-1.1 or LGPL-3.0 with Qt-LGPL-exception-1.1",
+        "LGPL-3.0 with Qt-LGPL-exception-1.1"
+      ],
+      "sha256": "e98f1d586ae85f588abaababe05d46883b7e82c5698ab3d1c66135ff5a07f540",
+      "version": "1.4.0-3+b1"
+    },
+    "pinentry-curses": {
+      "copyright": "/usr/share/doc/pinentry-curses/copyright",
+      "license_headers": [
+        "GPL-2",
+        "GPL-2+",
+        "LGPL-3+",
+        "LGPL-3+ or GPL-2+",
+        "X11"
+      ],
+      "sha256": "77de76c8641705a00dd174939155bc26b6cfa03e3d6a2d8d41990940a59fad82",
+      "version": "1.2.1-1"
+    },
+    "sensible-utils": {
+      "copyright": "/usr/share/doc/sensible-utils/copyright",
+      "license_headers": [
+        "All-permissive",
+        "GPL-2+",
+        "configure",
+        "installsh"
+      ],
+      "sha256": "a3f046d279b767f56f9bfbd7bdc66561be99da2c52a4d78cda108c58f975f1b5",
+      "version": "0.0.17+nmu1"
+    },
+    "ucf": {
+      "copyright": "/usr/share/doc/ucf/copyright",
+      "license_headers": [
+        "GPL-2"
+      ],
+      "sha256": "67dd4031ca283ba2f0def195329740f237e7ba30ef26e3dce3afa7f73cb62c8b",
+      "version": "3.0043+nmu1+deb12u1"
+    },
+    "uno-libs-private": {
+      "copyright": "/usr/share/doc/uno-libs-private/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "ure": {
+      "copyright": "/usr/share/doc/ure/copyright",
+      "license_headers": [
+        "Apache-2.0",
+        "BSD-2-clause",
+        "BSD-3-clause",
+        "CC-BY-SA-3.0",
+        "CC0-1.0",
+        "Expat",
+        "GPL-2",
+        "GPL-2+",
+        "GPL-3+",
+        "LGPL-2",
+        "LGPL-3",
+        "LGPL-3+",
+        "MIT",
+        "MPL-1.1",
+        "MPL-1.1 or GPL-2 or LGPL-2",
+        "MPL-2.0",
+        "other"
+      ],
+      "sha256": "9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe",
+      "version": "4:7.4.7-1+deb12u14"
+    },
+    "x11-common": {
+      "copyright": "/usr/share/doc/x11-common/copyright",
+      "license_headers": [],
+      "sha256": "2badb73e6e70d0bd2e0b85d39ce18d3c66cfebc3e301720374fa20e6539c947d",
+      "version": "1:7.7+23"
+    }
+  },
+  "registry_sha256": "90e0159dead16c21adbf000014a46043c981ae097f041d92d8b19a52c2f2ed9a",
+  "wheels": {
+    "Mako": {
+      "metadata_only": "MIT",
+      "notices": {
+        "mako-1.4.3.dist-info/licenses/LICENSE": "8c1d171bc5d341ad9cd33d5e2c39b96a82c7bd49b3ae89a470c37e5822232054"
+      },
+      "version": "1.4.3"
+    },
+    "MarkupSafe": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+      },
+      "version": "3.0.4"
+    },
+    "PyYAML": {
+      "metadata_only": "MIT",
+      "notices": {
+        "pyyaml-6.0.5.dist-info/licenses/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+      },
+      "version": "6.0.5"
+    },
+    "SQLAlchemy": {
+      "metadata_only": "MIT",
+      "notices": {
+        "sqlalchemy-2.0.59.dist-info/licenses/AUTHORS": "dc1db0b5d17455adc37b693ff8e409c9a80f603e441695825518c36f786c963e",
+        "sqlalchemy-2.0.59.dist-info/licenses/LICENSE": "e862bb5b904fb5513c3e14288d7a25a12eb0ecc7847a0a965d310e9a955e7cb9"
+      },
+      "version": "2.0.59"
+    },
+    "alembic": {
+      "metadata_only": "MIT",
+      "notices": {
+        "alembic-1.20.1.dist-info/licenses/LICENSE": "6e68d94a03a0e3e327ddf3e86d1ebedc14eece3922022618fc246a36296fd0cc"
+      },
+      "version": "1.20.1"
+    },
+    "annotated-doc": {
+      "metadata_only": "MIT",
+      "notices": {
+        "annotated_doc-0.0.7.dist-info/licenses/LICENSE": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+      },
+      "version": "0.0.7"
+    },
+    "annotated-types": {
+      "metadata_only": "MIT",
+      "notices": {
+        "annotated_types-0.8.0.dist-info/licenses/LICENSE": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+      },
+      "version": "0.8.0"
+    },
+    "anyio": {
+      "metadata_only": "MIT",
+      "notices": {
+        "anyio-4.16.0.dist-info/licenses/LICENSE": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+      },
+      "version": "4.16.0"
+    },
+    "argon2-cffi": {
+      "metadata_only": "MIT",
+      "notices": {
+        "argon2_cffi-25.1.0.dist-info/licenses/LICENSE": "b6944d386e87ccf49d9632da083685a4b7624733e686a7fe283dd2d428341d77"
+      },
+      "version": "25.1.0"
+    },
+    "argon2-cffi-bindings": {
+      "metadata_only": "MIT",
+      "notices": {
+        "argon2_cffi_bindings-26.2.0.dist-info/licenses/LICENSE": "88707653d5414f2242d597302a769565107ac139817b8ca321b3928cc1346c50"
+      },
+      "version": "26.2.0"
+    },
+    "asyncpg": {
+      "metadata_only": "Apache-2.0",
+      "notices": {
+        "asyncpg-0.32.0.dist-info/licenses/LICENSE": "d9222d73fdac50992174076efa04f44f6fbcd9d56155a7c7092e98757042a6f6"
+      },
+      "version": "0.32.0"
+    },
+    "certifi": {
+      "metadata_only": "MPL-2.0",
+      "notices": {
+        "certifi-2026.11.20.dist-info/licenses/LICENSE": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+      },
+      "version": "2026.11.20"
+    },
+    "cffi": {
+      "metadata_only": "MIT-0",
+      "notices": {
+        "cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+      },
+      "version": "2.1.1"
+    },
+    "charset-normalizer": {
+      "metadata_only": "MIT",
+      "notices": {
+        "charset_normalizer-3.5.3.dist-info/licenses/LICENSE": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887"
+      },
+      "version": "3.5.3"
+    },
+    "click": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "click-8.5.1.dist-info/licenses/LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+      },
+      "version": "8.5.1"
+    },
+    "coloredlogs": {
+      "metadata_only": "MIT",
+      "notices": {
+        "coloredlogs-15.0.1.dist-info/LICENSE.txt": "0bef4ffb1855b65570304f2018c6d44e4bab97bd5df8716ecd7800014d717267"
+      },
+      "version": "15.0.1"
+    },
+    "colorlog": {
+      "metadata_only": "MIT License",
+      "notices": {
+        "colorlog-6.12.0.dist-info/licenses/LICENSE": "b1d9082bc483623fd59fc7279b457f0e40d942a76426cde257239e04dfe4125a"
+      },
+      "version": "6.12.0"
+    },
+    "cryptography": {
+      "metadata_only": "Apache-2.0 OR BSD-3-Clause",
+      "notices": {
+        "cryptography-51.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+        "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+        "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+      },
+      "version": "51.0.1"
+    },
+    "et_xmlfile": {
+      "metadata_only": "MIT",
+      "notices": {
+        "et_xmlfile-2.0.0.dist-info/LICENCE.python": "4ccdaaebc0f44b83720ec0399bb7ab329adce067dd62f73c5535a2dc05628ab2",
+        "et_xmlfile-2.0.0.dist-info/LICENCE.rst": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+      },
+      "version": "2.0.0"
+    },
+    "fastapi": {
+      "metadata_only": "MIT",
+      "notices": {
+        "fastapi-0.168.3.dist-info/licenses/LICENSE": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+      },
+      "version": "0.168.3"
+    },
+    "flatbuffers": {
+      "metadata_only": "Apache 2.0",
+      "notices": {
+        "flatbuffers-26.12.11.dist-info/licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "version": "26.12.11"
+    },
+    "greenlet": {
+      "metadata_only": "MIT AND PSF-2.0",
+      "notices": {
+        "greenlet-3.5.6.dist-info/licenses/LICENSE": "769831d6e5dfaf2c20802faccff1fafb4c2025dd8f6253dfa47fcad59d4d0979",
+        "greenlet-3.5.6.dist-info/licenses/LICENSE.PSF": "e5ff3c23c110e494cd7d736c10fd96d462457bafeca310840db6527298c7d46b"
+      },
+      "version": "3.5.6"
+    },
+    "h11": {
+      "metadata_only": "MIT",
+      "notices": {
+        "h11-0.16.0.dist-info/licenses/LICENSE.txt": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+      },
+      "version": "0.16.0"
+    },
+    "humanfriendly": {
+      "metadata_only": "MIT",
+      "notices": {
+        "humanfriendly-10.1.dist-info/LICENSE.txt": "4ac48f4117809f2734066150450f120b3bb110ac1d3b32170795e0560dbbc1f5"
+      },
+      "version": "10.1"
+    },
+    "idna": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "idna-3.22.dist-info/licenses/LICENSE.md": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+      },
+      "version": "3.22"
+    },
+    "lxml": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "lxml-6.2.1.dist-info/licenses/LICENSE.txt": "8fc2b568133516e46845d2147917adeee1648e70ae9ab5ed6c5417afef4ce855",
+        "lxml-6.2.1.dist-info/licenses/LICENSES.txt": "388fa99f3bde4447cd5a4cbb114037be026854db6cfe89e112691c1d8abdcf3c"
+      },
+      "version": "6.2.1"
+    },
+    "mpmath": {
+      "metadata_only": "BSD",
+      "notices": {
+        "mpmath-1.3.0.dist-info/LICENSE": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7"
+      },
+      "version": "1.3.0"
+    },
+    "numpy": {
+      "metadata_only": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "notices": {
+        "numpy-1.26.4.dist-info/LICENSE.txt": "1107b0c831e918d4f1dbc28a33190c77215ef278d4a4c4009572088770d4334a",
+        "numpy/core/include/numpy/random/LICENSE.txt": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+        "numpy/ma/LICENSE": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+        "numpy/random/LICENSE.md": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f"
+      },
+      "version": "1.26.4"
+    },
+    "omegaconf": {
+      "metadata_only": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "notices": {
+        "omegaconf-2.4.0.dist-info/licenses/ATTRIBUTION/LICENSE-antlr4": "3db1fb3ee79a4b4f9918fc4d0f6133bf18a3cf787f126cd22f8aa9b862281c0c",
+        "omegaconf-2.4.0.dist-info/licenses/LICENSE": "b31375ed5d5cbe7ec2d0c4c14df8afa7a8e5501bbe25f70b6cbc461685f4b91a"
+      },
+      "version": "2.4.0"
+    },
+    "onnxruntime": {
+      "metadata_only": "MIT License",
+      "notices": {
+        "onnxruntime/LICENSE": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+        "onnxruntime/ThirdPartyNotices.txt": "e9e90971a8e75a9a8ac0c6412e29c1202d079998389915aa485f46c816c3b4cc"
+      },
+      "version": "1.23.2"
+    },
+    "opencv-python-headless": {
+      "metadata_only": "Apache 2.0",
+      "notices": {
+        "cv2/LICENSE-3RD-PARTY.txt": "4fc3c113d53e95da0f3c433655a67067b7310e53af31eb6d280e94cc6927a363",
+        "cv2/LICENSE.txt": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c",
+        "cv2/data/haarcascade_license_plate_rus_16stages.xml": "4d1c44bf7a1bc4e204fa25b046ed0acffd7f713cc13fe2958b6977125c60ddea",
+        "opencv_python_headless-4.11.0.86.dist-info/LICENSE-3RD-PARTY.txt": "4fc3c113d53e95da0f3c433655a67067b7310e53af31eb6d280e94cc6927a363",
+        "opencv_python_headless-4.11.0.86.dist-info/LICENSE.txt": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c"
+      },
+      "version": "4.11.0.86"
+    },
+    "openpyxl": {
+      "metadata_only": "MIT",
+      "notices": {
+        "openpyxl-3.1.5.dist-info/LICENCE.rst": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+      },
+      "version": "3.1.5"
+    },
+    "opentelemetry-api": {
+      "metadata_only": "Apache-2.0",
+      "notices": {
+        "opentelemetry_api-1.46.2.dist-info/licenses/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "version": "1.46.2"
+    },
+    "packaging": {
+      "metadata_only": "Apache-2.0 OR BSD-2-Clause",
+      "notices": {
+        "packaging-26.4.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "packaging-26.4.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "packaging-26.4.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+        "packaging/licenses/__init__.py": "e0184dcd384af0043325511a6871eabf6d49ce92d74fa90da678e28456373cb0",
+        "packaging/licenses/__pycache__/__init__.cpython-312.pyc": "7b442fffc4f95b41c93bce0f09d1c493ad6b08ec805680ec22de430b0faa9313",
+        "packaging/licenses/__pycache__/_spdx.cpython-312.pyc": "9bfda1b6fa3793d97e800c97a580da3cd1ea079f1a5dedde1ce2b67b8d617195",
+        "packaging/licenses/_spdx.py": "3535b48e8ea739daed1fed42f5a1814f5e6537516f749fb04846c75766a32c68"
+      },
+      "version": "26.4"
+    },
+    "pdfminer.six": {
+      "metadata_only": "MIT",
+      "notices": {
+        "pdfminer_six-20251230.dist-info/licenses/LICENSE": "f01e5d699a33766b5caf4a5099f2856aba4f3f75ea1df05dc0572b34b4bea8f2"
+      },
+      "version": "20251230"
+    },
+    "pdfplumber": {
+      "metadata_only": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices": {
+        "pdfplumber-0.11.9.dist-info/licenses/LICENSE.txt": "0d48994da4d1321e395b5e64a724ed4dec63fb96b88ac5b88fc014771e690821"
+      },
+      "version": "0.11.9"
+    },
+    "pillow": {
+      "metadata_only": "MIT-CMU",
+      "notices": {
+        "pillow-13.0.0.dist-info/licenses/LICENSE": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce"
+      },
+      "version": "13.0.0"
+    },
+    "protobuf": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "protobuf-7.37.0.dist-info/LICENSE": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
+      },
+      "version": "7.37.0"
+    },
+    "pyclipper": {
+      "metadata_only": "MIT",
+      "notices": {
+        "pyclipper-1.4.0.dist-info/licenses/LICENSE": "32ee7398e3123736fd14e9f08287edc2d97ace102ab54d8dc4edc8d31c651fa8"
+      },
+      "version": "1.4.0"
+    },
+    "pycparser": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "pycparser-3.12.dist-info/licenses/LICENSE": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+      },
+      "version": "3.12"
+    },
+    "pydantic": {
+      "metadata_only": "MIT",
+      "notices": {
+        "pydantic-2.14.4.dist-info/licenses/LICENSE": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+      },
+      "version": "2.14.4"
+    },
+    "pydantic_core": {
+      "metadata_only": "MIT",
+      "notices": {
+        "pydantic_core-2.50.5.dist-info/licenses/LICENSE": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+      },
+      "version": "2.50.5"
+    },
+    "pypdf": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "pypdf-6.21.4.dist-info/licenses/LICENSE": "a97ac230e5f33ef10a5367a850eb01f91f1a0b064e34742c7794d2294557f524"
+      },
+      "version": "6.21.4"
+    },
+    "pypdfium2": {
+      "metadata_only": "BSD-3-Clause, Apache-2.0, dependency licenses",
+      "notices": {
+        "pypdfium2-5.13.0.dist-info/licenses/LICENSES/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "pypdfium2-5.13.0.dist-info/licenses/LICENSES/BSD-3-Clause.txt": "a6d11f0694c0137e9b02924b9d33a159f6c72f220fa4655bb2e1ea3654377d39",
+        "pypdfium2-5.13.0.dist-info/licenses/LICENSES/CC-BY-4.0.txt": "419896aea50c15d6e40c5b4baf4bd346f78223b9a354c7357ad00262afdc08ec",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/abseil.txt": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/agg23.txt": "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/fast_float.txt": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/freetype.txt": "f4b133e25df1f86ad3ffea453aa0e613f0474f34778dbbb3e437e7b2724937d8",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/icu.txt": "e55522d81edc687a341a4411e0776e54ca654e90147f354a90458aaced4116af",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/lcms.txt": "7312b68c5b25e9bf2b828706fb4e29588f22705112f411fd42e1f7d84c3d139a",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/libjpeg_turbo.ijg": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/libjpeg_turbo.md": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/libopenjpeg.txt": "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/libpng.txt": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/libtiff.txt": "92b72ba97e6c2749c2a94bc0ef646b47080217f1e772a482b33cf5a5f98a6506",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/llvm-libc.txt": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/pdfium-binaries.txt": "ba26c1263131696b86c10496b5066b918a20b7161822a80c274d0080105f6c93",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/pdfium.txt": "961eacd9633fff6d051db7208b755e9210e30efac7adec3e6a6d52798f0ccf0e",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/simdutf.txt": "fc8dbc04e03ad4efc08a647ffe7f995b811a95bc04c0e85a56d5277c6593fa5f",
+        "pypdfium2-5.13.0.dist-info/licenses/data/linux_x64/BUILD_LICENSES/zlib.txt": "33fd641c9f3b0e0be64bc78fea9e94807674cdd70c48477599226cb8956565fe"
+      },
+      "version": "5.13.0"
+    },
+    "python-docx": {
+      "metadata_only": "MIT",
+      "notices": {
+        "python_docx-1.2.0.dist-info/licenses/LICENSE": "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132"
+      },
+      "version": "1.2.0"
+    },
+    "rapidocr": {
+      "metadata_only": "Apache-2.0",
+      "notices": {
+        "rapidocr-3.10.1.dist-info/licenses/LICENSE": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333",
+        "rapidocr-3.10.1.dist-info/licenses/MODEL_LICENSES.md": "7eb62bd5765467f8b6f1b610054b414c0e21cb9e32b1b70fb487b13363e6798a"
+      },
+      "version": "3.10.1"
+    },
+    "requests": {
+      "metadata_only": "Apache-2.0",
+      "notices": {
+        "requests-2.34.2.dist-info/licenses/LICENSE": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+        "requests-2.34.2.dist-info/licenses/NOTICE": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+      },
+      "version": "2.34.2"
+    },
+    "shapely": {
+      "metadata_only": "BSD 3-Clause",
+      "notices": {
+        "shapely-2.0.7.dist-info/LICENSE.txt": "4a207eac9bf257ed286e1c6f0fce253d1abfdb134fc61ec855e37f5692a3f754",
+        "shapely-2.0.7.dist-info/LICENSE_GEOS": "c700970fdef20aaec75f80b911e204d4bf56e76f8b1446e78d23c691bb68f4e9"
+      },
+      "version": "2.0.7"
+    },
+    "six": {
+      "metadata_only": "MIT",
+      "notices": {
+        "six-1.17.0.dist-info/LICENSE": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0"
+      },
+      "version": "1.17.0"
+    },
+    "starlette": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "starlette-1.10.0.dist-info/licenses/LICENSE.md": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+      },
+      "version": "1.10.0"
+    },
+    "sympy": {
+      "metadata_only": "BSD",
+      "notices": {
+        "sympy-1.14.0.dist-info/licenses/AUTHORS": "82b1038521b0696c63c90b31ed4a0a2c9c4c16871c648b157b07ca44b6f18f8d",
+        "sympy-1.14.0.dist-info/licenses/LICENSE": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286",
+        "sympy/parsing/latex/LICENSE.txt": "007bc30a58fa40a996e772047120de4eaf31f5110e4f9c3b5f93fcdfbe2eaca1"
+      },
+      "version": "1.14.0"
+    },
+    "tqdm": {
+      "metadata_only": "MPL-2.0 AND MIT",
+      "notices": {
+        "tqdm-4.70.2.dist-info/licenses/LICENCE": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de"
+      },
+      "version": "4.70.2"
+    },
+    "typing-inspection": {
+      "metadata_only": "MIT",
+      "notices": {
+        "typing_inspection-0.4.5.dist-info/licenses/LICENSE": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+      },
+      "version": "0.4.5"
+    },
+    "typing_extensions": {
+      "metadata_only": "PSF-2.0",
+      "notices": {
+        "typing_extensions-4.16.0.dist-info/licenses/LICENSE": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+      },
+      "version": "4.16.0"
+    },
+    "urllib3": {
+      "metadata_only": "MIT",
+      "notices": {
+        "urllib3-2.8.1.dist-info/licenses/LICENSE.txt": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+      },
+      "version": "2.8.1"
+    },
+    "uvicorn": {
+      "metadata_only": "BSD-3-Clause",
+      "notices": {
+        "uvicorn-0.58.0.dist-info/licenses/LICENSE.md": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+      },
+      "version": "0.58.0"
+    },
+    "xlrd": {
+      "metadata_only": "BSD",
+      "notices": {
+        "xlrd-2.0.1.dist-info/LICENSE": "b5a5dbce60265e305a815a6cb83ed07f24519d8ba644f2a307994488bced8815"
+      },
+      "version": "2.0.1"
+    },
+    "xlwt": {
+      "metadata_only": "BSD",
+      "notices": {
+        "/usr/share/doc/biztoolbox-oss/xlwt-1.3.0/licenses.rst": "7f7b66f23fdac4f68fe3b342dd16b329d511017a901784a5ceb83f505f2de7c6"
+      },
+      "version": "1.3.0"
+    }
+  }
+}

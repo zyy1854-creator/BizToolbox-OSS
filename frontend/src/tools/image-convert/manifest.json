@@ -1,0 +1,12 @@
+{
+  "id": "image-convert",
+  "name": "图片格式转换",
+  "category": "图片",
+  "description": "在 PNG、JPEG 与 WebP 格式间转换。JPEG 将透明区域填为白色。",
+  "aliases": ["jpg", "png", "webp"],
+  "icon": "image",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

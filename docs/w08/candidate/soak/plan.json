@@ -1,0 +1,15 @@
+{
+  "init": true,
+  "seconds": 100,
+  "warmup": 10,
+  "window": 20,
+  "rate": 2.0,
+  "job_interval": 5,
+  "renew": 30,
+  "profile": "mixed",
+  "samples_sha256": {
+    "i": "e92b0a409a3997f2bec9abd7af68ae397bd330d20a7d4c5131726a24f2d30efb",
+    "o": "edf51c0a65970d3b36eda0e36ed62c57f4806f0123edae17136a6f60adbe8dd6",
+    "s": "2843c3c6a0f2dd6ee17ad392f92060cd1f6e5e1600e79340271a4a5aa04278a3"
+  }
+}

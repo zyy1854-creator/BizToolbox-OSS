@@ -1,0 +1,12 @@
+{
+  "id": "url-codec",
+  "name": "URL 编解码",
+  "category": "文本与编码",
+  "description": "按 URI 组件规则转换空格、中文和特殊字符。",
+  "aliases": ["URI", "百分号"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

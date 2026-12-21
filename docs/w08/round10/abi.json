@@ -1,0 +1,240 @@
+{
+  "scope": "isolated_single_library",
+  "distribution_approved": false,
+  "restored": true,
+  "tested": 27,
+  "passed": 27,
+  "libraries": {
+    "numpy.libs/libgfortran-040039e1.so.5.0.0": [
+      {
+        "source": "deps/libgfortran5/usr/lib/x86_64-linux-gnu/libgfortran.so.5.0.0",
+        "sha256": "59811b6f7cff9cc414fcca4f5c29deaed251d410a2384602f323cf011a845877",
+        "error": null
+      }
+    ],
+    "numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": [
+      {
+        "source": "deps/libopenblas64-0-pthread/usr/lib/x86_64-linux-gnu/openblas64-pthread/libopenblas64p-r0.3.21.so",
+        "sha256": "35f70edb9ed2661b7ef0b2cf501445cb717a6d443e54bda600a4f975136f6644",
+        "error": "ImportError: <wheel>/numpy/core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so: undefined symbol: cblas_sgemm64_"
+      },
+      {
+        "source": "alternates/numpy.libs/libopenblas64_p",
+        "sha256": "554bde1d8a0c71d8dc21ae74de05c44da4fff5dbc6791a819f6acf5adfe90bd9",
+        "error": null
+      }
+    ],
+    "numpy.libs/libquadmath-96973f99.so.0.0.0": [
+      {
+        "source": "deps/libquadmath0/usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0",
+        "sha256": "8c3e12967a5e6dccb0dc2a2b92f415d76ab2b90bea645eb5ec8a01531d01cefb",
+        "error": null
+      }
+    ],
+    "opencv_python_headless.libs/libcrypto-8c1ab3ad.so.1.1": [
+      {
+        "source": "extra/openssl-OpenSSL_1_1_1w/libcrypto.so",
+        "sha256": "eb0b5a87e6a952ba3f4bf552d2c6d121b043ca8acf235e3114415b6e87a6026a",
+        "error": null
+      }
+    ],
+    "opencv_python_headless.libs/libgfortran-91cc3cb1.so.3.0.0": [
+      {
+        "source": "deps/libgfortran.so.3",
+        "sha256": "91cc3cb199a4ccb9e7252a845fde3ba1f84efec17b42051242ac25a40ed0d1d0",
+        "error": null
+      }
+    ],
+    "opencv_python_headless.libs/libopenblas-r0-f650aae0.3.3.so": [
+      {
+        "source": "deps/libopenblas0-pthread/usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.21.so",
+        "sha256": "234bd1960ceeed3c44b275ba10583407ed7b9760d45d33d743420f70c46a0745",
+        "error": null
+      }
+    ],
+    "opencv_python_headless.libs/libpng16-ef62451c.so.16.44.0": [
+      {
+        "source": "deps/libpng16-16/usr/lib/x86_64-linux-gnu/libpng16.so.16.39.0",
+        "sha256": "8a6b5ae14e223d7c01bf09988ea9631c38fd5c898df6d330c343654b76414897",
+        "error": null
+      }
+    ],
+    "opencv_python_headless.libs/libquadmath-96973f99.so.0.0.0": [
+      {
+        "source": "deps/libquadmath0/usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0",
+        "sha256": "8c3e12967a5e6dccb0dc2a2b92f415d76ab2b90bea645eb5ec8a01531d01cefb",
+        "error": null
+      }
+    ],
+    "opencv_python_headless.libs/libssl-28bef1ac.so.1.1": [
+      {
+        "source": "extra/openssl-OpenSSL_1_1_1w/libssl.so",
+        "sha256": "6271dd85f0fee0074e456613fc32d0b17514c39fcc5aee2d023ea19a5e92545f",
+        "error": "ImportError: libcrypto.so.1.1: cannot open shared object file: No such file or directory"
+      },
+      {
+        "source": "extra/openssl-OpenSSL_1_1_1w/libssl.so",
+        "alias": "libcrypto.so.1.1",
+        "sha256": "6271dd85f0fee0074e456613fc32d0b17514c39fcc5aee2d023ea19a5e92545f",
+        "error": null
+      }
+    ],
+    "opencv_python_headless.libs/libvpx-9f572e11.so.9.1.0": [
+      {
+        "source": "extra/libvpx-1.15.0/libvpx.so",
+        "sha256": "fbe810da4f328e00fa5fffb4b130bc4530b98f8e5427667e8f26b525ffe84ea6",
+        "error": "ImportError: <wheel>/cv2/../opencv_python_headless.libs/libavcodec-76c43bf0.so.59.37.100: undefined symbol: vpx_codec_vp9_cx"
+      },
+      {
+        "source": "alternates/opencv_python_headless.libs/libvpx",
+        "sha256": "4afa3bcaf541262d7816a594fdd9f0bb24c7e8a7d536781b2cf2766dd7933e52",
+        "error": null
+      }
+    ],
+    "pillow.libs/libXau-154567c4.so.6.0.0": [
+      {
+        "source": "deps/libxau6/usr/lib/x86_64-linux-gnu/libXau.so.6.0.0",
+        "sha256": "833aa73cf8f645330907d5923fcbf380e0895ab2551d522b41b0308747a51e27",
+        "error": null
+      }
+    ],
+    "pillow.libs/libavif-c6062d5f.so.16.4.2": [
+      {
+        "source": "extra/libavif-1.4.2/out/libavif.so",
+        "sha256": "60125b8927bea406643a5a84e451885db93fabe54ecb014f2882545faf84ea5f",
+        "error": null
+      }
+    ],
+    "pillow.libs/libbrotlicommon-53534446.so.1.2.0": [
+      {
+        "source": "deps/libbrotli1/usr/lib/x86_64-linux-gnu/libbrotlicommon.so.1.0.9",
+        "sha256": "7a22eb878ad6033f1ee0908faeb5d665aa0809a1da2eb6f49bf37081cfff888a",
+        "error": "ImportError: <wheel>/PIL/../pillow.libs/libbrotlidec-7e5462ba.so.1.2.0: undefined symbol: BrotliSharedDictionaryDestroyInstance"
+      },
+      {
+        "source": "alternates/pillow.libs/libbrotlicommon",
+        "sha256": "e0045a98984d806375fc63080ccef827caefada469fb932516b04228cb9eaf34",
+        "error": null
+      }
+    ],
+    "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0": [
+      {
+        "source": "deps/libbrotli1/usr/lib/x86_64-linux-gnu/libbrotlidec.so.1.0.9",
+        "sha256": "0ed56000cc214627a4f00af7b7a20c86ffdc9de4d81d56ce12cba637ab9b3ff0",
+        "error": null
+      }
+    ],
+    "pillow.libs/libfreetype-57f805ba.so.6.20.6": [
+      {
+        "source": "deps/libfreetype6/usr/lib/x86_64-linux-gnu/libfreetype.so.6.18.3",
+        "sha256": "5c691e2297772f84647dc07392a1a5d682ff4a190b057df34cd26bd2c4a27179",
+        "error": null
+      }
+    ],
+    "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0": [
+      {
+        "source": "deps/libharfbuzz0b/usr/lib/x86_64-linux-gnu/libharfbuzz.so.0.60000.0",
+        "sha256": "1b55afd639cdf32fef66721032a29ee02b9c5af5527845cf53d185bc5413df1a",
+        "error": "ImportError: <wheel>/PIL/_imagingft.cpython-312-x86_64-linux-gnu.so: undefined symbol: hb_ft_font_get_ft_face"
+      },
+      {
+        "source": "alternates/pillow.libs/libharfbuzz",
+        "sha256": "4562cfcfd18935324ba3ac74a944898b867ab87a56e925ab3e351ba773f1513e",
+        "error": "ImportError: <wheel>/PIL/_imagingft.cpython-312-x86_64-linux-gnu.so: undefined symbol: hb_ft_font_get_ft_face"
+      },
+      {
+        "source": "alternates/pillow.libs/libharfbuzz-rebuilt",
+        "sha256": "564699a4cdc8c0af4a9d0b9684d684b6ec596300210e36ac6710d71a91306e71",
+        "error": null
+      }
+    ],
+    "pillow.libs/libjpeg-6dc8d115.so.62.4.0": [
+      {
+        "source": "deps/libjpeg62-turbo/usr/lib/x86_64-linux-gnu/libjpeg.so.62.3.0",
+        "sha256": "dad87949ccad2be7e40a02986306087fdcfb35ccaadd59aea923a3f96d290eec",
+        "error": "ImportError: <wheel>/PIL/../pillow.libs/libtiff-20b7e810.so.6.3.0: undefined symbol: jpeg12_read_scanlines, version LIBJPEG_6.2"
+      },
+      {
+        "source": "alternates/pillow.libs/libjpeg",
+        "sha256": "7d3981b78e4d9485df45c1a654e18ca8911de6cfa94814cef022a1a8e9c4f880",
+        "error": null
+      }
+    ],
+    "pillow.libs/liblcms2-88eaba2f.so.2.0.19": [
+      {
+        "source": "deps/liblcms2-2/usr/lib/x86_64-linux-gnu/liblcms2.so.2.0.14",
+        "sha256": "30a1a2ecb523474ab66b9dffa8f3920ea549d8cd851eb38bd55b41836b22d590",
+        "error": null
+      }
+    ],
+    "pillow.libs/liblzma-de26b416.so.5.8.4": [
+      {
+        "source": "deps/liblzma5/lib/x86_64-linux-gnu/liblzma.so.5.4.1",
+        "sha256": "983464a4e0e840f85b519cb7b6153b60c75d6473f4d4c32a5a37b3f9894c52c3",
+        "error": null
+      }
+    ],
+    "pillow.libs/libopenjp2-e530e1bf.so.2.5.4": [
+      {
+        "source": "deps/libopenjp2-7/usr/lib/x86_64-linux-gnu/libopenjp2.so.2.5.0",
+        "sha256": "a666217fc2c9835acff70422584d9947e8c43c97c23f2a95dc581e64e3f2ca5f",
+        "error": null
+      }
+    ],
+    "pillow.libs/libpng16-1d1ba958.so.16.58.0": [
+      {
+        "source": "deps/libpng16-16/usr/lib/x86_64-linux-gnu/libpng16.so.16.39.0",
+        "sha256": "8a6b5ae14e223d7c01bf09988ea9631c38fd5c898df6d330c343654b76414897",
+        "error": null
+      }
+    ],
+    "pillow.libs/libsharpyuv-0066295b.so.0.1.2": [
+      {
+        "source": "extra/libwebp-1.6.0/out/libsharpyuv.so",
+        "sha256": "6d8fdf0bee9aa50159befbdd920149f6d15349d2702f91d4a70d0eea8e4bd4ac",
+        "error": null
+      }
+    ],
+    "pillow.libs/libtiff-20b7e810.so.6.3.0": [
+      {
+        "source": "deps/libtiff6/usr/lib/x86_64-linux-gnu/libtiff.so.6.0.0",
+        "sha256": "c83da163e7e742312d4b9f989bc409334d6fbf1550dbb28c86cf06f9e2cc0d13",
+        "error": "ImportError: libjpeg.so.62: cannot open shared object file: No such file or directory"
+      },
+      {
+        "source": "deps/libtiff6/usr/lib/x86_64-linux-gnu/libtiff.so.6.0.0",
+        "alias": "libjpeg.so.62",
+        "sha256": "c83da163e7e742312d4b9f989bc409334d6fbf1550dbb28c86cf06f9e2cc0d13",
+        "error": null
+      }
+    ],
+    "pillow.libs/libwebp-51b0b3f7.so.7.2.0": [
+      {
+        "source": "extra/libwebp-1.6.0/out/libwebp.so",
+        "sha256": "7f268cc0272e88c84e2121ec17b337c153089d1b7bf5179260bae86df43054e7",
+        "error": null
+      }
+    ],
+    "pillow.libs/libwebpdemux-9fe2abcc.so.2.0.17": [
+      {
+        "source": "extra/libwebp-1.6.0/out/libwebpdemux.so",
+        "sha256": "94a7181a068e1d2f0f8d4236791756de0602af974fc40d2c25a8635c84f909e5",
+        "error": null
+      }
+    ],
+    "pillow.libs/libwebpmux-8fb1c9f6.so.3.1.2": [
+      {
+        "source": "extra/libwebp-1.6.0/out/libwebpmux.so",
+        "sha256": "497135a3f84fd6dbfc1cd99717efbf5b5cb4b714d761f3e8868354620c7a051c",
+        "error": null
+      }
+    ],
+    "pillow.libs/libxcb-9065bb12.so.1.1.0": [
+      {
+        "source": "deps/libxcb1/usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0",
+        "sha256": "35e218293d7c1f65b765337b92c6425f3495e80f5973058d8847fa08258cb97e",
+        "error": null
+      }
+    ]
+  }
+}

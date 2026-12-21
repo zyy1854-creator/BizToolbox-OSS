@@ -1,0 +1,34 @@
+{
+  "worker": "sha256:712860c402e6f2a1a04044760715d836c355336842e3e6de079611f699e17976",
+  "script": "tests/conversion/check.py",
+  "verified_results": [
+    "pdf-merge ['pages.pdf', 'chinese.pdf'] pdf",
+    "pdf-split ['pages.pdf'] pdf",
+    "pdf-split ['pages.pdf'] zip",
+    "pdf-split ['pages.pdf'] PAGE_RANGE",
+    "pdf-rotate ['pages.pdf'] pdf",
+    "pdf-compress ['tiny.pdf'] pdf",
+    "pdf-compress ['streams.pdf'] pdf",
+    "pdf-to-image ['pages.pdf'] zip",
+    "pdf-to-word ['chinese.pdf'] docx",
+    "pdf-to-word ['locked.pdf'] ENCRYPTED",
+    "pdf-to-word ['mixed.pdf'] docx",
+    "word-to-pdf ['pages.docx'] pdf",
+    "word-to-pdf ['contract.docx'] pdf",
+    "excel-merge ['a.xlsx', 'b.xlsx'] xlsx",
+    "excel-merge ['multi.xlsx'] xlsx",
+    "excel-split ['merged.xlsx'] zip",
+    "excel-convert ['multi.xlsx'] xls",
+    "excel-convert ['legacy.xls'] xlsx",
+    "excel-merge ['large.xlsx'] xlsx",
+    "excel-merge ['large.xlsx'] LIMIT",
+    "pdf-merge ['pages.pdf', 'broken.pdf'] INVALID_DOCUMENT",
+    "word-to-pdf ['broken.docx'] INVALID_DOCUMENT",
+    "excel-split ['broken.xlsx'] INVALID_DOCUMENT"
+  ],
+  "fixture_hashes": {
+    "mixed.pdf": "2843c3c6a0f2dd6ee17ad392f92060cd1f6e5e1600e79340271a4a5aa04278a3",
+    "contract.docx": "edf51c0a65970d3b36eda0e36ed62c57f4806f0123edae17136a6f60adbe8dd6",
+    "pages.docx": "5ed6bf6b2685523c4e3d618a7ef5f9f3a50216e37394064256ac5ef36a39b2c0"
+  }
+}

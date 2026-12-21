@@ -1,0 +1,9 @@
+{
+  "init": false,
+  "seconds": 90,
+  "warmup": 10,
+  "window": 15,
+  "rate": 2.0,
+  "job_interval": 10,
+  "renew": 30
+}

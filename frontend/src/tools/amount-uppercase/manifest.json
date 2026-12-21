@@ -1,0 +1,12 @@
+{
+  "id": "amount-uppercase",
+  "name": "金额大写",
+  "category": "办公",
+  "description": "人民币金额按十进制四舍五入至分，绝对值小于一万亿。",
+  "aliases": ["中文大写", "人民币"],
+  "icon": "office",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

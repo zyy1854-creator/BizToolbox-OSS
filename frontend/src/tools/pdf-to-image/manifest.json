@@ -1,0 +1,12 @@
+{
+  "id": "pdf-to-image",
+  "name": "PDF 转图片",
+  "category": "文档",
+  "description": "按页导出 150 DPI 的 PNG 图片，按页码打包为 ZIP。",
+  "aliases": ["png", "导出"],
+  "icon": "document",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

@@ -1,0 +1,20 @@
+{
+  "volumes": {
+    "jobdata": {
+      "driver": "local",
+      "driver_opts": {
+        "type": "tmpfs",
+        "device": "tmpfs",
+        "o": "size=392m,nr_inodes=96,uid=10001,gid=10001,mode=0700,nosuid,nodev,noexec"
+      }
+    },
+    "librarydata": {
+      "driver": "local",
+      "driver_opts": {
+        "type": "tmpfs",
+        "device": "tmpfs",
+        "o": "size=264m,nr_inodes=96,uid=10001,gid=10001,mode=0700,nosuid,nodev,noexec"
+      }
+    }
+  }
+}

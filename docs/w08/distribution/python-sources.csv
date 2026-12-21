@@ -1,0 +1,8 @@
+name,version,sha256,bytes,source
+certifi,2026.11.20,af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e,128901,https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz
+numpy,1.26.4,2a02aba9ed12e4ac4eb3ea9421c420301a0c6460d9830d74a9df87efa4912010,15786129,https://files.pythonhosted.org/packages/65/6e/09db70a523a96d25e115e71cc56a6f9031e7b8cd166c1ac8438307c14058/numpy-1.26.4.tar.gz
+opencv-python-headless,4.11.0.86,996eb282ca4b43ec6a3972414de0e2331f5d9cda2b41091a49739c19fb843798,95177929,https://files.pythonhosted.org/packages/36/2f/5b2b3ba52c864848885ba988f24b7f105052f68da9ab0e693cc7c25b0b30/opencv-python-headless-4.11.0.86.tar.gz
+pillow,13.0.0,cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510,47058631,https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz
+shapely,2.0.7,28fe2997aab9a9dc026dc6a355d04e85841546b2a5d232ed953e3321ab958ee5,283413,https://files.pythonhosted.org/packages/21/c0/a911d1fd765d07a2b6769ce155219a281bfbe311584ebe97340d75c5bdb1/shapely-2.0.7.tar.gz
+tqdm,4.70.2,ade66c02b42aad5b97ae4ac56d6a3811e1bba404be081ae325e95d510f39079c,167685,https://files.pythonhosted.org/packages/68/5d/76f17d96e65e5f163a14e16be5e52e6b86aab549c9fd36a016e731256081/tqdm-4.70.2.tar.gz
+xlwt,1.3.0,c59912717a9b28f1a3c2a98fd60741014b06b043936dcecbc113eaaada156c88,153929,https://files.pythonhosted.org/packages/06/97/56a6f56ce44578a69343449aa5a0d98eefe04085d69da539f3034e2cd5c1/xlwt-1.3.0.tar.gz

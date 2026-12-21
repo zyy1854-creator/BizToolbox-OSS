@@ -1,0 +1,116 @@
+{
+  "distribution_approved": false,
+  "matches": [
+    {
+      "binary_rpm": "libgfortran5-8.3.1-2.1.1.el7.x86_64.rpm",
+      "build_id": "5bbe74eb6855e0a2c043c0bec2f484bf3e9f14c0",
+      "library": "numpy.libs/libgfortran-040039e1.so.5.0.0",
+      "pre_repair_sha256": "040039e193a33d4d4304a514f9e51441c9fe42549c8432a3588850c4517ecfde",
+      "sha256": "14afb3129b1a8b50bc40a3b0820c7f1152ea9bc10121aab152943f7057472886",
+      "source": "gcc-libraries-8.3.1-2.1.1.el7.src.rpm",
+      "source_cached": true,
+      "text_sha256": "774dd2e9d04a30d4b1e68bac3fe0b023bf85a30388d90942c03c8cc2c57da790"
+    },
+    {
+      "binary_rpm": "",
+      "build_id": "d3f33e5ef8418605656a893d5e0d206737b2f14a",
+      "library": "numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+      "pre_repair_sha256": "",
+      "sha256": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+      "source": "openblas-c2f4bdbb.tar.gz",
+      "source_cached": true,
+      "text_sha256": "1fa25ede07255ff8359ca08be59c372d81e38f99e76483e9b02490cf9782dfed"
+    },
+    {
+      "binary_rpm": "libquadmath-4.8.5-44.el7.x86_64.rpm",
+      "build_id": "549b4c82347785459571c79239872ad31509dcf4",
+      "library": "numpy.libs/libquadmath-96973f99.so.0.0.0",
+      "pre_repair_sha256": "96973f995bad4e4b80eaa188b7bac60bd0df44b22ee67bd046b3aa4ecb9e34fd",
+      "sha256": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+      "source": "gcc-4.8.5-44.el7.src.rpm",
+      "source_cached": true,
+      "text_sha256": "4dcdf3ba6ed0886a109161a4cdb6701252fb46496c77f1ac425951dfa6860458"
+    },
+    {
+      "binary_rpm": "",
+      "build_id": "d6ac8bf47af10b177efb2ad21d84c9268f81c44c",
+      "library": "opencv_python_headless.libs/libcrypto-8c1ab3ad.so.1.1",
+      "pre_repair_sha256": "",
+      "sha256": "d562e9ddc5621cad39f1d4a989fb233e6ebd59178b2a54fe06e8bc23a7389600",
+      "source": "openssl-1.1.1w.tar.gz",
+      "source_cached": true,
+      "text_sha256": "30b6e8d7752c418d91e36a85e73378a98be28a0054a517399c3327aca55161ec"
+    },
+    {
+      "binary_rpm": "libgfortran-4.8.5-44.el7.x86_64.rpm",
+      "build_id": "53827b36771c70cc3514402ac6e419f0533ad60c",
+      "library": "opencv_python_headless.libs/libgfortran-91cc3cb1.so.3.0.0",
+      "pre_repair_sha256": "91cc3cb199a4ccb9e7252a845fde3ba1f84efec17b42051242ac25a40ed0d1d0",
+      "sha256": "55e3eb67306c2ff17e6f8a0810eaa0dcb26e94cd83924c5065d5040e87814608",
+      "source": "gcc-4.8.5-44.el7.src.rpm",
+      "source_cached": true,
+      "text_sha256": "630ead315fd163df47cbd7cccb09774030c1372b6ece81211a42617c851396e7"
+    },
+    {
+      "binary_rpm": "openblas-serial-0.3.3-2.el7.x86_64.rpm",
+      "build_id": "7c23b5dcd1a14cd7d5dbfa81e8a02ac76b4e4450",
+      "library": "opencv_python_headless.libs/libopenblas-r0-f650aae0.3.3.so",
+      "pre_repair_sha256": "f650aae043dd88bd21d497fe1c3971c0fbd723d3503249a2c06312648a2381a0",
+      "sha256": "79ec02b53f573cd7116a89f04c397473018e7fda05720b354d43505c19d47958",
+      "source": "openblas-0.3.3-2.el7.src.rpm",
+      "source_cached": true,
+      "text_sha256": "71dfc84bfab23fd68e763250fffa25e67fbf7a88e0d8c0fe76a8a430ab8f40cb"
+    },
+    {
+      "binary_rpm": "libquadmath-4.8.5-44.el7.x86_64.rpm",
+      "build_id": "549b4c82347785459571c79239872ad31509dcf4",
+      "library": "opencv_python_headless.libs/libquadmath-96973f99.so.0.0.0",
+      "pre_repair_sha256": "96973f995bad4e4b80eaa188b7bac60bd0df44b22ee67bd046b3aa4ecb9e34fd",
+      "sha256": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+      "source": "gcc-4.8.5-44.el7.src.rpm",
+      "source_cached": true,
+      "text_sha256": "4dcdf3ba6ed0886a109161a4cdb6701252fb46496c77f1ac425951dfa6860458"
+    },
+    {
+      "binary_rpm": "",
+      "build_id": "c4399b05973ca8c82c15a27172abe8900908e8f7",
+      "library": "opencv_python_headless.libs/libssl-28bef1ac.so.1.1",
+      "pre_repair_sha256": "",
+      "sha256": "cf90306b659880ae21114a928d1a3421c66715f16e49a824fb9ee55113d2b767",
+      "source": "openssl-1.1.1w.tar.gz",
+      "source_cached": true,
+      "text_sha256": "88816b94539e9f7c3d470b5f3f9559d123446c9e9cffe32f49aa0309fb336255"
+    },
+    {
+      "binary_rpm": "libXau-1.0.9-3.el8.x86_64.rpm",
+      "build_id": "824cf8abc4a687b96d9fb3e6011229dc0c22e172",
+      "library": "pillow.libs/libXau-154567c4.so.6.0.0",
+      "pre_repair_sha256": "154567c4fde177111c7970ac5ade35d570017c1d5b89d5f1f30e3871de890340",
+      "sha256": "8b5a93469805d3550471766696d4755f05bc6ca0587f22c03037ca7d12545c8b",
+      "source": "libXau-1.0.9-3.el8.src.rpm",
+      "source_cached": true,
+      "text_sha256": "cecd5383aab0f1a946ec70af470e3ddb0ffba386320f276d89ffbd774f6bf3d1"
+    },
+    {
+      "binary_rpm": "",
+      "build_id": "5a162b567be9aeaf71403466facb4f86288cdadf",
+      "library": "pillow.libs/liblcms2-88eaba2f.so.2.0.19",
+      "pre_repair_sha256": "",
+      "sha256": "4cf9f69016c7804bcb4fa56f5bbc55640cb1b7196ac7b93ba29ed9df9bd9ff4d",
+      "source": "littlecms-lcms2.19.1.tar.gz",
+      "source_cached": true,
+      "text_sha256": "fe5ca8bef5137259ebf3d60e8937f48d2690cd031433fb868dcba38f08549279"
+    },
+    {
+      "binary_rpm": "",
+      "build_id": "8edb2add1611afb976165519137491b13b2e5ea8",
+      "library": "pillow.libs/libxcb-9065bb12.so.1.1.0",
+      "pre_repair_sha256": "",
+      "sha256": "f3707868b0b2e78dbdac0994d2977b0ec4303c9c6250f03576b1bd93c42cad63",
+      "source": "libxcb-1.17.0.tar.xz",
+      "source_cached": true,
+      "text_sha256": "27dcebf0206cda9234326472b4ac7c160b1e12379431b5928dc97ce68c7baf27"
+    }
+  ],
+  "missing_sources": []
+}

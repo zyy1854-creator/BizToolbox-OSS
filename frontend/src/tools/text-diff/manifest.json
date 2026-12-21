@@ -1,0 +1,12 @@
+{
+  "id": "text-diff",
+  "name": "文本对比",
+  "category": "文本与编码",
+  "description": "逐行比较，减号表示删除，加号表示新增。",
+  "aliases": ["差异", "diff", "比较"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "image-compress",
+  "name": "图片压缩",
+  "category": "图片",
+  "description": "调整 JPEG 或 WebP 质量，保留原始尺寸。透明图片请选择 WebP。",
+  "aliases": ["jpg", "webp", "减小"],
+  "icon": "image",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

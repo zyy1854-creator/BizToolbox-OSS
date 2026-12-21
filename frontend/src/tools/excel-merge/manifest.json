@@ -1,0 +1,12 @@
+{
+  "id": "excel-merge",
+  "name": "Excel 合并",
+  "category": "表格",
+  "description": "按文件顺序合并表头相同的 XLSX 明细，保留一次表头。",
+  "aliases": ["工作簿", "汇总", "xlsx"],
+  "icon": "table",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

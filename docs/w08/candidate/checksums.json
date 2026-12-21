@@ -1,0 +1,9 @@
+{
+  "compose.yaml": "403f20e58998206afcb4ad96102f362e22ac8a0dad11d24967807cbdf1e92374",
+  "images.json": "10c42b3753eb7f1e8a9e56a59d9b04cc374c853112e0d20c4fdd6af8fb9e6b65",
+  "images.tar": "1bace7c11f6d973ba052e2eb10a612e3849f664bba79301f8653d0f710b83fa3",
+  "scripts/assets.py": "00ffadace205495b3426ee0ab944dfcb7e89b75ea2c1a585a782944bfb86b504",
+  "scripts/configure.py": "94bab545486f84769c0de6c1698ec72ac620199c8f7350ac566e3f1ec2047634",
+  "scripts/init-role.sql": "a1c07bad2ec6c2857313f2026f6cf8171880b80b3bdd5ab167ccf2ab53619aee",
+  "scripts/ops.py": "482cc21bab75693acb092665dc74a32be8781c01c288049e02fe44d4c6a8dbb5"
+}

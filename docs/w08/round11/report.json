@@ -1,0 +1,120 @@
+{
+  "bytes": 9328640,
+  "comparison": {
+    "api": {
+      "files_compared": 280,
+      "notices": 21,
+      "pins": {
+        "CacheControl": "0.14.1",
+        "certifi": "2024.8.30",
+        "distlib": "0.3.9",
+        "distro": "1.9.0",
+        "idna": "3.10",
+        "msgpack": "1.1.0",
+        "packaging": "24.2",
+        "platformdirs": "4.3.6",
+        "pygments": "2.18.0",
+        "pyproject-hooks": "1.2.0",
+        "requests": "2.32.3",
+        "resolvelib": "1.0.1",
+        "rich": "13.9.4",
+        "setuptools": "70.3.0",
+        "tomli": "2.2.1",
+        "truststore": "0.10.0",
+        "typing_extensions": "4.12.2",
+        "urllib3": "1.26.20"
+      },
+      "sha256": "88f96547ea48b940a3a385494e181e29fb8637898f88d88737c5049780f196ea",
+      "source": "https://files.pythonhosted.org/packages/70/53/b309b4a497b09655cb7e07088966881a57d082f48ac3cb54ea729fd2c6cf/pip-25.0.1.tar.gz"
+    },
+    "web": {
+      "matching_files": 41,
+      "module_packages": [
+        "@element-plus/icons-vue",
+        "@vue/reactivity",
+        "@vue/runtime-core",
+        "@vue/runtime-dom",
+        "@vue/shared",
+        "@vueuse/core",
+        "@vueuse/shared",
+        "dayjs",
+        "dingtalk-jsapi",
+        "element-plus",
+        "jsqr",
+        "lodash-es",
+        "pinia",
+        "promise-polyfill",
+        "uqr"
+      ],
+      "notices": [
+        "@element-plus/icons-vue",
+        "@vue/reactivity",
+        "@vue/runtime-core",
+        "@vue/runtime-dom",
+        "@vue/shared",
+        "@vueuse/core",
+        "@vueuse/shared",
+        "dayjs",
+        "dingtalk-jsapi",
+        "element-plus",
+        "jsqr",
+        "lodash-es",
+        "pinia",
+        "promise-polyfill",
+        "uqr",
+        "vue"
+      ],
+      "notices_sha256": "5ca7cd69c824f1df33678bede11ff33383c93b01d7a7681fa83832db4bd8ef7a",
+      "rendered_modules": 212
+    },
+    "worker": {
+      "files_compared": 280,
+      "notices": 21,
+      "pins": {
+        "CacheControl": "0.14.1",
+        "certifi": "2024.8.30",
+        "distlib": "0.3.9",
+        "distro": "1.9.0",
+        "idna": "3.10",
+        "msgpack": "1.1.0",
+        "packaging": "24.2",
+        "platformdirs": "4.3.6",
+        "pygments": "2.18.0",
+        "pyproject-hooks": "1.2.0",
+        "requests": "2.32.3",
+        "resolvelib": "1.0.1",
+        "rich": "13.9.4",
+        "setuptools": "70.3.0",
+        "tomli": "2.2.1",
+        "truststore": "0.10.0",
+        "typing_extensions": "4.12.2",
+        "urllib3": "1.26.20"
+      },
+      "sha256": "88f96547ea48b940a3a385494e181e29fb8637898f88d88737c5049780f196ea",
+      "source": "https://files.pythonhosted.org/packages/70/53/b309b4a497b09655cb7e07088966881a57d082f48ac3cb54ea729fd2c6cf/pip-25.0.1.tar.gz"
+    }
+  },
+  "distribution_approved": false,
+  "excluded_non_notices": [
+    "cv2/data/haarcascade_license_plate_rus_16stages.xml",
+    "packaging/licenses/__pycache__/__init__.cpython-312.pyc",
+    "packaging/licenses/__pycache__/_spdx.cpython-312.pyc"
+  ],
+  "files_excluding_manifest": 500,
+  "manifest_sha256": "c94bf2c321732be3991e008e1a65c73c7f989bf4d34fd7e14f42fdf6cf44023d",
+  "native_paths": 35,
+  "python_packages": 59,
+  "references": {
+    "common": 65,
+    "deb": 654,
+    "example": 3,
+    "office": 2,
+    "registry": 1,
+    "runtime": 2,
+    "web": 1,
+    "wheel": 160
+  },
+  "release": "W08-R7",
+  "sha256": "16ddd359069149c7f4866c6f6bea74577791e880074599e72370b5a3b2394a41",
+  "unique_installed_texts": 382
+}

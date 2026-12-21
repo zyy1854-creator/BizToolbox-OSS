@@ -1,0 +1,12 @@
+{
+  "id": "pdf-compress",
+  "name": "PDF 压缩",
+  "category": "文档",
+  "description": "无损压缩内容流。没有缩减时保留原文件。",
+  "aliases": ["瘦身", "减小"],
+  "icon": "document",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

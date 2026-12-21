@@ -1,0 +1,23 @@
+packages,copyright_sha256,lines,observations
+base-files,fd7e4aae7e7b05f217bcf2d02322825c360e66c52c4c2f1b28d784d6297a1c23,16–28,主程序列 GPL 2 或后续版本，保留随附公共许可全文并核对源码
+debian-archive-keyring,b32aecaae84643700a33bc9ee83fa9b36938d35aa7b61b5042092eca77ddb732,6–20,钥匙串内公钥与支持文件分别描述，支持文件列 GPL
+libcrypt1,5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16,13–33,库列 LGPL 2.1 或后续版本，逐文件另有不同条款
+libsemanage-common libsemanage2,e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51,8–28,区分库的 LGPL 与另列 GPL 范围
+tzdata,cb61132bc0fc7b26ef5a82ee18b2fb644a1362f4f286ed980ff22e408471f59a,8–9,数据库段标为公有领域，核对其他打包材料
+gcc-12-base libgcc-s1 libstdc++6,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,83–102、241 起,区分 GPL 与 GCC 运行库例外，核对例外适用对象和编译条件
+libc-bin libc-l10n libc6 locales,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,10–35,GNU C 库 LGPL，部分程序和文件另列条款
+libgcrypt20,95db2f9da663f2bfe2aabe9c72fce9d6c9ae767b912f397d7823f50bd55a1a7d,24–25,库列 LGPL 2.1 或后续版本，工具和手册列 GPL 2 或后续版本
+libgnutls30,bb7e5c24b3e27bbba5671dd710d159a0066833bda4caa1d55d8027ffed539337,243–248,主库列 LGPL 2.1 或后续版本，额外组件及工具另列 GPL 3 或后续版本
+libgssapi-krb5-2 libk5crypto3 libkrb5-3 libkrb5support0,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,18、156、181 起,多组再分发条件，按文件保留各版权声明
+libjson-c5,17c4a26a5995911064bdfb8af6a5dacd2c29b2648da47045fe25c746dee23b2d,10、14、20,多组 Expat 文本，保留署名和条款
+libksba8,b84c864ba35df1f3160ad00a4e4ee32e8a95783c3d3604301b2909163ff198cf,18–34,库与头文件列 LGPL 3 或后续版本及 GPL 2 或后续版本选项
+libnss-wrapper,8ad646968023de9a62351eba9ff206961f62afb5708cfb43d9c35f8262b559af,10、17、22,BSD 三条款，分项保留署名与免责声明
+libselinux1,641806738b0c6a3d03168c2649e6b94205198bb66cd557e6bae3a20b71c9bb0b,7、32、39 起,公有领域与其他许可分段，核对实际安装文件
+libtasn1-6,572ad60ad184d8f52c6dc66d83a61a68f137db560b3452ce00588c9ecf128a65,14–15,库列 LGPL 2.1 或后续版本，构建、测试与工具另列 GPL 3 或后续版本
+libxslt1.1,4b82c8dd6e55001a5921bea1d6db20be5c51e5976d892e870324026c23f37b6f,11–33、38–61,核对 libxslt 和 libexslt 各自署名及名称使用条件
+debian-archive-keyring,8f918c0bebd1454a084698a95c09d9a03cec8453dad1fc6eab9e6427da9d33a9,6–20,钥匙串内公钥与支持文件分别描述，支持文件列 GPL
+libdeflate0,b08d3438a0eadaee3103fba087a3e0f639506388ed71e7e2dfbb3e3484e9742c,7、12、19,多组 Expat 文本，按文件保留原文
+libtiff6,d73e31b03a0d7a515851601c19fee5792c7db03a312efacae146ddf9c91f86f1,18、26、28,Hylafax 许可标题，保留完整声明和各版权人
+libxau6,118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a,6–15,X 系列无偿授权段，核对署名要求
+libxcb1,4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80,16–29,核对使用、修改、分发授权及声明
+libxdmcp6,1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e,6–15,X 系列无偿授权段，核对署名要求

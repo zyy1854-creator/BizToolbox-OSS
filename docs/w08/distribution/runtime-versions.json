@@ -1,0 +1,31 @@
+{
+  "linked": {
+    "numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": "OpenBLAS 0.3.23.dev  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Cooperlake MAX_THREADS=64",
+    "opencv_python_headless.libs/libopenblas-r0-f650aae0.3.3.so": "DYNAMIC_ARCH NO_AFFINITY Barcelona SINGLE_THREADED",
+    "opencv_python_headless.libs/libpng16-ef62451c.so.16.44.0": "1.6.44",
+    "opencv_python_headless.libs/libvpx-9f572e11.so.9.1.0": "v1.15.0",
+    "pillow.libs/libavif-c6062d5f.so.16.4.2": "1.4.2",
+    "pillow.libs/libbrotlidec-7e5462ba.so.1.2.0": "1.2.0",
+    "pillow.libs/libharfbuzz-fb49c9fc.so.0.61450.0": "14.5.0",
+    "pillow.libs/liblzma-de26b416.so.5.8.4": "5.8.4",
+    "pillow.libs/libopenjp2-e530e1bf.so.2.5.4": "2.5.4",
+    "pillow.libs/libpng16-1d1ba958.so.16.58.0": "1.6.58",
+    "pillow.libs/libzstd-40ad5e7e.so.1.5.7": "1.5.7"
+  },
+  "numpy": "1.26.4",
+  "opencv": "4.11.0",
+  "pillow": {
+    "avif": "1.4.2",
+    "freetype2": "2.14.3",
+    "jpg": "6.2",
+    "jpg_2000": "2.5.4",
+    "libjpeg_turbo": "3.2.0",
+    "libtiff": "4.7.2",
+    "littlecms2": "2.19",
+    "pil": "13.0.0",
+    "webp": "1.6.0",
+    "xcb": null,
+    "zlib": "1.2.13",
+    "zlib_ng": "2.3.3"
+  }
+}

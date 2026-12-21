@@ -1,0 +1,655 @@
+service,package,version,source,source_version,copyright_sha256,initial
+api,adduser,3.134,adduser,3.134,b143053a4862ab354831487b5f8bd31dc9ffdc589d15de9d9c764332a0209796,GPL-2.0-only OR GPL-2.0-or-later
+api,apt,2.6.2,apt,2.6.2,b4701305243d8d746f4acaafe15d94f946251b05691bd6917fef41dd15e9ee12,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,base-files,12.4+deb12u15,base-files,12.4+deb12u15,fd7e4aae7e7b05f217bcf2d02322825c360e66c52c4c2f1b28d784d6297a1c23,NOASSERTION
+api,base-passwd,3.6.1,base-passwd,3.6.1,0f1cde79bd80a75f9029ae9a8c252b642223027ef36f6989c63a8230aae576a7,GPL-2.0-only
+api,bash,5.2.15-2+b13,bash,5.2.15-2,06319d84c3e5ed096036f6a9310a030c7e84e50dff2b8a6792285c83ec0ada73,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e
+api,bsdutils,1:2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,ca-certificates,20250419~deb12u2,ca-certificates,20250419~deb12u2,e85e1bcad3a915dc7e6f41412bc5bdeba275cadd817896ea0451f2140a93967c,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0
+api,coreutils,9.1-1,coreutils,9.1-1,24e86c5ca53d6bfd8e0c47988160daa62d10a74997fe11f651e1d9533c78bff6,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC
+api,dash,0.5.12-2,dash,0.5.12-2,d98c53f281321baad38164aa9ae6e368a9253be6ec51bd26a759b5e72b326f4a,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,debconf,1.5.82,debconf,1.5.82,57163c71bd8a5289660892827dd0dfaa7fef47f89deedc9dc6711ced7d0a28d7,BSD-2-Clause
+api,debian-archive-keyring,2023.3+deb12u2,debian-archive-keyring,2023.3+deb12u2,b32aecaae84643700a33bc9ee83fa9b36938d35aa7b61b5042092eca77ddb732,NOASSERTION
+api,debianutils,5.7-0.5~deb12u1,debianutils,5.7-0.5~deb12u1,fd2d797e208bcfb713510e47a89867191180943e1167d44c2acd8ff1b88e5c10,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL
+api,diffutils,1:3.8-4,diffutils,1:3.8-4,8654d7cc7cdae1f31bb67a3ce5bf35d512c0bdfffd071df757edc54153cc7930,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+api,dpkg,1.21.23,dpkg,1.21.23,7442bdadcd44e818fddd786057db07639cc68225c389c7c240d3bb3984b05173,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,e2fsprogs,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,findutils,4.9.0-4,findutils,4.9.0-4,8fbcc77ed31f480a85654e9b6d1d25cbb95b62e9dc5159ae1565bca684c3e1dc,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+api,gcc-12-base,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+api,gpgv,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+api,grep,3.8-5,grep,3.8-5,42d9b4d610396b1e8d1303dcb9487af3f5a2d2709623cf03a04cf76acdf6c5e3,GPL-3.0-only OR GPL-3.0-or-later
+api,gzip,1.12-1,gzip,1.12-1,1ca5dd5098fe2e1c0f0d05196f5b3da8b414a807702e6ca8b536eb5fd3059130,GPL-3.0-only OR GPL-3.0-or-later
+api,hostname,3.23+nmu1,hostname,3.23+nmu1,94189fc5a9a7b7224d96e1a0cfdfe9be0df2018b04bf21d591627ab96b30cad1,GPL-2.0-only
+api,init-system-helpers,1.65.2+deb12u1,init-system-helpers,1.65.2+deb12u1,7534601cc4fa513804d16490359f5831e7b6a1212da3bbf948bebdd4c8799783,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,libacl1,2.3.1-3,acl,2.3.1-3,9a2dfb4a5abc7e84be2cc41f1089be665519c9409549296f6c19de57ab1d37c2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+api,libapt-pkg6.0,2.6.2,apt,2.6.2,b4701305243d8d746f4acaafe15d94f946251b05691bd6917fef41dd15e9ee12,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,libattr1,1:2.5.1-4,attr,1:2.5.1-4,0cbec745d85ea775450b2d54fac55277197f429e52d611f72852ed420450620e,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+api,libaudit-common,1:3.0.9-1,audit,1:3.0.9-1,6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+api,libaudit1,1:3.0.9-1,audit,1:3.0.9-1,6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+api,libblkid1,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libbz2-1.0,1.0.8-5+b1,bzip2,1.0.8-5,832ed535ff3c3d025a8d2348eb1b697b89addcf2eaadbc17650262040b9145e2,GPL-2.0-only
+api,libc-bin,2.36-9+deb12u14,glibc,2.36-9+deb12u14,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,GPL-2.0-only OR LGPL-2.1-only
+api,libc6,2.36-9+deb12u14,glibc,2.36-9+deb12u14,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,GPL-2.0-only OR LGPL-2.1-only
+api,libcap-ng0,0.8.3-1+b3,libcap-ng,0.8.3-1,49b5db19990a3e3cc1a9ed716aed231f6f3c1c217e58f62ae4dc2818c6d3e9cc,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libcap2,1:2.66-4+deb12u3+b1,libcap2,1:2.66-4+deb12u3,e60a5642e12e340060e4e519a65b2eb0330be2917854841c644e36268f607d54,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,libcom-err2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,libcrypt1,1:4.4.33-2,libxcrypt,1:4.4.33-2,5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16,NOASSERTION
+api,libdb5.3,5.3.28+dfsg2-1,db5.3,5.3.28+dfsg2-1,8b53da37d73289d9df7317b3a2dbe16491f1fa9fec8b77b86d69704b40ce2c26,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib
+api,libdebconfclient0,0.270,cdebconf,0.270,cf63099896d1c0f6529c41b8d95738e6fea342ffba609187d339c4f38ce36ecc,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,libext2fs2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,libffi8,3.4.4-1,libffi,3.4.4-1,f83d2ecba1ea4d99957e81c50bebbd076a128194288a3ec22cc8ccdb77c43087,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11
+api,libgcc-s1,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+api,libgcrypt20,1.10.1-3+deb12u1,libgcrypt20,1.10.1-3+deb12u1,95db2f9da663f2bfe2aabe9c72fce9d6c9ae767b912f397d7823f50bd55a1a7d,GPL-2.0-only
+api,libgdbm6,1.23-3,gdbm,1.23-3,8bea8cf2f94cd8b37a0b8b3a2b974122b9194c1165e6ad508e366c74679e8817,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+api,libgmp10,2:6.2.1+dfsg1-1.1,gmp,2:6.2.1+dfsg1-1.1,7d366aef5ba325150246de1d7820c4c9926cd27ca61a69948492b26cd3b61601,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+api,libgnutls30,3.7.9-2+deb12u7,gnutls28,3.7.9-2+deb12u7,bb7e5c24b3e27bbba5671dd710d159a0066833bda4caa1d55d8027ffed539337,Apache-2.0 OR BSD-3-Clause OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only
+api,libgpg-error0,1.46-1,libgpg-error,1.46-1,8760fd36efa1d7186f8769d4e76a3e678045b94d54465bf6f2db5eb871c7c27f,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libgssapi-krb5-2,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+api,libhogweed6,3.8.1-2,nettle,3.8.1-2,ca2ca597320220c00ef6dc0fe5d0d82025548d6d4ba80e85615eb691f9021f93,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+api,libidn2-0,2.3.3-1+b1,libidn2,2.3.3-1,41702469f28e8ff406345e3d1dd0c741f11bdfca319264f67036efd6aaa79e4b,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+api,libk5crypto3,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+api,libkeyutils1,1.6.3-2,keyutils,1.6.3-2,c62fe37d22203046611112bc10a9e03a39a7f73bec1b061e7c615326166d9ff5,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libkrb5-3,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+api,libkrb5support0,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+api,liblz4-1,1.9.4-1,lz4,1.9.4-1,d3be0f43fe14da244f97c451bbae789c0acf868612598a69f5f22a289abeca40,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,liblzma5,5.4.1-1+deb12u2,xz-utils,5.4.1-1+deb12u2,a2dc8fac0f496e1c58aff67018cf0c6b88336316afa5642f9335b71642e28aa8,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libmd0,1.0.4-2,libmd,1.0.4-2,4365ef6255ad553fce69dd4bc0e093472c5d0e41b8ea493a545cc926ce171aa6,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+api,libmount1,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libncursesw6,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+api,libnettle8,3.8.1-2,nettle,3.8.1-2,ca2ca597320220c00ef6dc0fe5d0d82025548d6d4ba80e85615eb691f9021f93,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+api,libnsl2,1.3.0-2,libnsl,1.3.0-2,7d9c79b73fd956319a90cd210441498b225e00960352c4c6d447436481bb0eec,BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT
+api,libp11-kit0,0.24.1-2,p11-kit,0.24.1-2,ed139379f7c874f0ee75f3ddcc2e01091dd828d84ee1a0bdff6a1c5673ee6e58,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libpam-modules,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libpam-modules-bin,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libpam-runtime,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libpam0g,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libpcre2-8-0,10.42-1+deb12u2,pcre2,10.42-1+deb12u2,030511beb4d9d620ad09914c369c36ec0528dcf301d1923cc643c948ee7c6a38,BSD-2-Clause OR BSD-3-Clause OR X11
+api,libreadline8,8.2-1.3,readline,8.2-1.3,3591a8e4de849d910c5ee9045388344ef151c23b10cf8c6b1950f89f1ba1569c,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+api,libseccomp2,2.5.4-1+deb12u1,libseccomp,2.5.4-1+deb12u1,6da0653a365b80ab31478dbfe9e7c358e80d58b6d2b52b4e16b4dbb42d7d9f5c,LGPL-2.1-only
+api,libselinux1,3.4-1+b6,libselinux,3.4-1,641806738b0c6a3d03168c2649e6b94205198bb66cd557e6bae3a20b71c9bb0b,GPL-2.0-only OR LGPL-2.1-only
+api,libsemanage-common,3.4-1,libsemanage,3.4-1,e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51,NOASSERTION
+api,libsemanage2,3.4-1+b5,libsemanage,3.4-1,e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51,NOASSERTION
+api,libsepol2,3.4-2.1,libsepol,3.4-2.1,78d2a34606a0302057ec499a3b3c07bcbc43ca334064ce4c80891a0f69c8f6c6,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib
+api,libsmartcols1,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libsqlite3-0,3.40.1-2+deb12u2,sqlite3,3.40.1-2+deb12u2,78e9df8f8153c91c762ec970b82d224ac4d30f05aa7773e7e17e268141e53873,GPL-2.0-only OR GPL-2.0-or-later
+api,libss2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,libssl3,3.0.22-1~deb12u2,openssl,3.0.22-1~deb12u2,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+api,libstdc++6,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+api,libsystemd0,252.39-1~deb12u2,systemd,252.39-1~deb12u2,a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libtasn1-6,4.19.0-2+deb12u1,libtasn1-6,4.19.0-2+deb12u1,572ad60ad184d8f52c6dc66d83a61a68f137db560b3452ce00588c9ecf128a65,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only
+api,libtinfo6,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+api,libtirpc-common,1.3.3+ds-1,libtirpc,1.3.3+ds-1,401dcf98d8ef2b712ec6ab310dbf727fc2cdce290bfde5b6d0b609a927530217,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only
+api,libtirpc3,1.3.3+ds-1,libtirpc,1.3.3+ds-1,401dcf98d8ef2b712ec6ab310dbf727fc2cdce290bfde5b6d0b609a927530217,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only
+api,libudev1,252.39-1~deb12u2,systemd,252.39-1~deb12u2,a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libunistring2,1.0-2,libunistring,1.0-2,0035f89e5317f3cec389383e8727788521b0fde3e75cea881fa0e92e1d48cb57,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libuuid1,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libxxhash0,0.8.1-1,xxhash,0.8.1-1,a123c93b07e781919ae996276ac02bb1c8b19dfde88176cd1240ab277c14a4ce,BSD-2-Clause OR GPL-2.0-only
+api,libzstd1,1.5.4+dfsg2-5,libzstd,1.5.4+dfsg2-5,35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49,BSD-3-Clause OR GPL-2.0-only OR Zlib
+api,login,1:4.13+dfsg1-1+deb12u2,shadow,1:4.13+dfsg1-1+deb12u2,a4c3e5b19700dd3cc5961663d204bd7150f65f913314682aede5931548c436d5,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+api,logsave,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,mawk,1.3.4.20200120-3.1,mawk,1.3.4.20200120-3.1,167d04422f2fdf76ab565878c23be8ba0c2ebb2c57a5dac0a5a59ccd27e747a5,CC-BY-3.0 OR GPL-2.0-only OR X11
+api,mount,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,ncurses-base,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+api,ncurses-bin,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+api,netbase,6.4,netbase,6.4,795b66147ea5ad692991caa7008ece551fb0fa88b9c53656223bd1518dc58ab2,GPL-2.0-only
+api,openssl,3.0.22-1~deb12u2,openssl,3.0.22-1~deb12u2,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+api,passwd,1:4.13+dfsg1-1+deb12u2,shadow,1:4.13+dfsg1-1+deb12u2,a4c3e5b19700dd3cc5961663d204bd7150f65f913314682aede5931548c436d5,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+api,perl-base,5.36.0-7+deb12u4,perl,5.36.0-7+deb12u4,b52f3ca17b45473cb0da6ec46748949101fcf0dda1fd5d8b306e6c97fd41af4d,Artistic-2.0 OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+api,readline-common,8.2-1.3,readline,8.2-1.3,3591a8e4de849d910c5ee9045388344ef151c23b10cf8c6b1950f89f1ba1569c,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+api,sed,4.9-1+deb12u1,sed,4.9-1+deb12u1,719320e425e8e6da53a55e0fcfa2f2ed9b1332cea16abd65321bd651b2a88568,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11
+api,sysvinit-utils,3.06-4,sysvinit,3.06-4,ad7cb339e58a88918a883d553ca236795191f027e158788a8b33f747ff502fb2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only
+api,tar,1.34+dfsg-1.2+deb12u1,tar,1.34+dfsg-1.2+deb12u1,bea61e0c172868e07845cf50423f97f093a9a46de167dbbe333a38be610c8e00,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+api,tzdata,2026f-0+deb12u1,tzdata,2026f-0+deb12u1,cb61132bc0fc7b26ef5a82ee18b2fb644a1362f4f286ed980ff22e408471f59a,NOASSERTION
+api,usr-is-merged,37~deb12u1,usrmerge,37~deb12u1,9836bfe2ef94505bbf29701e8c90799ab1a5fd966d26d60d019a822cdbf3d61a,GPL-2.0-only OR GPL-2.0-or-later
+api,util-linux,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,util-linux-extra,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,zlib1g,1:1.2.13.dfsg-1,zlib,1:1.2.13.dfsg-1,9e5b96d63773a5d177ba264254390f792be07e41748ebd94730981c6cac31cc6,Zlib
+postgres,adduser,3.134,adduser,3.134,b143053a4862ab354831487b5f8bd31dc9ffdc589d15de9d9c764332a0209796,GPL-2.0-only OR GPL-2.0-or-later
+postgres,apt,2.6.2,apt,2.6.2,b4701305243d8d746f4acaafe15d94f946251b05691bd6917fef41dd15e9ee12,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,base-files,12.4+deb12u15,base-files,12.4+deb12u15,fd7e4aae7e7b05f217bcf2d02322825c360e66c52c4c2f1b28d784d6297a1c23,NOASSERTION
+postgres,base-passwd,3.6.1,base-passwd,3.6.1,0f1cde79bd80a75f9029ae9a8c252b642223027ef36f6989c63a8230aae576a7,GPL-2.0-only
+postgres,bash,5.2.15-2+b13,bash,5.2.15-2,06319d84c3e5ed096036f6a9310a030c7e84e50dff2b8a6792285c83ec0ada73,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e
+postgres,bsdutils,1:2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,coreutils,9.1-1,coreutils,9.1-1,24e86c5ca53d6bfd8e0c47988160daa62d10a74997fe11f651e1d9533c78bff6,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC
+postgres,dash,0.5.12-2,dash,0.5.12-2,d98c53f281321baad38164aa9ae6e368a9253be6ec51bd26a759b5e72b326f4a,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,debconf,1.5.82,debconf,1.5.82,57163c71bd8a5289660892827dd0dfaa7fef47f89deedc9dc6711ced7d0a28d7,BSD-2-Clause
+postgres,debian-archive-keyring,2023.3+deb12u2,debian-archive-keyring,2023.3+deb12u2,b32aecaae84643700a33bc9ee83fa9b36938d35aa7b61b5042092eca77ddb732,NOASSERTION
+postgres,debianutils,5.7-0.5~deb12u1,debianutils,5.7-0.5~deb12u1,fd2d797e208bcfb713510e47a89867191180943e1167d44c2acd8ff1b88e5c10,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL
+postgres,diffutils,1:3.8-4,diffutils,1:3.8-4,8654d7cc7cdae1f31bb67a3ce5bf35d512c0bdfffd071df757edc54153cc7930,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+postgres,dirmngr,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,dmsetup,2:1.02.185-2,lvm2,2.03.16-2,85275778bfeeb4461375e42feb6a52343e521286ef7ba073e98a37a8c6f5143c,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only
+postgres,dpkg,1.21.23,dpkg,1.21.23,7442bdadcd44e818fddd786057db07639cc68225c389c7c240d3bb3984b05173,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,e2fsprogs,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,findutils,4.9.0-4,findutils,4.9.0-4,8fbcc77ed31f480a85654e9b6d1d25cbb95b62e9dc5159ae1565bca684c3e1dc,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+postgres,gcc-12-base,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,NOASSERTION
+postgres,gnupg,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gnupg-l10n,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gnupg-utils,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpg,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpg-agent,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpg-wks-client,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpg-wks-server,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpgconf,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpgsm,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpgv,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,grep,3.8-5,grep,3.8-5,42d9b4d610396b1e8d1303dcb9487af3f5a2d2709623cf03a04cf76acdf6c5e3,GPL-3.0-only OR GPL-3.0-or-later
+postgres,gzip,1.12-1,gzip,1.12-1,1ca5dd5098fe2e1c0f0d05196f5b3da8b414a807702e6ca8b536eb5fd3059130,GPL-3.0-only OR GPL-3.0-or-later
+postgres,hostname,3.23+nmu1,hostname,3.23+nmu1,94189fc5a9a7b7224d96e1a0cfdfe9be0df2018b04bf21d591627ab96b30cad1,GPL-2.0-only
+postgres,init-system-helpers,1.65.2+deb12u1,init-system-helpers,1.65.2+deb12u1,7534601cc4fa513804d16490359f5831e7b6a1212da3bbf948bebdd4c8799783,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,less,590-2.1~deb12u2,less,590-2.1~deb12u2,e769e64d04abc3d772e5f397d2848d193c1e2015ff4ca92d7b73dfec8ca791a5,GPL-3.0-only OR GPL-3.0-or-later OR Spencer-86 OR X11
+postgres,libacl1,2.3.1-3,acl,2.3.1-3,9a2dfb4a5abc7e84be2cc41f1089be665519c9409549296f6c19de57ab1d37c2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+postgres,libapparmor1,3.0.8-3,apparmor,3.0.8-3,52b7cf37d674ca47296cf6270a95ecda0ecbef976cc090d702acbd741e36b3b4,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libapt-pkg6.0,2.6.2,apt,2.6.2,b4701305243d8d746f4acaafe15d94f946251b05691bd6917fef41dd15e9ee12,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,libargon2-1,0~20171227-0.3+deb12u1,argon2,0~20171227-0.3+deb12u1,9482894dde0cdc3eea4abff3a9c54495d2a1ae4c6c87f4f647908ee0078b5b80,Apache-2.0
+postgres,libassuan0,2.5.5-5,libassuan,2.5.5-5,4ebaa5bc59e454e68f4acd5af948938b9a0759cef31cc8d6afcec9c9fd1d10eb,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,libattr1,1:2.5.1-4,attr,1:2.5.1-4,0cbec745d85ea775450b2d54fac55277197f429e52d611f72852ed420450620e,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+postgres,libaudit-common,1:3.0.9-1,audit,1:3.0.9-1,6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+postgres,libaudit1,1:3.0.9-1,audit,1:3.0.9-1,6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+postgres,libblkid1,2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libbsd0,0.11.7-2,libbsd,0.11.7-2,00fd7be5d907a6bcc409a80f2d565f508673db4761d54623691f89ae3aa20fc7,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC OR libutil-David-Nugent
+postgres,libbz2-1.0,1.0.8-5+b1,bzip2,1.0.8-5,832ed535ff3c3d025a8d2348eb1b697b89addcf2eaadbc17650262040b9145e2,GPL-2.0-only
+postgres,libc-bin,2.36-9+deb12u15,glibc,2.36-9+deb12u15,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,NOASSERTION
+postgres,libc-l10n,2.36-9+deb12u15,glibc,2.36-9+deb12u15,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,NOASSERTION
+postgres,libc6,2.36-9+deb12u15,glibc,2.36-9+deb12u15,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,NOASSERTION
+postgres,libcap-ng0,0.8.3-1+b3,libcap-ng,0.8.3-1,49b5db19990a3e3cc1a9ed716aed231f6f3c1c217e58f62ae4dc2818c6d3e9cc,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libcap2,1:2.66-4+deb12u3+b1,libcap2,1:2.66-4+deb12u3,e60a5642e12e340060e4e519a65b2eb0330be2917854841c644e36268f607d54,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,libcom-err2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,libcrypt1,1:4.4.33-2,libxcrypt,1:4.4.33-2,5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16,NOASSERTION
+postgres,libcryptsetup12,2:2.6.1-4~deb12u2,cryptsetup,2:2.6.1-4~deb12u2,41650d7a87bcbc5ba394f581876ccdcf3f4cbf31f01168f1584db6b3db532691,Apache-2.0 OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libdb5.3,5.3.28+dfsg2-1,db5.3,5.3.28+dfsg2-1,8b53da37d73289d9df7317b3a2dbe16491f1fa9fec8b77b86d69704b40ce2c26,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib
+postgres,libdebconfclient0,0.270,cdebconf,0.270,cf63099896d1c0f6529c41b8d95738e6fea342ffba609187d339c4f38ce36ecc,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,libdevmapper1.02.1,2:1.02.185-2,lvm2,2.03.16-2,85275778bfeeb4461375e42feb6a52343e521286ef7ba073e98a37a8c6f5143c,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only
+postgres,libedit2,3.1-20221030-2,libedit,3.1-20221030-2,2b53671050f6319be6fcdcafa434e8ccb8af629359b4afc83185867204f3927d,BSD-3-Clause
+postgres,libext2fs2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,libfdisk1,2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libffi8,3.4.4-1,libffi,3.4.4-1,f83d2ecba1ea4d99957e81c50bebbd076a128194288a3ec22cc8ccdb77c43087,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11
+postgres,libgcc-s1,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,NOASSERTION
+postgres,libgcrypt20,1.10.1-3+deb12u1,libgcrypt20,1.10.1-3+deb12u1,95db2f9da663f2bfe2aabe9c72fce9d6c9ae767b912f397d7823f50bd55a1a7d,NOASSERTION
+postgres,libgdbm-compat4,1.23-3,gdbm,1.23-3,8bea8cf2f94cd8b37a0b8b3a2b974122b9194c1165e6ad508e366c74679e8817,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,libgdbm6,1.23-3,gdbm,1.23-3,8bea8cf2f94cd8b37a0b8b3a2b974122b9194c1165e6ad508e366c74679e8817,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,libgmp10,2:6.2.1+dfsg1-1.1,gmp,2:6.2.1+dfsg1-1.1,7d366aef5ba325150246de1d7820c4c9926cd27ca61a69948492b26cd3b61601,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,libgnutls30,3.7.9-2+deb12u7,gnutls28,3.7.9-2+deb12u7,bb7e5c24b3e27bbba5671dd710d159a0066833bda4caa1d55d8027ffed539337,NOASSERTION
+postgres,libgpg-error0,1.46-1,libgpg-error,1.46-1,8760fd36efa1d7186f8769d4e76a3e678045b94d54465bf6f2db5eb871c7c27f,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libgssapi-krb5-2,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,NOASSERTION
+postgres,libhogweed6,3.8.1-2,nettle,3.8.1-2,ca2ca597320220c00ef6dc0fe5d0d82025548d6d4ba80e85615eb691f9021f93,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+postgres,libicu72,72.1-3+deb12u1,icu,72.1-3+deb12u1,5bbff5f646ce750ac0a347e7f91793279b7422a1119820b5f75d98879c201c68,GPL-3.0-only OR MIT
+postgres,libidn2-0,2.3.3-1+b1,libidn2,2.3.3-1,41702469f28e8ff406345e3d1dd0c741f11bdfca319264f67036efd6aaa79e4b,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,libip4tc2,1.8.9-2,iptables,1.8.9-2,0ee8d65c982acb051d709d3128e8413bf1a15194fddbde3ece711d2f8f295a95,GPL-2.0-only OR GPL-2.0-or-later
+postgres,libjson-c5,0.16-2,json-c,0.16-2,17c4a26a5995911064bdfb8af6a5dacd2c29b2648da47045fe25c746dee23b2d,NOASSERTION
+postgres,libjson-perl,4.10000-1,libjson-perl,4.10000-1,a386cd51aa512e321a9e132b0db989d19c43b090029f33f554f1c98785992584,GPL-1.0-only OR GPL-1.0-or-later
+postgres,libk5crypto3,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,NOASSERTION
+postgres,libkeyutils1,1.6.3-2,keyutils,1.6.3-2,c62fe37d22203046611112bc10a9e03a39a7f73bec1b061e7c615326166d9ff5,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libkmod2,30+20221128-1,kmod,30+20221128-1,e8b534ea455c397714900d701cbdaf20154f02e970607c5bb4d71c4b3d499055,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libkrb5-3,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,NOASSERTION
+postgres,libkrb5support0,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,NOASSERTION
+postgres,libksba8,1.6.3-2,libksba,1.6.3-2,b84c864ba35df1f3160ad00a4e4ee32e8a95783c3d3604301b2909163ff198cf,NOASSERTION
+postgres,libldap-2.5-0,2.5.13+dfsg-5,openldap,2.5.13+dfsg-5,b4081907f0d9a4110736fa6540dc8ca9d7d60a20878b5d78f84916cc04907bdc,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,libllvm19,1:19.1.7-3~deb12u1,llvm-toolchain-19,1:19.1.7-3~deb12u1,4c22cf66ddd6dfae2ac4e034342f93a9c96581d5e88c7bb700a125a71cf66cd7,Apache-2.0 OR BSD-3-Clause OR MIT
+postgres,liblz4-1,1.9.4-1,lz4,1.9.4-1,d3be0f43fe14da244f97c451bbae789c0acf868612598a69f5f22a289abeca40,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,liblzma5,5.4.1-1+deb12u2,xz-utils,5.4.1-1+deb12u2,a2dc8fac0f496e1c58aff67018cf0c6b88336316afa5642f9335b71642e28aa8,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libmd0,1.0.4-2,libmd,1.0.4-2,4365ef6255ad553fce69dd4bc0e093472c5d0e41b8ea493a545cc926ce171aa6,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+postgres,libmount1,2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libncursesw6,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+postgres,libnettle8,3.8.1-2,nettle,3.8.1-2,ca2ca597320220c00ef6dc0fe5d0d82025548d6d4ba80e85615eb691f9021f93,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+postgres,libnpth0,1.6-3,npth,1.6-3,df6909abb38f4e84d237d8617e948bdbb391b2004ecf573863011d54a88ccf22,LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libnss-wrapper,1.1.12-1,nss-wrapper,1.1.12-1,8ad646968023de9a62351eba9ff206961f62afb5708cfb43d9c35f8262b559af,NOASSERTION
+postgres,libp11-kit0,0.24.1-2,p11-kit,0.24.1-2,ed139379f7c874f0ee75f3ddcc2e01091dd828d84ee1a0bdff6a1c5673ee6e58,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libpam-modules,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libpam-modules-bin,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libpam-runtime,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libpam0g,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libpcre2-8-0,10.42-1+deb12u2,pcre2,10.42-1+deb12u2,030511beb4d9d620ad09914c369c36ec0528dcf301d1923cc643c948ee7c6a38,BSD-2-Clause OR BSD-3-Clause OR X11
+postgres,libperl5.36,5.36.0-7+deb12u4,perl,5.36.0-7+deb12u4,b52f3ca17b45473cb0da6ec46748949101fcf0dda1fd5d8b306e6c97fd41af4d,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+postgres,libpq5,19.0-2.pgdg12+1,postgresql-19,19.0-2.pgdg12+1,1b8c222691a2fdd7cd890b571f2ee199576d6dcb59bd837ef50dba37271fa0bf,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR BSL-1.0 OR GPL-1.0-only OR PostgreSQL OR TCL
+postgres,libreadline8,8.2-1.3,readline,8.2-1.3,3591a8e4de849d910c5ee9045388344ef151c23b10cf8c6b1950f89f1ba1569c,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,libsasl2-2,2.1.28+dfsg-10+deb12u1,cyrus-sasl2,2.1.28+dfsg-10+deb12u1,5e77ddcac7fb682d696bc4b034dc2869e5a9011e8c2ed3c570ab8db0f4506931,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR OpenSSL OR RSA-MD
+postgres,libsasl2-modules-db,2.1.28+dfsg-10+deb12u1,cyrus-sasl2,2.1.28+dfsg-10+deb12u1,5e77ddcac7fb682d696bc4b034dc2869e5a9011e8c2ed3c570ab8db0f4506931,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR OpenSSL OR RSA-MD
+postgres,libseccomp2,2.5.4-1+deb12u1,libseccomp,2.5.4-1+deb12u1,6da0653a365b80ab31478dbfe9e7c358e80d58b6d2b52b4e16b4dbb42d7d9f5c,LGPL-2.1-only
+postgres,libselinux1,3.4-1+b6,libselinux,3.4-1,641806738b0c6a3d03168c2649e6b94205198bb66cd557e6bae3a20b71c9bb0b,NOASSERTION
+postgres,libsemanage-common,3.4-1,libsemanage,3.4-1,e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51,NOASSERTION
+postgres,libsemanage2,3.4-1+b5,libsemanage,3.4-1,e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51,NOASSERTION
+postgres,libsepol2,3.4-2.1,libsepol,3.4-2.1,78d2a34606a0302057ec499a3b3c07bcbc43ca334064ce4c80891a0f69c8f6c6,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib
+postgres,libsmartcols1,2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libsqlite3-0,3.40.1-2+deb12u2,sqlite3,3.40.1-2+deb12u2,78e9df8f8153c91c762ec970b82d224ac4d30f05aa7773e7e17e268141e53873,GPL-2.0-only OR GPL-2.0-or-later
+postgres,libss2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,libssl3,3.0.22-1~deb12u2,openssl,3.0.22-1~deb12u2,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+postgres,libstdc++6,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,NOASSERTION
+postgres,libsystemd-shared,252.39-1~deb12u2,systemd,252.39-1~deb12u2,a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libsystemd0,252.39-1~deb12u2,systemd,252.39-1~deb12u2,a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libtasn1-6,4.19.0-2+deb12u1,libtasn1-6,4.19.0-2+deb12u1,572ad60ad184d8f52c6dc66d83a61a68f137db560b3452ce00588c9ecf128a65,NOASSERTION
+postgres,libtinfo6,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+postgres,libudev1,252.39-1~deb12u2,systemd,252.39-1~deb12u2,a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libunistring2,1.0-2,libunistring,1.0-2,0035f89e5317f3cec389383e8727788521b0fde3e75cea881fa0e92e1d48cb57,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libuuid1,2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libxml2,2.9.14+dfsg-1.3~deb12u6,libxml2,2.9.14+dfsg-1.3~deb12u6,ee746b96cfa5be73c3ea3e4cfb1285e9b315d4c9267f99b2ee9c5d911d9fe3f4,ISC
+postgres,libxslt1.1,1.1.35-1+deb12u4,libxslt,1.1.35-1+deb12u4,4b82c8dd6e55001a5921bea1d6db20be5c51e5976d892e870324026c23f37b6f,NOASSERTION
+postgres,libxxhash0,0.8.1-1,xxhash,0.8.1-1,a123c93b07e781919ae996276ac02bb1c8b19dfde88176cd1240ab277c14a4ce,BSD-2-Clause OR GPL-2.0-only
+postgres,libz3-4,4.8.12-3.1,z3,4.8.12-3.1,807f874c81a0dbce7d4e32b1a4e1ef1e094b9a3fe8579f34e60fda4f2077289c,GPL-2.0-only OR GPL-2.0-or-later
+postgres,libzstd1,1.5.4+dfsg2-5+deb12u1,libzstd,1.5.4+dfsg2-5+deb12u1,35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49,BSD-3-Clause OR GPL-2.0-only OR Zlib
+postgres,locales,2.36-9+deb12u15,glibc,2.36-9+deb12u15,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,NOASSERTION
+postgres,login,1:4.13+dfsg1-1+deb12u2,shadow,1:4.13+dfsg1-1+deb12u2,a4c3e5b19700dd3cc5961663d204bd7150f65f913314682aede5931548c436d5,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,logsave,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,mawk,1.3.4.20200120-3.1,mawk,1.3.4.20200120-3.1,167d04422f2fdf76ab565878c23be8ba0c2ebb2c57a5dac0a5a59ccd27e747a5,CC-BY-3.0 OR GPL-2.0-only OR X11
+postgres,mount,2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,ncurses-base,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+postgres,ncurses-bin,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+postgres,netbase,6.4,netbase,6.4,795b66147ea5ad692991caa7008ece551fb0fa88b9c53656223bd1518dc58ab2,GPL-2.0-only
+postgres,openssl,3.0.22-1~deb12u2,openssl,3.0.22-1~deb12u2,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+postgres,passwd,1:4.13+dfsg1-1+deb12u2,shadow,1:4.13+dfsg1-1+deb12u2,a4c3e5b19700dd3cc5961663d204bd7150f65f913314682aede5931548c436d5,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,perl,5.36.0-7+deb12u4,perl,5.36.0-7+deb12u4,b52f3ca17b45473cb0da6ec46748949101fcf0dda1fd5d8b306e6c97fd41af4d,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+postgres,perl-base,5.36.0-7+deb12u4,perl,5.36.0-7+deb12u4,b52f3ca17b45473cb0da6ec46748949101fcf0dda1fd5d8b306e6c97fd41af4d,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+postgres,perl-modules-5.36,5.36.0-7+deb12u4,perl,5.36.0-7+deb12u4,b52f3ca17b45473cb0da6ec46748949101fcf0dda1fd5d8b306e6c97fd41af4d,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+postgres,pinentry-curses,1.2.1-1,pinentry,1.2.1-1,77de76c8641705a00dd174939155bc26b6cfa03e3d6a2d8d41990940a59fad82,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+postgres,postgresql-16,16.16-1.pgdg12+1,postgresql-16,16.16-1.pgdg12+1,afcc052a946b4117667527211b4ca303f07044f5585222f4c8f577e0764b2123,BSD-2-Clause OR BSD-3-Clause OR GPL-1.0-only OR PostgreSQL OR TCL
+postgres,postgresql-client-16,16.16-1.pgdg12+1,postgresql-16,16.16-1.pgdg12+1,afcc052a946b4117667527211b4ca303f07044f5585222f4c8f577e0764b2123,BSD-2-Clause OR BSD-3-Clause OR GPL-1.0-only OR PostgreSQL OR TCL
+postgres,postgresql-client-common,297.pgdg12+1,postgresql-common,297.pgdg12+1,292dcc67fc22ad11156da2b7a154da74b65e63e0f673f3d301a5ed6df85327fe,GPL-2.0-only OR GPL-2.0-or-later
+postgres,postgresql-common,297.pgdg12+1,postgresql-common,297.pgdg12+1,292dcc67fc22ad11156da2b7a154da74b65e63e0f673f3d301a5ed6df85327fe,GPL-2.0-only OR GPL-2.0-or-later
+postgres,readline-common,8.2-1.3,readline,8.2-1.3,3591a8e4de849d910c5ee9045388344ef151c23b10cf8c6b1950f89f1ba1569c,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,sed,4.9-1+deb12u1,sed,4.9-1+deb12u1,719320e425e8e6da53a55e0fcfa2f2ed9b1332cea16abd65321bd651b2a88568,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11
+postgres,sensible-utils,0.0.17+nmu1,sensible-utils,0.0.17+nmu1,a3f046d279b767f56f9bfbd7bdc66561be99da2c52a4d78cda108c58f975f1b5,GPL-2.0-only OR GPL-2.0-or-later
+postgres,ssl-cert,1.1.2,ssl-cert,1.1.2,b99b8bf533b7f509c0087da904b7c5a35373cf2cf5691c274368520318500a12,BSD-3-Clause
+postgres,systemd,252.39-1~deb12u2,systemd,252.39-1~deb12u2,a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,sysvinit-utils,3.06-4,sysvinit,3.06-4,ad7cb339e58a88918a883d553ca236795191f027e158788a8b33f747ff502fb2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only
+postgres,tar,1.34+dfsg-1.2+deb12u1,tar,1.34+dfsg-1.2+deb12u1,bea61e0c172868e07845cf50423f97f093a9a46de167dbbe333a38be610c8e00,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,tzdata,2026f-0+deb12u1,tzdata,2026f-0+deb12u1,cb61132bc0fc7b26ef5a82ee18b2fb644a1362f4f286ed980ff22e408471f59a,NOASSERTION
+postgres,ucf,3.0043+nmu1+deb12u1,ucf,3.0043+nmu1+deb12u1,67dd4031ca283ba2f0def195329740f237e7ba30ef26e3dce3afa7f73cb62c8b,GPL-2.0-only
+postgres,usr-is-merged,37~deb12u1,usrmerge,37~deb12u1,9836bfe2ef94505bbf29701e8c90799ab1a5fd966d26d60d019a822cdbf3d61a,GPL-2.0-only OR GPL-2.0-or-later
+postgres,util-linux,2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,util-linux-extra,2.38.1-5+deb12u4,util-linux,2.38.1-5+deb12u4,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,xz-utils,5.4.1-1+deb12u2,xz-utils,5.4.1-1+deb12u2,a2dc8fac0f496e1c58aff67018cf0c6b88336316afa5642f9335b71642e28aa8,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,zlib1g,1:1.2.13.dfsg-1,zlib,1:1.2.13.dfsg-1,9e5b96d63773a5d177ba264254390f792be07e41748ebd94730981c6cac31cc6,Zlib
+postgres,zstd,1.5.4+dfsg2-5+deb12u1,libzstd,1.5.4+dfsg2-5+deb12u1,35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49,BSD-3-Clause OR GPL-2.0-only OR Zlib
+web,apt,3.0.4,apt,3.0.4,77ab918ade9bce20b07524572fc8eab3f8c0cab4d246f282043892aaa9538803,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR curl
+web,base-files,13.8+deb13u8,base-files,13.8+deb13u8,c84c664bce3a83eaa327bb9e354c0df588bc535b5e95474aab7ca3cce74937cd,GPL-2.0-only OR GPL-2.0-or-later
+web,base-passwd,3.6.7,base-passwd,3.6.7,0f1cde79bd80a75f9029ae9a8c252b642223027ef36f6989c63a8230aae576a7,GPL-2.0-only
+web,bash,5.2.37-2+b10,bash,5.2.37-2,06319d84c3e5ed096036f6a9310a030c7e84e50dff2b8a6792285c83ec0ada73,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e
+web,bsdutils,1:2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,ca-certificates,20250419+deb13u1,ca-certificates,20250419+deb13u1,e85e1bcad3a915dc7e6f41412bc5bdeba275cadd817896ea0451f2140a93967c,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0
+web,coreutils,9.7-3,coreutils,9.7-3,3a63d4b11a7ba4c1c17175072ea28e07b0f80c7bc1ca042b27431fe65a14755b,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC
+web,curl,8.14.1-2+deb13u7,curl,8.14.1-2+deb13u7,e1b7678c8443b4f8ac69350e1eefd6132339b010cc3b870675fec0c0c29779a5,BSD-3-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR OLDAP-2.8 OR X11 OR curl
+web,dash,0.5.12-12,dash,0.5.12-12,d98c53f281321baad38164aa9ae6e368a9253be6ec51bd26a759b5e72b326f4a,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,debconf,1.5.91,debconf,1.5.91,57163c71bd8a5289660892827dd0dfaa7fef47f89deedc9dc6711ced7d0a28d7,BSD-2-Clause
+web,debian-archive-keyring,2025.1,debian-archive-keyring,2025.1,8f918c0bebd1454a084698a95c09d9a03cec8453dad1fc6eab9e6427da9d33a9,NOASSERTION
+web,debianutils,5.23.2,debianutils,5.23.2,aeb68ea374f488431b8963df24f05482692edfa70d7556d7e528dd06d255461c,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL
+web,diffutils,1:3.10-4,diffutils,1:3.10-4,ac6fcf18142bab7569188ae75b204a9e1c73c050c0f9467adaf080759e516123,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+web,dpkg,1.22.22,dpkg,1.22.22,3376ec6f7bebf6b1e55da9d5dc591c73e752b45dccb0488e8365d2cf216a1746,GPL-2.0-only OR GPL-2.0-or-later
+web,findutils,4.10.0-3,findutils,4.10.0-3,f51541fbdfe15c01cd3fd3a06ad3b74478902d36a958d95b1756434979d97ed5,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+web,fontconfig-config,2.15.0-2.3,fontconfig,2.15.0-2.3,b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db,HPND-sell-variant
+web,fonts-dejavu-core,2.37-8,fonts-dejavu,2.37-8,63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later
+web,fonts-dejavu-mono,2.37-8,fonts-dejavu,2.37-8,63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later
+web,gcc-14-base,14.2.0-19,gcc-14,14.2.0-19,20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79,GFDL-1.2-only OR GPL-3.0-only
+web,gettext-base,0.23.1-2,gettext,0.23.1-2,520038c2d0a990ba26f5216348f2e65bd5134f6608b853fd7a61d855749f1dd4,GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,grep,3.11-4,grep,3.11-4,42d9b4d610396b1e8d1303dcb9487af3f5a2d2709623cf03a04cf76acdf6c5e3,GPL-3.0-only OR GPL-3.0-or-later
+web,gzip,1.13-1+deb13u1,gzip,1.13-1+deb13u1,02c197fa26ad056ed2382bb8c3e6323d47edfda4539f727b4ab3f4dbf64ac413,GPL-3.0-only OR GPL-3.0-or-later
+web,hostname,3.25,hostname,3.25,94189fc5a9a7b7224d96e1a0cfdfe9be0df2018b04bf21d591627ab96b30cad1,GPL-2.0-only
+web,init-system-helpers,1.69~deb13u1,init-system-helpers,1.69~deb13u1,7534601cc4fa513804d16490359f5831e7b6a1212da3bbf948bebdd4c8799783,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,libabsl20240722,20240722.0-4,abseil,20240722.0-4,11c5c45f066788910b5c5eb70875d8a2db0084561ea2cfbbe7b794b1fc61074b,Apache-2.0
+web,libacl1,2.3.2-2+b1,acl,2.3.2-2,9a2dfb4a5abc7e84be2cc41f1089be665519c9409549296f6c19de57ab1d37c2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+web,libaom3,3.12.1-1+deb13u1,aom,3.12.1-1+deb13u1,4bb7b0d9f568bb6fd91b6505f7d6c81edab21e12707b7fd28bc2bcbb01af9d4d,BSD-2-Clause OR BSD-3-Clause OR ISC
+web,libapt-pkg7.0,3.0.4,apt,3.0.4,77ab918ade9bce20b07524572fc8eab3f8c0cab4d246f282043892aaa9538803,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR curl
+web,libattr1,1:2.5.2-3,attr,1:2.5.2-3,0cbec745d85ea775450b2d54fac55277197f429e52d611f72852ed420450620e,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+web,libaudit-common,1:4.0.2-2+deb13u1,audit,1:4.0.2-2+deb13u1,6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+web,libaudit1,1:4.0.2-2+deb13u1,audit,1:4.0.2-2+deb13u1,6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+web,libavif16,1.2.1-1.2,libavif,1.2.1-1.2,fc37e07c55411d3c9317858e81987f0422c79f0cd50b0f4c52d652ec0a656aae,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR CC0-1.0 OR MIT
+web,libblkid1,2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libbrotli1,1.1.0-2+deb13u1,brotli,1.1.0-2+deb13u1,24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1,MIT
+web,libbsd0,0.12.2-2,libbsd,0.12.2-2,47eaa031b1741a33a93e7cc8909bfe153acaec7ddff12e4dc7377d0e2ec10e91,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+web,libbz2-1.0,1.0.8-6,bzip2,1.0.8-6,832ed535ff3c3d025a8d2348eb1b697b89addcf2eaadbc17650262040b9145e2,GPL-2.0-only
+web,libc-bin,2.41-12+deb13u5,glibc,2.41-12+deb13u5,f5788886720a2605a946e81d571e6c8162b09f58d2e2ceb8d36e5768fccd850d,BSD-2-Clause OR BSL-1.0 OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR SunPro OR Unicode-DFS-2016
+web,libc6,2.41-12+deb13u5,glibc,2.41-12+deb13u5,f5788886720a2605a946e81d571e6c8162b09f58d2e2ceb8d36e5768fccd850d,BSD-2-Clause OR BSL-1.0 OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR SunPro OR Unicode-DFS-2016
+web,libcap-ng0,0.8.5-4+b1,libcap-ng,0.8.5-4,567997de097e3738564c90e6fe13343b2daae21a7926d6fb161df41322c1840b,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libcap2,1:2.75-10+deb13u1+b3,libcap2,1:2.75-10+deb13u1,04f9fb974e10f6ca0cd226811f72b3855f8383daad0e5de7adac8d5b0b7796c3,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,libcom-err2,1.47.2-3+b12,e2fsprogs,1.47.2-3,2041b5febdc110151ca3372d01b16b85dda1888e33f3f60fce0f59940eed7d19,0BSD OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+web,libcrypt1,1:4.4.38-1,libxcrypt,1:4.4.38-1,5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16,NOASSERTION
+web,libcurl4t64,8.14.1-2+deb13u7,curl,8.14.1-2+deb13u7,e1b7678c8443b4f8ac69350e1eefd6132339b010cc3b870675fec0c0c29779a5,BSD-3-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR OLDAP-2.8 OR X11 OR curl
+web,libdav1d7,1.5.1-1,dav1d,1.5.1-1,38aaebbbf5ab0c19a5d4029acb5ce6566f8bd95e07eff6f6472753f5bea83d97,BSD-2-Clause OR ISC
+web,libdb5.3t64,5.3.28+dfsg2-9,db5.3,5.3.28+dfsg2-9,8b53da37d73289d9df7317b3a2dbe16491f1fa9fec8b77b86d69704b40ce2c26,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib
+web,libde265-0,1.1.3-0+deb13u1,libde265,1.1.3-0+deb13u1,bb7f396ccfc8eba873ecab86e2c5faec243689dee7fff5918272bb52210c8074,BSD-4-Clause-UC OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libdebconfclient0,0.280,cdebconf,0.280,cf63099896d1c0f6529c41b8d95738e6fea342ffba609187d339c4f38ce36ecc,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,libdeflate0,1.23-2,libdeflate,1.23-2,b08d3438a0eadaee3103fba087a3e0f639506388ed71e7e2dfbb3e3484e9742c,NOASSERTION
+web,libedit2,3.1-20250104-1,libedit,3.1-20250104-1,2b53671050f6319be6fcdcafa434e8ccb8af629359b4afc83185867204f3927d,BSD-3-Clause
+web,libexpat1,2.9.0-1~deb13u1,expat,2.9.0-1~deb13u1,60919fe1a156395ff14511bb6ff79756c50ade2fff59ac60c9bae1d8a7fe6292,MIT
+web,libffi8,3.4.8-2,libffi,3.4.8-2,25ee86cfccc2b7eb9a156a127f1e1b38c46c231f516ff201912223eaf62ee186,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11
+web,libfontconfig1,2.15.0-2.3,fontconfig,2.15.0-2.3,b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db,HPND-sell-variant
+web,libfreetype6,2.13.3+dfsg-1+deb13u2,freetype,2.13.3+dfsg-1+deb13u2,acdab1506824347784d2cc0a634cfa17dbf525c0d5b4902b4ac9d0d4e1fed6c7,BSD-3-Clause OR BSL-1.0 OR FSFAP OR FTL OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-Modern-Variant OR Zlib
+web,libgav1-1,0.19.0-3+b1,libgav1,0.19.0-3,f59fe0f4c6233d87249d96e147cae7330c97f1a99275c23dfb4b999f9fcf234a,Apache-2.0 OR BSD-3-Clause
+web,libgcc-s1,14.2.0-19,gcc-14,14.2.0-19,20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79,GFDL-1.2-only OR GPL-3.0-only
+web,libgcrypt20,1.11.0-7+deb13u1,libgcrypt20,1.11.0-7+deb13u1,4feae258cab1ad4743fb569a77e0b2a5b7a0199520bdbc0a613916291b9aa8a8,GPL-2.0-only
+web,libgd3,2.3.3-14~deb13u3,libgd2,2.3.3-14~deb13u3,53c9aa3ebfa5ab3aa28a5467aca74c10446b2e7ed21d68bdc8cc372f32d551ee,BSD-3-Clause OR GD OR GPL-2.0-only OR GPL-2.0-or-later OR HPND OR MIT OR Xfig
+web,libgeoip1t64,1.6.12-11.2~deb13u1,geoip,1.6.12-11.2~deb13u1,6605403b7e0dd9ac852265eb7663fcd88eda59dd656598b6a813b02cbd8b9c92,ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libgmp10,2:6.3.0+dfsg-3,gmp,2:6.3.0+dfsg-3,7d366aef5ba325150246de1d7820c4c9926cd27ca61a69948492b26cd3b61601,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libgnutls30t64,3.8.9-3+deb13u4,gnutls28,3.8.9-3+deb13u4,a07e99815cf1998f1dabbc21fe199460bfa09b85ead0d56b49a32cac3d1791b5,Apache-2.0 OR BSD-3-Clause OR FSFAP OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only
+web,libgomp1,14.2.0-19,gcc-14,14.2.0-19,20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79,GFDL-1.2-only OR GPL-3.0-only
+web,libgpg-error0,1.51-4,libgpg-error,1.51-4,1edb3be55cf9371e8e7a71e53fadc2a3d33b44d7d7f15c78a7669c92ce0fade2,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libgssapi-krb5-2,1.21.3-5+deb13u2,krb5,1.21.3-5+deb13u2,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+web,libheif-plugin-dav1d,1.23.6-2~deb13u1,libheif,1.23.6-2~deb13u1,c98ad382697d5b6a6b3166b593d3ca4028361f5df0ccffdc2638b87aedb606ad,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libheif-plugin-libde265,1.23.6-2~deb13u1,libheif,1.23.6-2~deb13u1,c98ad382697d5b6a6b3166b593d3ca4028361f5df0ccffdc2638b87aedb606ad,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libheif1,1.23.6-2~deb13u1,libheif,1.23.6-2~deb13u1,c98ad382697d5b6a6b3166b593d3ca4028361f5df0ccffdc2638b87aedb606ad,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libhogweed6t64,3.10.1-1,nettle,3.10.1-1,344396197142cd506468b20029ea5722d507c980129bb3db4af02424ed6f39c6,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+web,libidn2-0,2.3.8-2,libidn2,2.3.8-2,32df8170a3c5e55c553f684576a2911e6a0611320ccd7fd65f7dceae26be61ee,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libimagequant0,2.18.0-1+b2,libimagequant,2.18.0-1,1f112fba6bf58a2f987e1b93a3889d66ffe32f8912b053cf74f88f70c9907d41,GPL-3.0-only OR GPL-3.0-or-later OR MIT
+web,libjbig0,2.1-6.1+b2,jbigkit,2.1-6.1,89ab20c324a191652e94598f2144a65442faed4f14f77bbd10516130ee20f05a,GPL-2.0-only OR GPL-2.0-or-later
+web,libjpeg62-turbo,1:2.1.5-4,libjpeg-turbo,1:2.1.5-4,3821184e23385bf2cdc01f56bd999b34036fc3aa03d5135d41680374eb81bf8a,BSD-3-Clause OR NTP OR Zlib
+web,libk5crypto3,1.21.3-5+deb13u2,krb5,1.21.3-5+deb13u2,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+web,libkeyutils1,1.6.3-6,keyutils,1.6.3-6,73f5682b0466f41cea2b9b7f1ff8a8052464f6c09fb29eeac4490512af09bd50,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libkrb5-3,1.21.3-5+deb13u2,krb5,1.21.3-5+deb13u2,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+web,libkrb5support0,1.21.3-5+deb13u2,krb5,1.21.3-5+deb13u2,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+web,liblastlog2-2,2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libldap2,2.6.10+dfsg-1,openldap,2.6.10+dfsg-1,2656a8ac4f2fda614be8fe6fd7f649665a6ca3abcf19f6ac125e2ff165b60939,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+web,liblerc4,4.0.0+ds-5,lerc,4.0.0+ds-5,6e694f6e6063e7b1ffb5f723ce4e696aa015944cf1b4d15e8f3ea7e90417a71d,Apache-2.0
+web,liblz4-1,1.10.0-4,lz4,1.10.0-4,8dce0cb8c5a4486e4aac00466e4dd4b0b5b28d70efe3b3256ea4594099a8509c,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,liblzma5,5.8.1-1+deb13u2,xz-utils,5.8.1-1+deb13u2,d755588e2d89d7845d0d4e718ac45d49ae9fc53cec4540af105963c20598f9d7,0BSD OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libmd0,1.1.0-2+b1,libmd,1.1.0-2,4365ef6255ad553fce69dd4bc0e093472c5d0e41b8ea493a545cc926ce171aa6,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+web,libmount1,2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libnettle8t64,3.10.1-1,nettle,3.10.1-1,344396197142cd506468b20029ea5722d507c980129bb3db4af02424ed6f39c6,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+web,libnghttp2-14,1.64.0-1.1+deb13u2,nghttp2,1.64.0-1.1+deb13u2,a34ae32a5eba61e535835a8de7c398f47e420247d339bc400a3b9c618ba29a3d,BSD-2-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT
+web,libnghttp3-9,1.8.0-1,nghttp3,1.8.0-1,e66d68610e086493b2dcf19539793786017922591dee5d0795b57e4219e5cc91,FSFAP OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT
+web,libp11-kit0,0.25.5-3,p11-kit,0.25.5-3,008107de203c9f89a6c71b625fb47e10074c6b7ccb0e310694014d4551f67b2b,Apache-2.0 OR BSD-3-Clause OR FSFAP OR FSFULLR OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later OR X11
+web,libpam-modules,1.7.0-5,pam,1.7.0-5,6b11ef9ab5429d9618cc72e8dfd4efefde363165ef174be0549918e0c44f5dcb,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libpam-modules-bin,1.7.0-5,pam,1.7.0-5,6b11ef9ab5429d9618cc72e8dfd4efefde363165ef174be0549918e0c44f5dcb,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libpam-runtime,1.7.0-5,pam,1.7.0-5,6b11ef9ab5429d9618cc72e8dfd4efefde363165ef174be0549918e0c44f5dcb,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libpam0g,1.7.0-5,pam,1.7.0-5,6b11ef9ab5429d9618cc72e8dfd4efefde363165ef174be0549918e0c44f5dcb,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libpcre2-8-0,10.46-1~deb13u3,pcre2,10.46-1~deb13u3,e915cde4251f96ec6af107ecd2e194440a4e69440893b0c982802f8a1e4ae40a,BSD-2-Clause OR BSD-3-Clause OR X11
+web,libpng16-16t64,1.6.48-1+deb13u6,libpng1.6,1.6.48-1+deb13u6,7e729164c60950b2b57f1712d82a051c9ba54f421c9b69815d9e4686ddc5709b,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR Libpng
+web,libpsl5t64,0.21.2-1.1+b1,libpsl,0.21.2-1.1,bbafb0cf52d34465fc69f5ffd22d724224f6a2f28402c88b045c69d88af06aaf,MIT
+web,librav1e0.7,0.7.1-9+b2,rust-rav1e,0.7.1-9,e07d0f301681c1e8eede9c1bc91e3bc27fbd83b035941e4f2c59134d2787a872,BSD-2-Clause OR ISC
+web,librtmp1,2.4+20151223.gitfa8646d.1-2+b5,rtmpdump,2.4+20151223.gitfa8646d.1-2,4302abcc1ea1b6cbe8d19c79b892acf78878030220210707c19006828866207c,GPL-2.0-only OR LGPL-2.1-only
+web,libsasl2-2,2.1.28+dfsg1-9,cyrus-sasl2,2.1.28+dfsg1-9,ddb128a81d3a140ef5b3574ae000a1a50d0cb9a2ec59917121a155f91b670166,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD
+web,libsasl2-modules-db,2.1.28+dfsg1-9,cyrus-sasl2,2.1.28+dfsg1-9,ddb128a81d3a140ef5b3574ae000a1a50d0cb9a2ec59917121a155f91b670166,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD
+web,libseccomp2,2.6.0-2,libseccomp,2.6.0-2,6da0653a365b80ab31478dbfe9e7c358e80d58b6d2b52b4e16b4dbb42d7d9f5c,LGPL-2.1-only
+web,libselinux1,3.8.1-1,libselinux,3.8.1-1,864f1bb189f609075d580b8c4aada16d85a44546884f1687989e1cacc8c56751,GPL-2.0-only
+web,libsemanage-common,3.8.1-1,libsemanage,3.8.1-1,fe5876a94047cafbeb8b164fd98304912d94b6028e19415f08b7a8a2f90645fe,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libsemanage2,3.8.1-1,libsemanage,3.8.1-1,fe5876a94047cafbeb8b164fd98304912d94b6028e19415f08b7a8a2f90645fe,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libsepol2,3.8.1-1,libsepol,3.8.1-1,78d2a34606a0302057ec499a3b3c07bcbc43ca334064ce4c80891a0f69c8f6c6,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib
+web,libsharpyuv0,1.5.0-0.1,libwebp,1.5.0-0.1,725344c9200f6e6dad88d1ea88add2d673cdf1d8fbc3961bcd2693ab0c26d30d,Apache-2.0 OR BSD-3-Clause
+web,libsmartcols1,2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libsqlite3-0,3.46.1-7+deb13u2,sqlite3,3.46.1-7+deb13u2,7b1679aaa97e6e49ec12460eefa85a82b432053bc468dd89dbdb50f2326589f3,GPL-2.0-only OR GPL-2.0-or-later
+web,libssh2-1t64,1.11.1-1+deb13u2,libssh2,1.11.1-1+deb13u2,fb5d6b7a53710b6ba04e412a016d222a3e56b9d6e1a2572a8ffc2eae05e6acfb,ISC
+web,libssl3t64,3.5.10-1~deb13u1,openssl,3.5.10-1~deb13u1,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+web,libstdc++6,14.2.0-19,gcc-14,14.2.0-19,20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79,GFDL-1.2-only OR GPL-3.0-only
+web,libsvtav1enc2,2.3.0+dfsg-1,svt-av1,2.3.0+dfsg-1,66433ce51ad1f83c561940a0af5f78e45a1beee67e5cc5087c1f0c5d2736e1e4,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Clear OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libsystemd0,257.13-1~deb13u1,systemd,257.13-1~deb13u1,a79e4b379cabbd960bb44f6cc1a069081a3778c59a25ee529b68df5a2cb7d27d,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libtasn1-6,4.20.0-2+deb13u1,libtasn1-6,4.20.0-2+deb13u1,5f9f7b538d221104bdb561ae80fd794ec5f813eb8fd04650293bddcc0f856e7d,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only
+web,libtiff6,4.7.0-3+deb13u3,tiff,4.7.0-3+deb13u3,d73e31b03a0d7a515851601c19fee5792c7db03a312efacae146ddf9c91f86f1,NOASSERTION
+web,libtinfo6,6.5+20250216-2,ncurses,6.5+20250216-2,f838d6048fbc59356b7e56c207a7cb32dc6bf4adea95514a002596bde8f6e1e7,BSD-3-Clause OR X11
+web,libudev1,257.13-1~deb13u1,systemd,257.13-1~deb13u1,a79e4b379cabbd960bb44f6cc1a069081a3778c59a25ee529b68df5a2cb7d27d,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libunistring5,1.3-2,libunistring,1.3-2,a585cd2cc2a5fcb8e58f12c7a710a35e06e5b897c59cd5ae4a7d835f0b49eae3,BSD-3-Clause OR GFDL-1.2-or-later OR GFDL-1.3-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR Unicode-DFS-2016 OR X11
+web,libuuid1,2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libwebp7,1.5.0-0.1,libwebp,1.5.0-0.1,725344c9200f6e6dad88d1ea88add2d673cdf1d8fbc3961bcd2693ab0c26d30d,Apache-2.0 OR BSD-3-Clause
+web,libx11-6,2:1.8.12-1,libx11,2:1.8.12-1,0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT
+web,libx11-data,2:1.8.12-1,libx11,2:1.8.12-1,0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT
+web,libxau6,1:1.0.11-1,libxau,1:1.0.11-1,118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a,NOASSERTION
+web,libxcb1,1.17.0-2+b1,libxcb,1.17.0-2,4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80,NOASSERTION
+web,libxdmcp6,1:1.1.5-1,libxdmcp,1:1.1.5-1,1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e,NOASSERTION
+web,libxml2,2.12.7+dfsg+really2.9.14-2.1+deb13u3,libxml2,2.12.7+dfsg+really2.9.14-2.1+deb13u3,ee746b96cfa5be73c3ea3e4cfb1285e9b315d4c9267f99b2ee9c5d911d9fe3f4,ISC
+web,libxpm4,1:3.5.17-1+deb13u1,libxpm,1:3.5.17-1+deb13u1,60ff44bf6ae8fdc03aa67f4ebbc6e4bba30ac96938e55bc84b1777387a58992c,MIT
+web,libxslt1.1,1.1.35-1.2+deb13u3,libxslt,1.1.35-1.2+deb13u3,4b82c8dd6e55001a5921bea1d6db20be5c51e5976d892e870324026c23f37b6f,NOASSERTION
+web,libxxhash0,0.8.3-2,xxhash,0.8.3-2,81affefe3047c8a88a9e4c94c8c698f51a7e0787e75b58e901bf1f8fcd433f58,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,libyuv0,0.0.1904.20250204-1,libyuv,0.0.1904.20250204-1,55b6dd1060bb758a1bd19a9b60f975dc223975c4941bb16dfd080e978ab90bcb,BSD-3-Clause
+web,libzstd1,1.5.7+dfsg-1,libzstd,1.5.7+dfsg-1,5cec9fef4d3fa7e0371fbef4ec3fc416e0105dc2a9922117f84e825cb11f50f8,BSD-3-Clause OR GPL-2.0-only OR Zlib
+web,login,1:4.16.0-2+really2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,login.defs,1:4.17.4-2,shadow,1:4.17.4-2,305494b6f5f6bb65ead9160077d4fdf45ccdf06de7c958ff96f27a632b8729a3,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+web,mawk,1.3.4.20250131-1,mawk,1.3.4.20250131-1,f6b94f461b09398ef192207356d89d7bf59833fe03082a14b910b3c740f2a318,CC-BY-3.0 OR GPL-2.0-only OR X11
+web,mount,2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,ncurses-base,6.5+20250216-2,ncurses,6.5+20250216-2,f838d6048fbc59356b7e56c207a7cb32dc6bf4adea95514a002596bde8f6e1e7,BSD-3-Clause OR X11
+web,ncurses-bin,6.5+20250216-2,ncurses,6.5+20250216-2,f838d6048fbc59356b7e56c207a7cb32dc6bf4adea95514a002596bde8f6e1e7,BSD-3-Clause OR X11
+web,nginx,1.30.9-1~trixie,nginx,1.30.9-1~trixie,4f72e2bccf0bcd839dd447ab6f359336f428caa1987a9afec2bc9ade5711658a,BSD-2-Clause
+web,nginx-module-acme,1.30.9+0.4.2-1~trixie,nginx-module-acme,1.30.9+0.4.2-1~trixie,b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1,Apache-2.0
+web,nginx-module-geoip,1.30.9-1~trixie,nginx-module-geoip,1.30.9-1~trixie,4f72e2bccf0bcd839dd447ab6f359336f428caa1987a9afec2bc9ade5711658a,BSD-2-Clause
+web,nginx-module-image-filter,1.30.9-1~trixie,nginx-module-image-filter,1.30.9-1~trixie,4f72e2bccf0bcd839dd447ab6f359336f428caa1987a9afec2bc9ade5711658a,BSD-2-Clause
+web,nginx-module-njs,1.30.9+1.0.2-1~trixie,nginx-module-njs,1.30.9+1.0.2-1~trixie,bf0746e75035cc2b9c3346feb08fd7aa414c088719c00e76734c6d7fe9c0647d,BSD-2-Clause
+web,nginx-module-xslt,1.30.9-1~trixie,nginx-module-xslt,1.30.9-1~trixie,4f72e2bccf0bcd839dd447ab6f359336f428caa1987a9afec2bc9ade5711658a,BSD-2-Clause
+web,openssl,3.5.10-1~deb13u1,openssl,3.5.10-1~deb13u1,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+web,openssl-provider-legacy,3.5.10-1~deb13u1,openssl,3.5.10-1~deb13u1,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+web,passwd,1:4.17.4-2,shadow,1:4.17.4-2,305494b6f5f6bb65ead9160077d4fdf45ccdf06de7c958ff96f27a632b8729a3,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+web,perl-base,5.40.1-6+deb13u1,perl,5.40.1-6+deb13u1,8adf04cb72ca0719dee8fdb8d711768548d10373905eac21e8a640881c230257,Artistic-2.0 OR BSD-3-Clause OR FSFAP OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+web,sed,4.9-2+deb13u1,sed,4.9-2+deb13u1,719320e425e8e6da53a55e0fcfa2f2ed9b1332cea16abd65321bd651b2a88568,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11
+web,sqv,1.3.0-3+b2,rust-sequoia-sqv,1.3.0-3,b7ae2cde83ad585eae83cded853d125b034fcef480f6c4cee6d9ddd63327181a,LGPL-2.0-only OR LGPL-2.0-or-later
+web,sysvinit-utils,3.14-4,sysvinit,3.14-4,53c7ef3839f64b24cc25a0937d11ce228517a48be0cc794f0d67b7e209b2a9ba,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,tar,1.35+dfsg-3.1,tar,1.35+dfsg-3.1,a0a44d41b2a045eb5946a8952487151cfa6ff0cd080bbf4b2eec220751d23024,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,tzdata,2026f-0+deb13u1,tzdata,2026f-0+deb13u1,cb61132bc0fc7b26ef5a82ee18b2fb644a1362f4f286ed980ff22e408471f59a,NOASSERTION
+web,util-linux,2.41.5-0+deb13u1,util-linux,2.41.5-0+deb13u1,56b67e2eb8bac5a15d91e261d558d73f1f029113cced229753138194997366b6,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,zlib1g,1:1.3.dfsg+really1.3.1-1+deb13u1,zlib,1:1.3.dfsg+really1.3.1-1+deb13u1,9e5b96d63773a5d177ba264254390f792be07e41748ebd94730981c6cac31cc6,Zlib
+worker,adduser,3.134,adduser,3.134,b143053a4862ab354831487b5f8bd31dc9ffdc589d15de9d9c764332a0209796,GPL-2.0-only OR GPL-2.0-or-later
+worker,apt,2.6.2,apt,2.6.2,b4701305243d8d746f4acaafe15d94f946251b05691bd6917fef41dd15e9ee12,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,base-files,12.4+deb12u15,base-files,12.4+deb12u15,fd7e4aae7e7b05f217bcf2d02322825c360e66c52c4c2f1b28d784d6297a1c23,NOASSERTION
+worker,base-passwd,3.6.1,base-passwd,3.6.1,0f1cde79bd80a75f9029ae9a8c252b642223027ef36f6989c63a8230aae576a7,GPL-2.0-only
+worker,bash,5.2.15-2+b13,bash,5.2.15-2,06319d84c3e5ed096036f6a9310a030c7e84e50dff2b8a6792285c83ec0ada73,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e
+worker,bsdutils,1:2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,ca-certificates,20250419~deb12u2,ca-certificates,20250419~deb12u2,e85e1bcad3a915dc7e6f41412bc5bdeba275cadd817896ea0451f2140a93967c,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0
+worker,coreutils,9.1-1,coreutils,9.1-1,24e86c5ca53d6bfd8e0c47988160daa62d10a74997fe11f651e1d9533c78bff6,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC
+worker,dash,0.5.12-2,dash,0.5.12-2,d98c53f281321baad38164aa9ae6e368a9253be6ec51bd26a759b5e72b326f4a,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,debconf,1.5.82,debconf,1.5.82,57163c71bd8a5289660892827dd0dfaa7fef47f89deedc9dc6711ced7d0a28d7,BSD-2-Clause
+worker,debian-archive-keyring,2023.3+deb12u2,debian-archive-keyring,2023.3+deb12u2,b32aecaae84643700a33bc9ee83fa9b36938d35aa7b61b5042092eca77ddb732,NOASSERTION
+worker,debianutils,5.7-0.5~deb12u1,debianutils,5.7-0.5~deb12u1,fd2d797e208bcfb713510e47a89867191180943e1167d44c2acd8ff1b88e5c10,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL
+worker,diffutils,1:3.8-4,diffutils,1:3.8-4,8654d7cc7cdae1f31bb67a3ce5bf35d512c0bdfffd071df757edc54153cc7930,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+worker,dirmngr,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,dpkg,1.21.23,dpkg,1.21.23,7442bdadcd44e818fddd786057db07639cc68225c389c7c240d3bb3984b05173,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,e2fsprogs,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,findutils,4.9.0-4,findutils,4.9.0-4,8fbcc77ed31f480a85654e9b6d1d25cbb95b62e9dc5159ae1565bca684c3e1dc,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+worker,fontconfig,2.14.1-4,fontconfig,2.14.1-4,b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db,UNMATCHED
+worker,fontconfig-config,2.14.1-4,fontconfig,2.14.1-4,b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db,UNMATCHED
+worker,fonts-dejavu-core,2.37-6,fonts-dejavu,2.37-6,63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9,UNMATCHED
+worker,fonts-opensymbol,4:102.12+LibO7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,fonts-wqy-zenhei,0.9.45-8,fonts-wqy-zenhei,0.9.45-8,d183af7db6d782fe7009eeafef0cef67099ef50ef18dd81513de8004b0361cb7,UNMATCHED
+worker,gcc-12-base,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+worker,gnupg,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gnupg-l10n,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gnupg-utils,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gpg,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gpg-agent,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gpg-wks-client,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gpg-wks-server,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gpgconf,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gpgsm,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,UNMATCHED
+worker,gpgv,2.2.40-1.1+deb12u2,gnupg2,2.2.40-1.1+deb12u2,84dab06b5c1baf3a7a45c3cdc5f98fb121234e98fdd6266c3f773d54fcdc4f54,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+worker,grep,3.8-5,grep,3.8-5,42d9b4d610396b1e8d1303dcb9487af3f5a2d2709623cf03a04cf76acdf6c5e3,GPL-3.0-only OR GPL-3.0-or-later
+worker,gzip,1.12-1,gzip,1.12-1,1ca5dd5098fe2e1c0f0d05196f5b3da8b414a807702e6ca8b536eb5fd3059130,GPL-3.0-only OR GPL-3.0-or-later
+worker,hostname,3.23+nmu1,hostname,3.23+nmu1,94189fc5a9a7b7224d96e1a0cfdfe9be0df2018b04bf21d591627ab96b30cad1,GPL-2.0-only
+worker,init-system-helpers,1.65.2+deb12u1,init-system-helpers,1.65.2+deb12u1,7534601cc4fa513804d16490359f5831e7b6a1212da3bbf948bebdd4c8799783,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,iso-codes,4.15.0-1,iso-codes,4.15.0-1,029d2b219782fb99b7c8f2f736cdf8a6907397110c36f5a851b976a844479b75,UNMATCHED
+worker,libabsl20220623,20220623.1-1+deb12u2,abseil,20220623.1-1+deb12u2,99befb809ebab87d8e4bdd686788f50cc2eb01705d8744bd7e740f73f931e501,UNMATCHED
+worker,libabw-0.1-1,0.1.3-1,libabw,0.1.3-1,5311b6038e3174d5db92e7646ea42681b584b26b860d3a4bd17427d60214f576,UNMATCHED
+worker,libacl1,2.3.1-3,acl,2.3.1-3,9a2dfb4a5abc7e84be2cc41f1089be665519c9409549296f6c19de57ab1d37c2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+worker,libapt-pkg6.0,2.6.2,apt,2.6.2,b4701305243d8d746f4acaafe15d94f946251b05691bd6917fef41dd15e9ee12,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,libassuan0,2.5.5-5,libassuan,2.5.5-5,4ebaa5bc59e454e68f4acd5af948938b9a0759cef31cc8d6afcec9c9fd1d10eb,UNMATCHED
+worker,libattr1,1:2.5.1-4,attr,1:2.5.1-4,0cbec745d85ea775450b2d54fac55277197f429e52d611f72852ed420450620e,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+worker,libaudit-common,1:3.0.9-1,audit,1:3.0.9-1,6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+worker,libaudit1,1:3.0.9-1,audit,1:3.0.9-1,6c7011e93f643b112c4cc3622131e28a30477afad6c4f5efe466b13aa7f603cc,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+worker,libavahi-client3,0.8-10+deb12u1,avahi,0.8-10+deb12u1,66849d0ab7cbf0d770e40e00276ed8d264ed8974c0e064fb12814c0f80430c5d,UNMATCHED
+worker,libavahi-common-data,0.8-10+deb12u1,avahi,0.8-10+deb12u1,66849d0ab7cbf0d770e40e00276ed8d264ed8974c0e064fb12814c0f80430c5d,UNMATCHED
+worker,libavahi-common3,0.8-10+deb12u1,avahi,0.8-10+deb12u1,66849d0ab7cbf0d770e40e00276ed8d264ed8974c0e064fb12814c0f80430c5d,UNMATCHED
+worker,libblkid1,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libboost-filesystem1.74.0,1.74.0+ds1-21,boost1.74,1.74.0+ds1-21,a5b14e71f8c30e113a41b09109a08a0c6371f9085aaeeff53c764eb4f6fa19b9,UNMATCHED
+worker,libboost-iostreams1.74.0,1.74.0+ds1-21,boost1.74,1.74.0+ds1-21,a5b14e71f8c30e113a41b09109a08a0c6371f9085aaeeff53c764eb4f6fa19b9,UNMATCHED
+worker,libboost-locale1.74.0,1.74.0+ds1-21,boost1.74,1.74.0+ds1-21,a5b14e71f8c30e113a41b09109a08a0c6371f9085aaeeff53c764eb4f6fa19b9,UNMATCHED
+worker,libboost-thread1.74.0,1.74.0+ds1-21,boost1.74,1.74.0+ds1-21,a5b14e71f8c30e113a41b09109a08a0c6371f9085aaeeff53c764eb4f6fa19b9,UNMATCHED
+worker,libbrotli1,1.0.9-2+deb12u1,brotli,1.0.9-2+deb12u1,24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1,UNMATCHED
+worker,libbsd0,0.11.7-2,libbsd,0.11.7-2,00fd7be5d907a6bcc409a80f2d565f508673db4761d54623691f89ae3aa20fc7,UNMATCHED
+worker,libbz2-1.0,1.0.8-5+b1,bzip2,1.0.8-5,832ed535ff3c3d025a8d2348eb1b697b89addcf2eaadbc17650262040b9145e2,GPL-2.0-only
+worker,libc-bin,2.36-9+deb12u14,glibc,2.36-9+deb12u14,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,GPL-2.0-only OR LGPL-2.1-only
+worker,libc6,2.36-9+deb12u14,glibc,2.36-9+deb12u14,40c7e1f2118531f038ca22999bd976901254e1bc5cd1b0f0211bdd064c599987,GPL-2.0-only OR LGPL-2.1-only
+worker,libcairo2,1.16.0-7,cairo,1.16.0-7,408fb9e704e875cd42d432e7c9b3b378f568e3c89db2b5c5ef3d11c025319574,UNMATCHED
+worker,libcap-ng0,0.8.3-1+b3,libcap-ng,0.8.3-1,49b5db19990a3e3cc1a9ed716aed231f6f3c1c217e58f62ae4dc2818c6d3e9cc,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libcap2,1:2.66-4+deb12u3+b1,libcap2,1:2.66-4+deb12u3,e60a5642e12e340060e4e519a65b2eb0330be2917854841c644e36268f607d54,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,libcap2-bin,1:2.66-4+deb12u3+b1,libcap2,1:2.66-4+deb12u3,e60a5642e12e340060e4e519a65b2eb0330be2917854841c644e36268f607d54,UNMATCHED
+worker,libclucene-contribs1v5,2.3.3.4+dfsg-1.1,clucene-core,2.3.3.4+dfsg-1.1,f846618e7747a100cc2c4d7674a01d757687e83555af19138a5289cdc929eb1e,UNMATCHED
+worker,libclucene-core1v5,2.3.3.4+dfsg-1.1,clucene-core,2.3.3.4+dfsg-1.1,f846618e7747a100cc2c4d7674a01d757687e83555af19138a5289cdc929eb1e,UNMATCHED
+worker,libcom-err2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,libcrypt1,1:4.4.33-2,libxcrypt,1:4.4.33-2,5a5e7ca0e9f3f9679977e3a3e9ede45ad92885a3297ea78e766979f9866c5a16,NOASSERTION
+worker,libcups2,2.4.2-3+deb12u11,cups,2.4.2-3+deb12u11,adf89b2f8c8abb8cd0770184a4536266e5b816e59cf78a3d2bdaf8916067de6e,UNMATCHED
+worker,libcurl3-gnutls,7.88.1-10+deb12u15,curl,7.88.1-10+deb12u15,a7c131b21e6e73b3b085a7d9f1637b68f5f92b832cc6f462e0c978fbe7841ccb,UNMATCHED
+worker,libdb5.3,5.3.28+dfsg2-1,db5.3,5.3.28+dfsg2-1,8b53da37d73289d9df7317b3a2dbe16491f1fa9fec8b77b86d69704b40ce2c26,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib
+worker,libdbus-1-3,1.14.10-1~deb12u2,dbus,1.14.10-1~deb12u2,4cfc9f33368f3b95429992704c96fa598818ec796046426a9979ce4d9b8b1900,UNMATCHED
+worker,libdconf1,0.40.0-4,dconf,0.40.0-4,a9d427b6a6e5cb665da3b4115039750c9d1092f558d6dee391d20800fb5c850e,UNMATCHED
+worker,libdebconfclient0,0.270,cdebconf,0.270,cf63099896d1c0f6529c41b8d95738e6fea342ffba609187d339c4f38ce36ecc,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,libdeflate0,1.14-1,libdeflate,1.14-1,06b1e73b344fa5ad4c24a79547dd787623f3d118d681d6c9bd3fdc10a7070381,UNMATCHED
+worker,libdw1,0.188-2.1,elfutils,0.188-2.1,d754a0edec1a510561aa643040456266536e3ec26bdb22e69a11c3f7b5de2339,UNMATCHED
+worker,libe-book-0.1-1,0.1.3-2+b2,libe-book,0.1.3-2,45da3eb0c003e5eac3c72c58e52729bcd1cded6e6349571547eb45beeadbab3b,UNMATCHED
+worker,libelf1,0.188-2.1,elfutils,0.188-2.1,d754a0edec1a510561aa643040456266536e3ec26bdb22e69a11c3f7b5de2339,UNMATCHED
+worker,libeot0,0.01-5+deb12u1,libeot,0.01-5+deb12u1,45c992d3cb89cff57afbeabe2ee9d583734483c7818b79957346417c95337655,UNMATCHED
+worker,libepoxy0,1.5.10-1,libepoxy,1.5.10-1,a8be83fe8a66a6ecc1a9fbcec9cf1b43aacca69d38220a94fb37632f090b611e,UNMATCHED
+worker,libepubgen-0.1-1,0.1.1-1,libepubgen,0.1.1-1,9239bafe241a84c9556d9608b6d2e28b8926bfc72065384cead68ede3ecfc5d9,UNMATCHED
+worker,libetonyek-0.1-1,0.1.10-3+b1,libetonyek,0.1.10-3,e3bfa6abfe72f7519d89ad82906409ceba8924ebece33f37b2890d841be11e0a,UNMATCHED
+worker,libexpat1,2.5.0-1+deb12u5,expat,2.5.0-1+deb12u5,60919fe1a156395ff14511bb6ff79756c50ade2fff59ac60c9bae1d8a7fe6292,UNMATCHED
+worker,libext2fs2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,libexttextcat-2.0-0,3.4.5-1,libexttextcat,3.4.5-1,d366e07dc27346697664a413ef875ac920b3336ebc18f8decec7d7e19e14f5c1,UNMATCHED
+worker,libexttextcat-data,3.4.5-1,libexttextcat,3.4.5-1,d366e07dc27346697664a413ef875ac920b3336ebc18f8decec7d7e19e14f5c1,UNMATCHED
+worker,libffi8,3.4.4-1,libffi,3.4.4-1,f83d2ecba1ea4d99957e81c50bebbd076a128194288a3ec22cc8ccdb77c43087,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11
+worker,libfontconfig1,2.14.1-4,fontconfig,2.14.1-4,b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db,UNMATCHED
+worker,libfreetype6,2.12.1+dfsg-5+deb12u4,freetype,2.12.1+dfsg-5+deb12u4,70a7a0a06e6440777417f6875476cb712b03943010abed1c32297798c8cc8ed8,UNMATCHED
+worker,libgcc-s1,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+worker,libgcrypt20,1.10.1-3+deb12u1,libgcrypt20,1.10.1-3+deb12u1,95db2f9da663f2bfe2aabe9c72fce9d6c9ae767b912f397d7823f50bd55a1a7d,GPL-2.0-only
+worker,libgdbm6,1.23-3,gdbm,1.23-3,8bea8cf2f94cd8b37a0b8b3a2b974122b9194c1165e6ad508e366c74679e8817,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+worker,libglib2.0-0,2.74.6-2+deb12u9,glib2.0,2.74.6-2+deb12u9,03cbcd6142c92bb14c997af557b8c73b1534710c34fe7f69788f8e8fc5fd941d,UNMATCHED
+worker,libgmp10,2:6.2.1+dfsg1-1.1,gmp,2:6.2.1+dfsg1-1.1,7d366aef5ba325150246de1d7820c4c9926cd27ca61a69948492b26cd3b61601,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+worker,libgnutls30,3.7.9-2+deb12u7,gnutls28,3.7.9-2+deb12u7,bb7e5c24b3e27bbba5671dd710d159a0066833bda4caa1d55d8027ffed539337,Apache-2.0 OR BSD-3-Clause OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only
+worker,libgpg-error0,1.46-1,libgpg-error,1.46-1,8760fd36efa1d7186f8769d4e76a3e678045b94d54465bf6f2db5eb871c7c27f,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libgpgme11,1.18.0-3+deb12u1,gpgme1.0,1.18.0-3+deb12u1,51deca7ec94e2ffd48d9e399b4481258f857e451c30a5a9c586bde962794c40c,UNMATCHED
+worker,libgpgmepp6,1.18.0-3+deb12u1,gpgme1.0,1.18.0-3+deb12u1,51deca7ec94e2ffd48d9e399b4481258f857e451c30a5a9c586bde962794c40c,UNMATCHED
+worker,libgraphite2-3,1.3.14-1+deb12u1,graphite2,1.3.14-1+deb12u1,a33017ba0308c41bdbde4751bff349ab7b26af45fadbb1e3e7ac67c372985572,UNMATCHED
+worker,libgssapi-krb5-2,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+worker,libgstreamer-plugins-base1.0-0,1.22.0-3+deb12u7,gst-plugins-base1.0,1.22.0-3+deb12u7,1562456a438eb6d92bd04548bc136c5459edc486eea33230470a2ca13c18a9ed,UNMATCHED
+worker,libgstreamer1.0-0,1.22.0-2+deb12u1,gstreamer1.0,1.22.0-2+deb12u1,de00f8e299a9ed1bd23e7a0c2fe31051c8f99546359be75f33b98e3f0328d68a,UNMATCHED
+worker,libharfbuzz-icu0,6.0.0+dfsg-3,harfbuzz,6.0.0+dfsg-3,31cfabe2acdcc9cc9dcda6b93185cffc50424d817ae20dd8efd8bcdac5396148,UNMATCHED
+worker,libharfbuzz0b,6.0.0+dfsg-3,harfbuzz,6.0.0+dfsg-3,31cfabe2acdcc9cc9dcda6b93185cffc50424d817ae20dd8efd8bcdac5396148,UNMATCHED
+worker,libhogweed6,3.8.1-2,nettle,3.8.1-2,ca2ca597320220c00ef6dc0fe5d0d82025548d6d4ba80e85615eb691f9021f93,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+worker,libhunspell-1.7-0,1.7.1-1,hunspell,1.7.1-1,8f5b0b3dbf9cbe743d3156b59a43ade68e80f4ac33bdfc0119581c1a1c28049b,UNMATCHED
+worker,libhyphen0,2.8.8-7,hyphen,2.8.8-7,3419e19f01880c9b319a6e80d89b5975185706a2b568aa634eb0efd6bde0856e,UNMATCHED
+worker,libice6,2:1.0.10-1,libice,2:1.0.10-1,fc16500a74acc2d0a7bb2fa1005956a52551abdce2afe0642a9a8dc2b6af53c6,UNMATCHED
+worker,libicu72,72.1-3+deb12u1,icu,72.1-3+deb12u1,5bbff5f646ce750ac0a347e7f91793279b7422a1119820b5f75d98879c201c68,UNMATCHED
+worker,libidn2-0,2.3.3-1+b1,libidn2,2.3.3-1,41702469f28e8ff406345e3d1dd0c741f11bdfca319264f67036efd6aaa79e4b,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+worker,libjbig0,2.1-6.1,jbigkit,2.1-6.1,89ab20c324a191652e94598f2144a65442faed4f14f77bbd10516130ee20f05a,UNMATCHED
+worker,libjpeg62-turbo,1:2.1.5-2,libjpeg-turbo,1:2.1.5-2,3821184e23385bf2cdc01f56bd999b34036fc3aa03d5135d41680374eb81bf8a,UNMATCHED
+worker,libk5crypto3,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+worker,libkeyutils1,1.6.3-2,keyutils,1.6.3-2,c62fe37d22203046611112bc10a9e03a39a7f73bec1b061e7c615326166d9ff5,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libkrb5-3,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+worker,libkrb5support0,1.20.1-2+deb12u5,krb5,1.20.1-2+deb12u5,936728f4181718f42951b881c1e8f1386bf6b2723c4fbc533c374d6f42c71816,GPL-2.0-only
+worker,libksba8,1.6.3-2,libksba,1.6.3-2,b84c864ba35df1f3160ad00a4e4ee32e8a95783c3d3604301b2909163ff198cf,UNMATCHED
+worker,liblangtag-common,0.6.4-2,liblangtag,0.6.4-2,6450eedb5217948e1aca0fc84195566010661d89eea6214e5bf43854ab45b4ea,UNMATCHED
+worker,liblangtag1,0.6.4-2,liblangtag,0.6.4-2,6450eedb5217948e1aca0fc84195566010661d89eea6214e5bf43854ab45b4ea,UNMATCHED
+worker,liblcms2-2,2.14-2+deb12u1,lcms2,2.14-2+deb12u1,420fd2c72204652c08a48548a0d1002edab3d9b180d3c416578c61f74092f460,UNMATCHED
+worker,libldap-2.5-0,2.5.13+dfsg-5,openldap,2.5.13+dfsg-5,b4081907f0d9a4110736fa6540dc8ca9d7d60a20878b5d78f84916cc04907bdc,UNMATCHED
+worker,liblerc4,4.0.0+ds-2,lerc,4.0.0+ds-2,6c55caa8cb2c87c4f6fbe23c21e887a506455d81b5a8e98a7a62e6c81af39daf,UNMATCHED
+worker,libltdl7,2.4.7-7~deb12u1,libtool,2.4.7-7~deb12u1,89186d1b870fc70e23f3cac2ccfa657c1697a53c1386e85dbaaa2042d4b76048,UNMATCHED
+worker,liblz4-1,1.9.4-1,lz4,1.9.4-1,d3be0f43fe14da244f97c451bbae789c0acf868612598a69f5f22a289abeca40,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,liblzma5,5.4.1-1+deb12u2,xz-utils,5.4.1-1+deb12u2,a2dc8fac0f496e1c58aff67018cf0c6b88336316afa5642f9335b71642e28aa8,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libmd0,1.0.4-2,libmd,1.0.4-2,4365ef6255ad553fce69dd4bc0e093472c5d0e41b8ea493a545cc926ce171aa6,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+worker,libmhash2,0.9.9.9-9,mhash,0.9.9.9-9,7d2676617b1b9bf607818390727339cea90fe94fbafb36ee0db398f38ca876bd,UNMATCHED
+worker,libmount1,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libmwaw-0.3-3,0.3.21-1,libmwaw,0.3.21-1,25b242f47b7b21e9aabd49f0daa3e5efed228015482cff715ce8f33b1259208e,UNMATCHED
+worker,libmythes-1.2-0,2:1.2.5-1,mythes,2:1.2.5-1,5220dbb66eb21537c019a7f416f63f222ee415761b3f810b82aceb751dbe5b56,UNMATCHED
+worker,libncursesw6,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+worker,libnettle8,3.8.1-2,nettle,3.8.1-2,ca2ca597320220c00ef6dc0fe5d0d82025548d6d4ba80e85615eb691f9021f93,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+worker,libnghttp2-14,1.52.0-1+deb12u3,nghttp2,1.52.0-1+deb12u3,a34ae32a5eba61e535835a8de7c398f47e420247d339bc400a3b9c618ba29a3d,UNMATCHED
+worker,libnpth0,1.6-3,npth,1.6-3,df6909abb38f4e84d237d8617e948bdbb391b2004ecf573863011d54a88ccf22,UNMATCHED
+worker,libnsl2,1.3.0-2,libnsl,1.3.0-2,7d9c79b73fd956319a90cd210441498b225e00960352c4c6d447436481bb0eec,BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT
+worker,libnspr4,2:4.35-1,nspr,2:4.35-1,3c4fcc131809b2b6993513bfe4cf6f1ede391ec84f1d5ceca78fb75537b22452,UNMATCHED
+worker,libnss3,2:3.87.1-1+deb12u4,nss,2:3.87.1-1+deb12u4,3f450f9453233852b3a469a36a897cc68fb87be3e8b3a5ba64f63a7904528408,UNMATCHED
+worker,libnumbertext-1.0-0,1.0.11-1,libnumbertext,1.0.11-1,0342152344ee057caac0ad25808f619ce42478459d1cf1aeba3557432f1e85a2,UNMATCHED
+worker,libnumbertext-data,1.0.11-1,libnumbertext,1.0.11-1,0342152344ee057caac0ad25808f619ce42478459d1cf1aeba3557432f1e85a2,UNMATCHED
+worker,libodfgen-0.1-1,0.1.8-2,libodfgen,0.1.8-2,63f73b7891e9fc1dce229198670a83bc02050958e247dce091e6e50a86dab286,UNMATCHED
+worker,libopenjp2-7,2.5.0-2+deb12u3,openjpeg2,2.5.0-2+deb12u3,eee37e01db9d8eabac77a49dbacb9ea8962e5cfc98a35b87ee02cc81eef94f40,UNMATCHED
+worker,liborc-0.4-0,1:0.4.33-2,orc,1:0.4.33-2,3601f6d868864e700ffd87005f75c813a8652db0563f32dc3891f8c3e77ac4ca,UNMATCHED
+worker,liborcus-0.17-0,0.17.2-2+b2,liborcus,0.17.2-2,897ec29c8bc2e7abe7ba8833ece6c9ffd002cc73c6c0f18bcf5208ec616c460c,UNMATCHED
+worker,liborcus-parser-0.17-0,0.17.2-2+b2,liborcus,0.17.2-2,897ec29c8bc2e7abe7ba8833ece6c9ffd002cc73c6c0f18bcf5208ec616c460c,UNMATCHED
+worker,libp11-kit0,0.24.1-2,p11-kit,0.24.1-2,ed139379f7c874f0ee75f3ddcc2e01091dd828d84ee1a0bdff6a1c5673ee6e58,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libpam-modules,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libpam-modules-bin,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libpam-runtime,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libpam0g,1.5.2-6+deb12u2,pam,1.5.2-6+deb12u2,9596b9028339d66c285422237728d6170e1e29d0b0d9adf0e9f1bda82e2391ce,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libpcre2-8-0,10.42-1+deb12u2,pcre2,10.42-1+deb12u2,030511beb4d9d620ad09914c369c36ec0528dcf301d1923cc643c948ee7c6a38,BSD-2-Clause OR BSD-3-Clause OR X11
+worker,libpixman-1-0,0.42.2-1,pixman,0.42.2-1,1b3fb5690861e15ca4fd6640fd4def4b2576617942eec04b6fcb7d8bc6c4c9da,UNMATCHED
+worker,libpng16-16,1.6.39-2+deb12u6,libpng1.6,1.6.39-2+deb12u6,68bd3997355bc44ccb97ff5e2bb146360e762c7d9c721945a4fabf77d1349e4a,UNMATCHED
+worker,libpoppler126,22.12.0-2+deb12u3,poppler,22.12.0-2+deb12u3,dad79f8e4b904808e65be744e3cd23303f050573c634a697ccb8696ef291eb63,UNMATCHED
+worker,libpsl5,0.21.2-1,libpsl,0.21.2-1,bbafb0cf52d34465fc69f5ffd22d724224f6a2f28402c88b045c69d88af06aaf,UNMATCHED
+worker,libraptor2-0,2.0.15-4+deb12u1,raptor2,2.0.15-4+deb12u1,9f6f0b00bc19dd2c401448178a03dd4a18bf4c3a56331bef4b35aa53f2542093,UNMATCHED
+worker,librasqal3,0.9.33-2,rasqal,0.9.33-2,3ce18a45743059032aa5aeda4c5945fb15eaf16a6b37eb7b65262501c0b0c0e1,UNMATCHED
+worker,librdf0,1.0.17-3,redland,1.0.17-3,45d354f03a3254ce70b6c5c440605cad2e654487e8f6ca4aa3746a59bb636873,UNMATCHED
+worker,libreadline8,8.2-1.3,readline,8.2-1.3,3591a8e4de849d910c5ee9045388344ef151c23b10cf8c6b1950f89f1ba1569c,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+worker,libreoffice-base-core,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libreoffice-common,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libreoffice-core,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libreoffice-style-colibre,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libreoffice-writer,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,librevenge-0.0-0,0.0.5-3,librevenge,0.0.5-3,cf2e2537a607b08cfc6ed41242559d057f15a9e7435b87ea3df8d551931737f6,UNMATCHED
+worker,librtmp1,2.4+20151223.gitfa8646d.1-2+b2,rtmpdump,2.4+20151223.gitfa8646d.1-2,4302abcc1ea1b6cbe8d19c79b892acf78878030220210707c19006828866207c,UNMATCHED
+worker,libsasl2-2,2.1.28+dfsg-10+deb12u1,cyrus-sasl2,2.1.28+dfsg-10+deb12u1,5e77ddcac7fb682d696bc4b034dc2869e5a9011e8c2ed3c570ab8db0f4506931,UNMATCHED
+worker,libsasl2-modules-db,2.1.28+dfsg-10+deb12u1,cyrus-sasl2,2.1.28+dfsg-10+deb12u1,5e77ddcac7fb682d696bc4b034dc2869e5a9011e8c2ed3c570ab8db0f4506931,UNMATCHED
+worker,libseccomp2,2.5.4-1+deb12u1,libseccomp,2.5.4-1+deb12u1,6da0653a365b80ab31478dbfe9e7c358e80d58b6d2b52b4e16b4dbb42d7d9f5c,LGPL-2.1-only
+worker,libselinux1,3.4-1+b6,libselinux,3.4-1,641806738b0c6a3d03168c2649e6b94205198bb66cd557e6bae3a20b71c9bb0b,GPL-2.0-only OR LGPL-2.1-only
+worker,libsemanage-common,3.4-1,libsemanage,3.4-1,e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51,NOASSERTION
+worker,libsemanage2,3.4-1+b5,libsemanage,3.4-1,e00e6a86c598f9e24ced0180a70a5f2f2e45e133d93adf2b17ce8a06ce4b1b51,NOASSERTION
+worker,libsepol2,3.4-2.1,libsepol,3.4-2.1,78d2a34606a0302057ec499a3b3c07bcbc43ca334064ce4c80891a0f69c8f6c6,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib
+worker,libsm6,2:1.2.3-1,libsm,2:1.2.3-1,333d829128c80619625f7e43a0ff0e79f36812b2b7ba12696eec9b4b42ce729b,UNMATCHED
+worker,libsmartcols1,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libsqlite3-0,3.40.1-2+deb12u2,sqlite3,3.40.1-2+deb12u2,78e9df8f8153c91c762ec970b82d224ac4d30f05aa7773e7e17e268141e53873,GPL-2.0-only OR GPL-2.0-or-later
+worker,libss2,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,libssh2-1,1.10.0-3+deb12u1,libssh2,1.10.0-3+deb12u1,98978241c573785aa7c8504e399bb66cfb3c40c1f20507a0d3c7580bfbf9d8d4,UNMATCHED
+worker,libssl3,3.0.22-1~deb12u2,openssl,3.0.22-1~deb12u2,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+worker,libstaroffice-0.0-0,0.0.7-1,libstaroffice,0.0.7-1,716652f0a3c86f202ad99d3897500bd5280bfb228cda77810514556a08628afb,UNMATCHED
+worker,libstdc++6,12.2.0-14+deb12u1,gcc-12,12.2.0-14+deb12u1,da8191658b3452ce9caf31638ba61dab31a38c619fa39df119812e050f592fd3,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+worker,libsystemd0,252.39-1~deb12u2,systemd,252.39-1~deb12u2,a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libtasn1-6,4.19.0-2+deb12u1,libtasn1-6,4.19.0-2+deb12u1,572ad60ad184d8f52c6dc66d83a61a68f137db560b3452ce00588c9ecf128a65,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only
+worker,libtiff6,4.5.0-6+deb12u5,tiff,4.5.0-6+deb12u5,d73e31b03a0d7a515851601c19fee5792c7db03a312efacae146ddf9c91f86f1,UNMATCHED
+worker,libtinfo6,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+worker,libtirpc-common,1.3.3+ds-1,libtirpc,1.3.3+ds-1,401dcf98d8ef2b712ec6ab310dbf727fc2cdce290bfde5b6d0b609a927530217,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only
+worker,libtirpc3,1.3.3+ds-1,libtirpc,1.3.3+ds-1,401dcf98d8ef2b712ec6ab310dbf727fc2cdce290bfde5b6d0b609a927530217,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only
+worker,libudev1,252.39-1~deb12u2,systemd,252.39-1~deb12u2,a7d06854714a1ca99f6dbd1a1641dde5bcf28635be149f6554449618f8f427f3,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libunistring2,1.0-2,libunistring,1.0-2,0035f89e5317f3cec389383e8727788521b0fde3e75cea881fa0e92e1d48cb57,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libuno-cppu3,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libuno-cppuhelpergcc3-3,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libuno-purpenvhelpergcc3-3,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libuno-sal3,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libuno-salhelpergcc3-3,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,libunwind8,1.6.2-3,libunwind,1.6.2-3,977d981f5677652884b09cccef6b62f992aa9c74b7a748bfe9863a703f5aed58,UNMATCHED
+worker,libuuid1,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libwebp7,1.2.4-0.2+deb12u1,libwebp,1.2.4-0.2+deb12u1,01eb328708a9454061dd13931b19135e1c2c6251a7e6a6d0efc4b9bc436109c7,UNMATCHED
+worker,libwpd-0.10-10,0.10.3-2+b1,libwpd,0.10.3-2,27d757fbad1aa6bec2c0b1e3da384860155be846fd5bb1914cecd79e28aa6b94,UNMATCHED
+worker,libwpg-0.3-3,0.3.3-1,libwpg,0.3.3-1,63c22a70a80afa6da251eac7946d15865e8f8e6c59f0892c8f940b0c1b0de48e,UNMATCHED
+worker,libwps-0.4-4,0.4.13-1,libwps,0.4.13-1,8fdf001f6fd3efb437cb4b9c92a5af5a43c9c13d1b587f839e63409af0145daa,UNMATCHED
+worker,libx11-6,2:1.8.4-2+deb12u2,libx11,2:1.8.4-2+deb12u2,0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e,UNMATCHED
+worker,libx11-data,2:1.8.4-2+deb12u2,libx11,2:1.8.4-2+deb12u2,0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e,UNMATCHED
+worker,libx11-xcb1,2:1.8.4-2+deb12u2,libx11,2:1.8.4-2+deb12u2,0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e,UNMATCHED
+worker,libxau6,1:1.0.9-1,libxau,1:1.0.9-1,118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a,UNMATCHED
+worker,libxcb-render0,1.15-1,libxcb,1.15-1,4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80,UNMATCHED
+worker,libxcb-shm0,1.15-1,libxcb,1.15-1,4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80,UNMATCHED
+worker,libxcb1,1.15-1,libxcb,1.15-1,4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80,UNMATCHED
+worker,libxdmcp6,1:1.1.2-3,libxdmcp,1:1.1.2-3,1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e,UNMATCHED
+worker,libxext6,2:1.3.4-1+b1,libxext,2:1.3.4-1,bc57e445ca1d9fe082c8d54189dd411ff26caa8552c9c63d44ea06a982f32124,UNMATCHED
+worker,libxinerama1,2:1.1.4-3,libxinerama,2:1.1.4-3,e49d9732f261b3ffcb50c40914bd9d144de5557dad9b2ae20dbe8e3c5b3d17fb,UNMATCHED
+worker,libxml2,2.9.14+dfsg-1.3~deb12u6,libxml2,2.9.14+dfsg-1.3~deb12u6,ee746b96cfa5be73c3ea3e4cfb1285e9b315d4c9267f99b2ee9c5d911d9fe3f4,UNMATCHED
+worker,libxmlsec1,1.2.37-2,xmlsec1,1.2.37-2,c8087695b08db8176cda995f660c4d91ca42ea2aa92f736b59f6a48862921313,UNMATCHED
+worker,libxmlsec1-nss,1.2.37-2,xmlsec1,1.2.37-2,c8087695b08db8176cda995f660c4d91ca42ea2aa92f736b59f6a48862921313,UNMATCHED
+worker,libxrandr2,2:1.5.2-2+b1,libxrandr,2:1.5.2-2,6d8e6239cfe9dd25bbeef06dcf0610d802ebbdc8968db87cf5adf00ff98927d4,UNMATCHED
+worker,libxrender1,1:0.9.10-1.1,libxrender,1:0.9.10-1.1,ed2a78123a5076b4f11da38cb1ffb85b5cb9fdc26b5746c517b1d7e7a9029704,UNMATCHED
+worker,libxslt1.1,1.1.35-1+deb12u4,libxslt,1.1.35-1+deb12u4,4b82c8dd6e55001a5921bea1d6db20be5c51e5976d892e870324026c23f37b6f,UNMATCHED
+worker,libxxhash0,0.8.1-1,xxhash,0.8.1-1,a123c93b07e781919ae996276ac02bb1c8b19dfde88176cd1240ab277c14a4ce,BSD-2-Clause OR GPL-2.0-only
+worker,libyajl2,2.1.0-3+deb12u2,yajl,2.1.0-3+deb12u2,b0a3a849e4055062939df1de9d957c639a6171188b70b511a76b661771c76775,UNMATCHED
+worker,libzstd1,1.5.4+dfsg2-5,libzstd,1.5.4+dfsg2-5,35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49,BSD-3-Clause OR GPL-2.0-only OR Zlib
+worker,libzxing2,1.4.0-3+b1,zxing-cpp,1.4.0-3,e98f1d586ae85f588abaababe05d46883b7e82c5698ab3d1c66135ff5a07f540,UNMATCHED
+worker,login,1:4.13+dfsg1-1+deb12u2,shadow,1:4.13+dfsg1-1+deb12u2,a4c3e5b19700dd3cc5961663d204bd7150f65f913314682aede5931548c436d5,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+worker,logsave,1.47.0-2+b2,e2fsprogs,1.47.0-2,1ca415a294c0e56958c4f795b3f1f69ea3479bca53d7811f5cdd020a258949db,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,mawk,1.3.4.20200120-3.1,mawk,1.3.4.20200120-3.1,167d04422f2fdf76ab565878c23be8ba0c2ebb2c57a5dac0a5a59ccd27e747a5,CC-BY-3.0 OR GPL-2.0-only OR X11
+worker,mount,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,ncurses-base,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+worker,ncurses-bin,6.4-4,ncurses,6.4-4,f0974fb41778e23c94111ff90da0546de8971f8270c58877283d372e6bd7f17e,BSD-3-Clause OR X11
+worker,netbase,6.4,netbase,6.4,795b66147ea5ad692991caa7008ece551fb0fa88b9c53656223bd1518dc58ab2,GPL-2.0-only
+worker,openssl,3.0.22-1~deb12u2,openssl,3.0.22-1~deb12u2,6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+worker,passwd,1:4.13+dfsg1-1+deb12u2,shadow,1:4.13+dfsg1-1+deb12u2,a4c3e5b19700dd3cc5961663d204bd7150f65f913314682aede5931548c436d5,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+worker,perl-base,5.36.0-7+deb12u4,perl,5.36.0-7+deb12u4,b52f3ca17b45473cb0da6ec46748949101fcf0dda1fd5d8b306e6c97fd41af4d,Artistic-2.0 OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+worker,pinentry-curses,1.2.1-1,pinentry,1.2.1-1,77de76c8641705a00dd174939155bc26b6cfa03e3d6a2d8d41990940a59fad82,UNMATCHED
+worker,readline-common,8.2-1.3,readline,8.2-1.3,3591a8e4de849d910c5ee9045388344ef151c23b10cf8c6b1950f89f1ba1569c,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+worker,sed,4.9-1+deb12u1,sed,4.9-1+deb12u1,719320e425e8e6da53a55e0fcfa2f2ed9b1332cea16abd65321bd651b2a88568,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11
+worker,sensible-utils,0.0.17+nmu1,sensible-utils,0.0.17+nmu1,a3f046d279b767f56f9bfbd7bdc66561be99da2c52a4d78cda108c58f975f1b5,UNMATCHED
+worker,sysvinit-utils,3.06-4,sysvinit,3.06-4,ad7cb339e58a88918a883d553ca236795191f027e158788a8b33f747ff502fb2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only
+worker,tar,1.34+dfsg-1.2+deb12u1,tar,1.34+dfsg-1.2+deb12u1,bea61e0c172868e07845cf50423f97f093a9a46de167dbbe333a38be610c8e00,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+worker,tzdata,2026f-0+deb12u1,tzdata,2026f-0+deb12u1,cb61132bc0fc7b26ef5a82ee18b2fb644a1362f4f286ed980ff22e408471f59a,NOASSERTION
+worker,ucf,3.0043+nmu1+deb12u1,ucf,3.0043+nmu1+deb12u1,67dd4031ca283ba2f0def195329740f237e7ba30ef26e3dce3afa7f73cb62c8b,UNMATCHED
+worker,uno-libs-private,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,ure,4:7.4.7-1+deb12u14,libreoffice,4:7.4.7-1+deb12u14,9608badad1af277513c64d40425055128d5af1b8e7926ae05d0d63d8c6ee42fe,UNMATCHED
+worker,usr-is-merged,37~deb12u1,usrmerge,37~deb12u1,9836bfe2ef94505bbf29701e8c90799ab1a5fd966d26d60d019a822cdbf3d61a,GPL-2.0-only OR GPL-2.0-or-later
+worker,util-linux,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,util-linux-extra,2.38.1-5+deb12u3,util-linux,2.38.1-5+deb12u3,30539a2df6a89d844f43c727505a3193a60515f8ec6cdede8cc515ed22941d1c,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,x11-common,1:7.7+23,xorg,1:7.7+23,2badb73e6e70d0bd2e0b85d39ce18d3c66cfebc3e301720374fa20e6539c947d,UNMATCHED
+worker,zlib1g,1:1.2.13.dfsg-1,zlib,1:1.2.13.dfsg-1,9e5b96d63773a5d177ba264254390f792be07e41748ebd94730981c6cac31cc6,Zlib

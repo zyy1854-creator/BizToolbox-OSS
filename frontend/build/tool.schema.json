@@ -1,0 +1,88 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "version", "apiVersion", "type", "category", "description", "processing"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "$ref": "#/definitions/text"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "apiVersion": {
+      "const": 1
+    },
+    "type": {
+      "const": "tool"
+    },
+    "category": {
+      "$ref": "#/definitions/text"
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 160,
+      "pattern": "\\S"
+    },
+    "processing": {
+      "enum": ["browser", "server"]
+    },
+    "aliases": {
+      "$ref": "#/definitions/array"
+    },
+    "capabilities": {
+      "$ref": "#/definitions/array"
+    },
+    "icon": {
+      "$ref": "#/definitions/text"
+    },
+    "author": {
+      "$ref": "#/definitions/text"
+    },
+    "license": {
+      "$ref": "#/definitions/text"
+    }
+  },
+  "if": {
+    "properties": {
+      "id": {
+        "enum": [
+          "image-to-pdf",
+          "pdf-split",
+          "pdf-merge",
+          "pdf-compress",
+          "pdf-rotate",
+          "pdf-to-image",
+          "pdf-to-word",
+          "word-to-pdf",
+          "excel-merge",
+          "excel-split",
+          "excel-convert"
+        ]
+      }
+    }
+  },
+  "then": { "properties": { "processing": { "const": "server" }, "version": { "const": "1.0.0" } } },
+  "else": { "properties": { "processing": { "const": "browser" } } },
+  "definitions": {
+    "text": {
+      "type": "string",
+      "maxLength": 48,
+      "pattern": "\\S"
+    },
+    "array": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/text"
+      },
+      "maxItems": 20,
+      "uniqueItems": true
+    }
+  }
+}

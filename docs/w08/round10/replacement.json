@@ -1,0 +1,47 @@
+{
+  "scope": "isolated_wheel_copies",
+  "libraries": {
+    "opencv_python_headless.libs/libavutil-734d06dd.so.57.28.100": {
+      "original": "b207c6d08f72e7bc047e3d17fac1a9f23c61059ffd30cba8040489e8ad79ae33",
+      "rebuilt": "937f8f4d320efc747cad6062e934357b03a3a457e558b3443de96aef2f741821"
+    },
+    "opencv_python_headless.libs/libavcodec-76c43bf0.so.59.37.100": {
+      "original": "0a39cd4fbb6e7261c70fa98e72fa09cce7dfcd6d1fb9f74b17ad58640787b0ed",
+      "rebuilt": "33a965b50fb6ee022ae6dc9f0775395aae3504eb230941c75f1d5d710f525bf3"
+    },
+    "opencv_python_headless.libs/libavformat-d296e685.so.59.27.100": {
+      "original": "71bbf605de259ea96b5cd8149c81a2cbb328d8a0c5e81389570177d508a3b4be",
+      "rebuilt": "a9a67a5eeae70b8fb0d69a971e71633a10ca8f666eddc1283132bf93e3922722"
+    },
+    "opencv_python_headless.libs/libswresample-3e7db482.so.4.7.100": {
+      "original": "e1870006793d8396a4aa7a6db3e228aa0a30ae4781a639787bc1dc78f76bc220",
+      "rebuilt": "94034b3d180b68119d8b9678a47afc47c5d56506ecf1ebd87808fc163a4c7031"
+    },
+    "opencv_python_headless.libs/libswscale-95ddd674.so.6.7.100": {
+      "original": "72155ab5149130621f244a9c22259713208f25e0a5b295957479b9d3bc185be1",
+      "rebuilt": "384fef2b7138b152951c0acb70093deff9c855f38467bcb3307f68b98723d82c"
+    },
+    "pillow.libs/libzstd-40ad5e7e.so.1.5.7": {
+      "original": "95a5af7845018639470635243c36b428f90af32b728804af6d951e7fcb08bbea",
+      "rebuilt": "ade77c0ff4cf959917521bc9ef4360080ccfdd5c6260505d34e6dc17884ee870"
+    },
+    "shapely.libs/libgeos-e4f0e0c1.so.3.11.4": {
+      "original": "0740bcd8875d89da579e6e26c4dbf6db3433b3c612c036f94bf095f109f0dfb8",
+      "rebuilt": "e7fa21560b6fee7bd50553681922ec1f355c8045d0e5c947a9e018df5f6890ca"
+    },
+    "shapely.libs/libgeos_c-1e72bdae.so.1.17.4": {
+      "original": "8e95999d99584eb610f218d73a9d01cfcede1988363986d35891783754fce068",
+      "rebuilt": "589ff71cbdafd4020138f0cafcd11ade5e476ace28d3a4c5469fd5ab29cfa8d1"
+    }
+  },
+  "checks": {
+    "pcm_samples": 4,
+    "frames": 3,
+    "tiff_pixels": 4096,
+    "intersection_area": 4.0,
+    "geos": "3.11.4"
+  },
+  "all_mapping_checks": true,
+  "restored": true,
+  "distribution_approved": false
+}

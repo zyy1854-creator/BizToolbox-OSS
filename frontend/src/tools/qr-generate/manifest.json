@@ -1,0 +1,13 @@
+{
+  "id": "qr-generate",
+  "name": "二维码生成",
+  "category": "办公",
+  "description": "将文字或链接生成二维码，下载清晰的 PNG 图片。",
+  "aliases": ["QR Code", "二维码", "条码生成", "qrcode"],
+  "capabilities": ["qr-encode"],
+  "icon": "qr",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

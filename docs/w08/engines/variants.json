@@ -1,0 +1,40 @@
+{
+  "00": {
+    "image": "sha256:adb2a6c822325ed6f3bdc09a9700637786529a529f122e24b307db5edb68a9ab",
+    "bytes": 264144568,
+    "user": "10001:10001",
+    "results": {
+      "contract": "unavailable",
+      "scan": "unavailable"
+    }
+  },
+  "10": {
+    "image": "sha256:f33fd31d03ed102c4f59a13434eaf8b077607b1b9e971844a653691d186a6e4f",
+    "bytes": 661154443,
+    "user": "10001:10001",
+    "results": {
+      "contract": "Chinese PDF, 1 page(s)",
+      "pagination": "Chinese PDF, 2 page(s)",
+      "scan": "unavailable"
+    }
+  },
+  "01": {
+    "image": "sha256:0626383173cb76e91dd90b67b3fc90b0cea8ae58d45350450c3b61ef35a3cd8a",
+    "bytes": 667450246,
+    "user": "10001:10001",
+    "results": {
+      "contract": "unavailable",
+      "scan": "mixed OCR OK"
+    }
+  },
+  "11": {
+    "image": "sha256:712860c402e6f2a1a04044760715d836c355336842e3e6de079611f699e17976",
+    "bytes": 1064460121,
+    "user": "10001:10001",
+    "results": {
+      "contract": "Chinese PDF, 1 page(s)",
+      "pagination": "Chinese PDF, 2 page(s)",
+      "scan": "mixed OCR OK"
+    }
+  }
+}

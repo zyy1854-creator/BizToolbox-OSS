@@ -1,0 +1,655 @@
+service,name,version,W00_declared
+api,adduser,3.134,GPL-2.0-only OR GPL-2.0-or-later
+api,apt,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,base-files,12.4+deb12u15,NOASSERTION
+api,base-passwd,3.6.1,GPL-2.0-only
+api,bash,5.2.15-2+b13,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e
+api,bsdutils,1:2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,ca-certificates,20250419~deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0
+api,coreutils,9.1-1,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC
+api,dash,0.5.12-2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,debconf,1.5.82,BSD-2-Clause
+api,debian-archive-keyring,2023.3+deb12u2,NOASSERTION
+api,debianutils,5.7-0.5~deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL
+api,diffutils,1:3.8-4,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+api,dpkg,1.21.23,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,e2fsprogs,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,findutils,4.9.0-4,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+api,gcc-12-base,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+api,gpgv,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+api,grep,3.8-5,GPL-3.0-only OR GPL-3.0-or-later
+api,gzip,1.12-1,GPL-3.0-only OR GPL-3.0-or-later
+api,hostname,3.23+nmu1,GPL-2.0-only
+api,init-system-helpers,1.65.2+deb12u1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,libacl1,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+api,libapt-pkg6.0,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,libattr1,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+api,libaudit-common,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+api,libaudit1,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+api,libblkid1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libbz2-1.0,1.0.8-5+b1,GPL-2.0-only
+api,libc-bin,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only
+api,libc6,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only
+api,libcap-ng0,0.8.3-1+b3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libcap2,1:2.66-4+deb12u3+b1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,libcom-err2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,libcrypt1,1:4.4.33-2,NOASSERTION
+api,libdb5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib
+api,libdebconfclient0,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,libext2fs2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,libffi8,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11
+api,libgcc-s1,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+api,libgcrypt20,1.10.1-3+deb12u1,GPL-2.0-only
+api,libgdbm6,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+api,libgmp10,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+api,libgnutls30,3.7.9-2+deb12u7,Apache-2.0 OR BSD-3-Clause OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only
+api,libgpg-error0,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libgssapi-krb5-2,1.20.1-2+deb12u5,GPL-2.0-only
+api,libhogweed6,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+api,libidn2-0,2.3.3-1+b1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+api,libk5crypto3,1.20.1-2+deb12u5,GPL-2.0-only
+api,libkeyutils1,1.6.3-2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libkrb5-3,1.20.1-2+deb12u5,GPL-2.0-only
+api,libkrb5support0,1.20.1-2+deb12u5,GPL-2.0-only
+api,liblz4-1,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+api,liblzma5,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libmd0,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+api,libmount1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libncursesw6,6.4-4,BSD-3-Clause OR X11
+api,libnettle8,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+api,libnsl2,1.3.0-2,BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT
+api,libp11-kit0,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libpam-modules,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libpam-modules-bin,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libpam-runtime,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libpam0g,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+api,libpcre2-8-0,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11
+api,libreadline8,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+api,libseccomp2,2.5.4-1+deb12u1,LGPL-2.1-only
+api,libselinux1,3.4-1+b6,GPL-2.0-only OR LGPL-2.1-only
+api,libsemanage-common,3.4-1,NOASSERTION
+api,libsemanage2,3.4-1+b5,NOASSERTION
+api,libsepol2,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib
+api,libsmartcols1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libsqlite3-0,3.40.1-2+deb12u2,GPL-2.0-only OR GPL-2.0-or-later
+api,libss2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,libssl3,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+api,libstdc++6,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+api,libsystemd0,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libtasn1-6,4.19.0-2+deb12u1,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only
+api,libtinfo6,6.4-4,BSD-3-Clause OR X11
+api,libtirpc-common,1.3.3+ds-1,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only
+api,libtirpc3,1.3.3+ds-1,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only
+api,libudev1,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+api,libunistring2,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libuuid1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,libxxhash0,0.8.1-1,BSD-2-Clause OR GPL-2.0-only
+api,libzstd1,1.5.4+dfsg2-5,BSD-3-Clause OR GPL-2.0-only OR Zlib
+api,login,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+api,logsave,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+api,mawk,1.3.4.20200120-3.1,CC-BY-3.0 OR GPL-2.0-only OR X11
+api,mount,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,ncurses-base,6.4-4,BSD-3-Clause OR X11
+api,ncurses-bin,6.4-4,BSD-3-Clause OR X11
+api,netbase,6.4,GPL-2.0-only
+api,openssl,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+api,passwd,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+api,perl-base,5.36.0-7+deb12u4,Artistic-2.0 OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+api,readline-common,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+api,sed,4.9-1+deb12u1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11
+api,sysvinit-utils,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only
+api,tar,1.34+dfsg-1.2+deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+api,tzdata,2026f-0+deb12u1,NOASSERTION
+api,usr-is-merged,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later
+api,util-linux,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,util-linux-extra,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+api,zlib1g,1:1.2.13.dfsg-1,Zlib
+worker,adduser,3.134,GPL-2.0-only OR GPL-2.0-or-later
+worker,apt,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,base-files,12.4+deb12u15,NOASSERTION
+worker,base-passwd,3.6.1,GPL-2.0-only
+worker,bash,5.2.15-2+b13,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e
+worker,bsdutils,1:2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,ca-certificates,20250419~deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0
+worker,coreutils,9.1-1,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC
+worker,dash,0.5.12-2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,debconf,1.5.82,BSD-2-Clause
+worker,debian-archive-keyring,2023.3+deb12u2,NOASSERTION
+worker,debianutils,5.7-0.5~deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL
+worker,diffutils,1:3.8-4,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+worker,dirmngr,2.2.40-1.1+deb12u2,UNMATCHED
+worker,dpkg,1.21.23,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,e2fsprogs,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,findutils,4.9.0-4,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+worker,fontconfig,2.14.1-4,UNMATCHED
+worker,fontconfig-config,2.14.1-4,UNMATCHED
+worker,fonts-dejavu-core,2.37-6,UNMATCHED
+worker,fonts-opensymbol,4:102.12+LibO7.4.7-1+deb12u14,UNMATCHED
+worker,fonts-wqy-zenhei,0.9.45-8,UNMATCHED
+worker,gcc-12-base,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+worker,gnupg,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gnupg-l10n,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gnupg-utils,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gpg,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gpg-agent,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gpg-wks-client,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gpg-wks-server,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gpgconf,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gpgsm,2.2.40-1.1+deb12u2,UNMATCHED
+worker,gpgv,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+worker,grep,3.8-5,GPL-3.0-only OR GPL-3.0-or-later
+worker,gzip,1.12-1,GPL-3.0-only OR GPL-3.0-or-later
+worker,hostname,3.23+nmu1,GPL-2.0-only
+worker,init-system-helpers,1.65.2+deb12u1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,iso-codes,4.15.0-1,UNMATCHED
+worker,libabsl20220623,20220623.1-1+deb12u2,UNMATCHED
+worker,libabw-0.1-1,0.1.3-1,UNMATCHED
+worker,libacl1,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+worker,libapt-pkg6.0,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,libassuan0,2.5.5-5,UNMATCHED
+worker,libattr1,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+worker,libaudit-common,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+worker,libaudit1,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+worker,libavahi-client3,0.8-10+deb12u1,UNMATCHED
+worker,libavahi-common-data,0.8-10+deb12u1,UNMATCHED
+worker,libavahi-common3,0.8-10+deb12u1,UNMATCHED
+worker,libblkid1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libboost-filesystem1.74.0,1.74.0+ds1-21,UNMATCHED
+worker,libboost-iostreams1.74.0,1.74.0+ds1-21,UNMATCHED
+worker,libboost-locale1.74.0,1.74.0+ds1-21,UNMATCHED
+worker,libboost-thread1.74.0,1.74.0+ds1-21,UNMATCHED
+worker,libbrotli1,1.0.9-2+deb12u1,UNMATCHED
+worker,libbsd0,0.11.7-2,UNMATCHED
+worker,libbz2-1.0,1.0.8-5+b1,GPL-2.0-only
+worker,libc-bin,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only
+worker,libc6,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only
+worker,libcairo2,1.16.0-7,UNMATCHED
+worker,libcap-ng0,0.8.3-1+b3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libcap2,1:2.66-4+deb12u3+b1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,libcap2-bin,1:2.66-4+deb12u3+b1,UNMATCHED
+worker,libclucene-contribs1v5,2.3.3.4+dfsg-1.1,UNMATCHED
+worker,libclucene-core1v5,2.3.3.4+dfsg-1.1,UNMATCHED
+worker,libcom-err2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,libcrypt1,1:4.4.33-2,NOASSERTION
+worker,libcups2,2.4.2-3+deb12u11,UNMATCHED
+worker,libcurl3-gnutls,7.88.1-10+deb12u15,UNMATCHED
+worker,libdb5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib
+worker,libdbus-1-3,1.14.10-1~deb12u2,UNMATCHED
+worker,libdconf1,0.40.0-4,UNMATCHED
+worker,libdebconfclient0,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,libdeflate0,1.14-1,UNMATCHED
+worker,libdw1,0.188-2.1,UNMATCHED
+worker,libe-book-0.1-1,0.1.3-2+b2,UNMATCHED
+worker,libelf1,0.188-2.1,UNMATCHED
+worker,libeot0,0.01-5+deb12u1,UNMATCHED
+worker,libepoxy0,1.5.10-1,UNMATCHED
+worker,libepubgen-0.1-1,0.1.1-1,UNMATCHED
+worker,libetonyek-0.1-1,0.1.10-3+b1,UNMATCHED
+worker,libexpat1,2.5.0-1+deb12u5,UNMATCHED
+worker,libext2fs2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,libexttextcat-2.0-0,3.4.5-1,UNMATCHED
+worker,libexttextcat-data,3.4.5-1,UNMATCHED
+worker,libffi8,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11
+worker,libfontconfig1,2.14.1-4,UNMATCHED
+worker,libfreetype6,2.12.1+dfsg-5+deb12u4,UNMATCHED
+worker,libgcc-s1,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+worker,libgcrypt20,1.10.1-3+deb12u1,GPL-2.0-only
+worker,libgdbm6,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+worker,libglib2.0-0,2.74.6-2+deb12u9,UNMATCHED
+worker,libgmp10,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+worker,libgnutls30,3.7.9-2+deb12u7,Apache-2.0 OR BSD-3-Clause OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only
+worker,libgpg-error0,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libgpgme11,1.18.0-3+deb12u1,UNMATCHED
+worker,libgpgmepp6,1.18.0-3+deb12u1,UNMATCHED
+worker,libgraphite2-3,1.3.14-1+deb12u1,UNMATCHED
+worker,libgssapi-krb5-2,1.20.1-2+deb12u5,GPL-2.0-only
+worker,libgstreamer-plugins-base1.0-0,1.22.0-3+deb12u7,UNMATCHED
+worker,libgstreamer1.0-0,1.22.0-2+deb12u1,UNMATCHED
+worker,libharfbuzz-icu0,6.0.0+dfsg-3,UNMATCHED
+worker,libharfbuzz0b,6.0.0+dfsg-3,UNMATCHED
+worker,libhogweed6,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+worker,libhunspell-1.7-0,1.7.1-1,UNMATCHED
+worker,libhyphen0,2.8.8-7,UNMATCHED
+worker,libice6,2:1.0.10-1,UNMATCHED
+worker,libicu72,72.1-3+deb12u1,UNMATCHED
+worker,libidn2-0,2.3.3-1+b1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+worker,libjbig0,2.1-6.1,UNMATCHED
+worker,libjpeg62-turbo,1:2.1.5-2,UNMATCHED
+worker,libk5crypto3,1.20.1-2+deb12u5,GPL-2.0-only
+worker,libkeyutils1,1.6.3-2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libkrb5-3,1.20.1-2+deb12u5,GPL-2.0-only
+worker,libkrb5support0,1.20.1-2+deb12u5,GPL-2.0-only
+worker,libksba8,1.6.3-2,UNMATCHED
+worker,liblangtag-common,0.6.4-2,UNMATCHED
+worker,liblangtag1,0.6.4-2,UNMATCHED
+worker,liblcms2-2,2.14-2+deb12u1,UNMATCHED
+worker,libldap-2.5-0,2.5.13+dfsg-5,UNMATCHED
+worker,liblerc4,4.0.0+ds-2,UNMATCHED
+worker,libltdl7,2.4.7-7~deb12u1,UNMATCHED
+worker,liblz4-1,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+worker,liblzma5,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libmd0,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+worker,libmhash2,0.9.9.9-9,UNMATCHED
+worker,libmount1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libmwaw-0.3-3,0.3.21-1,UNMATCHED
+worker,libmythes-1.2-0,2:1.2.5-1,UNMATCHED
+worker,libncursesw6,6.4-4,BSD-3-Clause OR X11
+worker,libnettle8,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+worker,libnghttp2-14,1.52.0-1+deb12u3,UNMATCHED
+worker,libnpth0,1.6-3,UNMATCHED
+worker,libnsl2,1.3.0-2,BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT
+worker,libnspr4,2:4.35-1,UNMATCHED
+worker,libnss3,2:3.87.1-1+deb12u4,UNMATCHED
+worker,libnumbertext-1.0-0,1.0.11-1,UNMATCHED
+worker,libnumbertext-data,1.0.11-1,UNMATCHED
+worker,libodfgen-0.1-1,0.1.8-2,UNMATCHED
+worker,libopenjp2-7,2.5.0-2+deb12u3,UNMATCHED
+worker,liborc-0.4-0,1:0.4.33-2,UNMATCHED
+worker,liborcus-0.17-0,0.17.2-2+b2,UNMATCHED
+worker,liborcus-parser-0.17-0,0.17.2-2+b2,UNMATCHED
+worker,libp11-kit0,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libpam-modules,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libpam-modules-bin,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libpam-runtime,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libpam0g,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+worker,libpcre2-8-0,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11
+worker,libpixman-1-0,0.42.2-1,UNMATCHED
+worker,libpng16-16,1.6.39-2+deb12u6,UNMATCHED
+worker,libpoppler126,22.12.0-2+deb12u3,UNMATCHED
+worker,libpsl5,0.21.2-1,UNMATCHED
+worker,libraptor2-0,2.0.15-4+deb12u1,UNMATCHED
+worker,librasqal3,0.9.33-2,UNMATCHED
+worker,librdf0,1.0.17-3,UNMATCHED
+worker,libreadline8,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+worker,libreoffice-base-core,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libreoffice-common,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libreoffice-core,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libreoffice-style-colibre,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libreoffice-writer,4:7.4.7-1+deb12u14,UNMATCHED
+worker,librevenge-0.0-0,0.0.5-3,UNMATCHED
+worker,librtmp1,2.4+20151223.gitfa8646d.1-2+b2,UNMATCHED
+worker,libsasl2-2,2.1.28+dfsg-10+deb12u1,UNMATCHED
+worker,libsasl2-modules-db,2.1.28+dfsg-10+deb12u1,UNMATCHED
+worker,libseccomp2,2.5.4-1+deb12u1,LGPL-2.1-only
+worker,libselinux1,3.4-1+b6,GPL-2.0-only OR LGPL-2.1-only
+worker,libsemanage-common,3.4-1,NOASSERTION
+worker,libsemanage2,3.4-1+b5,NOASSERTION
+worker,libsepol2,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib
+worker,libsm6,2:1.2.3-1,UNMATCHED
+worker,libsmartcols1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libsqlite3-0,3.40.1-2+deb12u2,GPL-2.0-only OR GPL-2.0-or-later
+worker,libss2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,libssh2-1,1.10.0-3+deb12u1,UNMATCHED
+worker,libssl3,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+worker,libstaroffice-0.0-0,0.0.7-1,UNMATCHED
+worker,libstdc++6,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only
+worker,libsystemd0,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libtasn1-6,4.19.0-2+deb12u1,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only
+worker,libtiff6,4.5.0-6+deb12u5,UNMATCHED
+worker,libtinfo6,6.4-4,BSD-3-Clause OR X11
+worker,libtirpc-common,1.3.3+ds-1,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only
+worker,libtirpc3,1.3.3+ds-1,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only
+worker,libudev1,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+worker,libunistring2,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libuno-cppu3,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libuno-cppuhelpergcc3-3,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libuno-purpenvhelpergcc3-3,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libuno-sal3,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libuno-salhelpergcc3-3,4:7.4.7-1+deb12u14,UNMATCHED
+worker,libunwind8,1.6.2-3,UNMATCHED
+worker,libuuid1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,libwebp7,1.2.4-0.2+deb12u1,UNMATCHED
+worker,libwpd-0.10-10,0.10.3-2+b1,UNMATCHED
+worker,libwpg-0.3-3,0.3.3-1,UNMATCHED
+worker,libwps-0.4-4,0.4.13-1,UNMATCHED
+worker,libx11-6,2:1.8.4-2+deb12u2,UNMATCHED
+worker,libx11-data,2:1.8.4-2+deb12u2,UNMATCHED
+worker,libx11-xcb1,2:1.8.4-2+deb12u2,UNMATCHED
+worker,libxau6,1:1.0.9-1,UNMATCHED
+worker,libxcb-render0,1.15-1,UNMATCHED
+worker,libxcb-shm0,1.15-1,UNMATCHED
+worker,libxcb1,1.15-1,UNMATCHED
+worker,libxdmcp6,1:1.1.2-3,UNMATCHED
+worker,libxext6,2:1.3.4-1+b1,UNMATCHED
+worker,libxinerama1,2:1.1.4-3,UNMATCHED
+worker,libxml2,2.9.14+dfsg-1.3~deb12u6,UNMATCHED
+worker,libxmlsec1,1.2.37-2,UNMATCHED
+worker,libxmlsec1-nss,1.2.37-2,UNMATCHED
+worker,libxrandr2,2:1.5.2-2+b1,UNMATCHED
+worker,libxrender1,1:0.9.10-1.1,UNMATCHED
+worker,libxslt1.1,1.1.35-1+deb12u4,UNMATCHED
+worker,libxxhash0,0.8.1-1,BSD-2-Clause OR GPL-2.0-only
+worker,libyajl2,2.1.0-3+deb12u2,UNMATCHED
+worker,libzstd1,1.5.4+dfsg2-5,BSD-3-Clause OR GPL-2.0-only OR Zlib
+worker,libzxing2,1.4.0-3+b1,UNMATCHED
+worker,login,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+worker,logsave,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+worker,mawk,1.3.4.20200120-3.1,CC-BY-3.0 OR GPL-2.0-only OR X11
+worker,mount,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,ncurses-base,6.4-4,BSD-3-Clause OR X11
+worker,ncurses-bin,6.4-4,BSD-3-Clause OR X11
+worker,netbase,6.4,GPL-2.0-only
+worker,openssl,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+worker,passwd,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+worker,perl-base,5.36.0-7+deb12u4,Artistic-2.0 OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+worker,pinentry-curses,1.2.1-1,UNMATCHED
+worker,readline-common,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+worker,sed,4.9-1+deb12u1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11
+worker,sensible-utils,0.0.17+nmu1,UNMATCHED
+worker,sysvinit-utils,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only
+worker,tar,1.34+dfsg-1.2+deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+worker,tzdata,2026f-0+deb12u1,NOASSERTION
+worker,ucf,3.0043+nmu1+deb12u1,UNMATCHED
+worker,uno-libs-private,4:7.4.7-1+deb12u14,UNMATCHED
+worker,ure,4:7.4.7-1+deb12u14,UNMATCHED
+worker,usr-is-merged,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later
+worker,util-linux,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,util-linux-extra,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+worker,x11-common,1:7.7+23,UNMATCHED
+worker,zlib1g,1:1.2.13.dfsg-1,Zlib
+web,apt,3.0.4,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR curl
+web,base-files,13.8+deb13u8,GPL-2.0-only OR GPL-2.0-or-later
+web,base-passwd,3.6.7,GPL-2.0-only
+web,bash,5.2.37-2+b10,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e
+web,bsdutils,1:2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,ca-certificates,20250419+deb13u1,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0
+web,coreutils,9.7-3,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC
+web,curl,8.14.1-2+deb13u7,BSD-3-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR OLDAP-2.8 OR X11 OR curl
+web,dash,0.5.12-12,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,debconf,1.5.91,BSD-2-Clause
+web,debian-archive-keyring,2025.1,NOASSERTION
+web,debianutils,5.23.2,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL
+web,diffutils,1:3.10-4,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+web,dpkg,1.22.22,GPL-2.0-only OR GPL-2.0-or-later
+web,findutils,4.10.0-3,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+web,fontconfig-config,2.15.0-2.3,HPND-sell-variant
+web,fonts-dejavu-core,2.37-8,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later
+web,fonts-dejavu-mono,2.37-8,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later
+web,gcc-14-base,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only
+web,gettext-base,0.23.1-2,GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,grep,3.11-4,GPL-3.0-only OR GPL-3.0-or-later
+web,gzip,1.13-1+deb13u1,GPL-3.0-only OR GPL-3.0-or-later
+web,hostname,3.25,GPL-2.0-only
+web,init-system-helpers,1.69~deb13u1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,libabsl20240722,20240722.0-4,Apache-2.0
+web,libacl1,2.3.2-2+b1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+web,libaom3,3.12.1-1+deb13u1,BSD-2-Clause OR BSD-3-Clause OR ISC
+web,libapt-pkg7.0,3.0.4,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR curl
+web,libattr1,1:2.5.2-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+web,libaudit-common,1:4.0.2-2+deb13u1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+web,libaudit1,1:4.0.2-2+deb13u1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+web,libavif16,1.2.1-1.2,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR CC0-1.0 OR MIT
+web,libblkid1,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libbrotli1,1.1.0-2+deb13u1,MIT
+web,libbsd0,0.12.2-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+web,libbz2-1.0,1.0.8-6,GPL-2.0-only
+web,libc-bin,2.41-12+deb13u5,BSD-2-Clause OR BSL-1.0 OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR SunPro OR Unicode-DFS-2016
+web,libc6,2.41-12+deb13u5,BSD-2-Clause OR BSL-1.0 OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR SunPro OR Unicode-DFS-2016
+web,libcap-ng0,0.8.5-4+b1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libcap2,1:2.75-10+deb13u1+b3,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,libcom-err2,1.47.2-3+b12,0BSD OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+web,libcrypt1,1:4.4.38-1,NOASSERTION
+web,libcurl4t64,8.14.1-2+deb13u7,BSD-3-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR OLDAP-2.8 OR X11 OR curl
+web,libdav1d7,1.5.1-1,BSD-2-Clause OR ISC
+web,libdb5.3t64,5.3.28+dfsg2-9,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib
+web,libde265-0,1.1.3-0+deb13u1,BSD-4-Clause-UC OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libdebconfclient0,0.280,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,libdeflate0,1.23-2,NOASSERTION
+web,libedit2,3.1-20250104-1,BSD-3-Clause
+web,libexpat1,2.9.0-1~deb13u1,MIT
+web,libffi8,3.4.8-2,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11
+web,libfontconfig1,2.15.0-2.3,HPND-sell-variant
+web,libfreetype6,2.13.3+dfsg-1+deb13u2,BSD-3-Clause OR BSL-1.0 OR FSFAP OR FTL OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-Modern-Variant OR Zlib
+web,libgav1-1,0.19.0-3+b1,Apache-2.0 OR BSD-3-Clause
+web,libgcc-s1,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only
+web,libgcrypt20,1.11.0-7+deb13u1,GPL-2.0-only
+web,libgd3,2.3.3-14~deb13u3,BSD-3-Clause OR GD OR GPL-2.0-only OR GPL-2.0-or-later OR HPND OR MIT OR Xfig
+web,libgeoip1t64,1.6.12-11.2~deb13u1,ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libgmp10,2:6.3.0+dfsg-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libgnutls30t64,3.8.9-3+deb13u4,Apache-2.0 OR BSD-3-Clause OR FSFAP OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only
+web,libgomp1,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only
+web,libgpg-error0,1.51-4,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libgssapi-krb5-2,1.21.3-5+deb13u2,GPL-2.0-only
+web,libheif-plugin-dav1d,1.23.6-2~deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libheif-plugin-libde265,1.23.6-2~deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libheif1,1.23.6-2~deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libhogweed6t64,3.10.1-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+web,libidn2-0,2.3.8-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libimagequant0,2.18.0-1+b2,GPL-3.0-only OR GPL-3.0-or-later OR MIT
+web,libjbig0,2.1-6.1+b2,GPL-2.0-only OR GPL-2.0-or-later
+web,libjpeg62-turbo,1:2.1.5-4,BSD-3-Clause OR NTP OR Zlib
+web,libk5crypto3,1.21.3-5+deb13u2,GPL-2.0-only
+web,libkeyutils1,1.6.3-6,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libkrb5-3,1.21.3-5+deb13u2,GPL-2.0-only
+web,libkrb5support0,1.21.3-5+deb13u2,GPL-2.0-only
+web,liblastlog2-2,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libldap2,2.6.10+dfsg-1,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+web,liblerc4,4.0.0+ds-5,Apache-2.0
+web,liblz4-1,1.10.0-4,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,liblzma5,5.8.1-1+deb13u2,0BSD OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libmd0,1.1.0-2+b1,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+web,libmount1,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libnettle8t64,3.10.1-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+web,libnghttp2-14,1.64.0-1.1+deb13u2,BSD-2-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT
+web,libnghttp3-9,1.8.0-1,FSFAP OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT
+web,libp11-kit0,0.25.5-3,Apache-2.0 OR BSD-3-Clause OR FSFAP OR FSFULLR OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later OR X11
+web,libpam-modules,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libpam-modules-bin,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libpam-runtime,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libpam0g,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+web,libpcre2-8-0,10.46-1~deb13u3,BSD-2-Clause OR BSD-3-Clause OR X11
+web,libpng16-16t64,1.6.48-1+deb13u6,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR Libpng
+web,libpsl5t64,0.21.2-1.1+b1,MIT
+web,librav1e0.7,0.7.1-9+b2,BSD-2-Clause OR ISC
+web,librtmp1,2.4+20151223.gitfa8646d.1-2+b5,GPL-2.0-only OR LGPL-2.1-only
+web,libsasl2-2,2.1.28+dfsg1-9,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD
+web,libsasl2-modules-db,2.1.28+dfsg1-9,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD
+web,libseccomp2,2.6.0-2,LGPL-2.1-only
+web,libselinux1,3.8.1-1,GPL-2.0-only
+web,libsemanage-common,3.8.1-1,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libsemanage2,3.8.1-1,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libsepol2,3.8.1-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib
+web,libsharpyuv0,1.5.0-0.1,Apache-2.0 OR BSD-3-Clause
+web,libsmartcols1,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libsqlite3-0,3.46.1-7+deb13u2,GPL-2.0-only OR GPL-2.0-or-later
+web,libssh2-1t64,1.11.1-1+deb13u2,ISC
+web,libssl3t64,3.5.10-1~deb13u1,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+web,libstdc++6,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only
+web,libsvtav1enc2,2.3.0+dfsg-1,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Clear OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libsystemd0,257.13-1~deb13u1,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libtasn1-6,4.20.0-2+deb13u1,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only
+web,libtiff6,4.7.0-3+deb13u3,NOASSERTION
+web,libtinfo6,6.5+20250216-2,BSD-3-Clause OR X11
+web,libudev1,257.13-1~deb13u1,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,libunistring5,1.3-2,BSD-3-Clause OR GFDL-1.2-or-later OR GFDL-1.3-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR Unicode-DFS-2016 OR X11
+web,libuuid1,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,libwebp7,1.5.0-0.1,Apache-2.0 OR BSD-3-Clause
+web,libx11-6,2:1.8.12-1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT
+web,libx11-data,2:1.8.12-1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT
+web,libxau6,1:1.0.11-1,NOASSERTION
+web,libxcb1,1.17.0-2+b1,NOASSERTION
+web,libxdmcp6,1:1.1.5-1,NOASSERTION
+web,libxml2,2.12.7+dfsg+really2.9.14-2.1+deb13u3,ISC
+web,libxpm4,1:3.5.17-1+deb13u1,MIT
+web,libxslt1.1,1.1.35-1.2+deb13u3,NOASSERTION
+web,libxxhash0,0.8.3-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+web,libyuv0,0.0.1904.20250204-1,BSD-3-Clause
+web,libzstd1,1.5.7+dfsg-1,BSD-3-Clause OR GPL-2.0-only OR Zlib
+web,login,1:4.16.0-2+really2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,login.defs,1:4.17.4-2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+web,mawk,1.3.4.20250131-1,CC-BY-3.0 OR GPL-2.0-only OR X11
+web,mount,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,ncurses-base,6.5+20250216-2,BSD-3-Clause OR X11
+web,ncurses-bin,6.5+20250216-2,BSD-3-Clause OR X11
+web,nginx,1.30.9-1~trixie,BSD-2-Clause
+web,nginx-module-acme,1.30.9+0.4.2-1~trixie,Apache-2.0
+web,nginx-module-geoip,1.30.9-1~trixie,BSD-2-Clause
+web,nginx-module-image-filter,1.30.9-1~trixie,BSD-2-Clause
+web,nginx-module-njs,1.30.9+1.0.2-1~trixie,BSD-2-Clause
+web,nginx-module-xslt,1.30.9-1~trixie,BSD-2-Clause
+web,openssl,3.5.10-1~deb13u1,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+web,openssl-provider-legacy,3.5.10-1~deb13u1,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+web,passwd,1:4.17.4-2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+web,perl-base,5.40.1-6+deb13u1,Artistic-2.0 OR BSD-3-Clause OR FSFAP OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+web,sed,4.9-2+deb13u1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11
+web,sqv,1.3.0-3+b2,LGPL-2.0-only OR LGPL-2.0-or-later
+web,sysvinit-utils,3.14-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+web,tar,1.35+dfsg-3.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,tzdata,2026f-0+deb13u1,NOASSERTION
+web,util-linux,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+web,zlib1g,1:1.3.dfsg+really1.3.1-1+deb13u1,Zlib
+postgres,adduser,3.134,GPL-2.0-only OR GPL-2.0-or-later
+postgres,apt,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,base-files,12.4+deb12u15,NOASSERTION
+postgres,base-passwd,3.6.1,GPL-2.0-only
+postgres,bash,5.2.15-2+b13,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e
+postgres,bsdutils,1:2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,coreutils,9.1-1,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC
+postgres,dash,0.5.12-2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,debconf,1.5.82,BSD-2-Clause
+postgres,debian-archive-keyring,2023.3+deb12u2,NOASSERTION
+postgres,debianutils,5.7-0.5~deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL
+postgres,diffutils,1:3.8-4,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+postgres,dirmngr,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,dmsetup,2:1.02.185-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only
+postgres,dpkg,1.21.23,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,e2fsprogs,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,findutils,4.9.0-4,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+postgres,gcc-12-base,12.2.0-14+deb12u1,NOASSERTION
+postgres,gnupg,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gnupg-l10n,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gnupg-utils,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpg,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpg-agent,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpg-wks-client,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpg-wks-server,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpgconf,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpgsm,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,gpgv,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,grep,3.8-5,GPL-3.0-only OR GPL-3.0-or-later
+postgres,gzip,1.12-1,GPL-3.0-only OR GPL-3.0-or-later
+postgres,hostname,3.23+nmu1,GPL-2.0-only
+postgres,init-system-helpers,1.65.2+deb12u1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,less,590-2.1~deb12u2,GPL-3.0-only OR GPL-3.0-or-later OR Spencer-86 OR X11
+postgres,libacl1,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+postgres,libapparmor1,3.0.8-3,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libapt-pkg6.0,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,libargon2-1,0~20171227-0.3+deb12u1,Apache-2.0
+postgres,libassuan0,2.5.5-5,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,libattr1,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only
+postgres,libaudit-common,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+postgres,libaudit1,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only
+postgres,libblkid1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libbsd0,0.11.7-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC OR libutil-David-Nugent
+postgres,libbz2-1.0,1.0.8-5+b1,GPL-2.0-only
+postgres,libc-bin,2.36-9+deb12u15,NOASSERTION
+postgres,libc-l10n,2.36-9+deb12u15,NOASSERTION
+postgres,libc6,2.36-9+deb12u15,NOASSERTION
+postgres,libcap-ng0,0.8.3-1+b3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libcap2,1:2.66-4+deb12u3+b1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,libcom-err2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,libcrypt1,1:4.4.33-2,NOASSERTION
+postgres,libcryptsetup12,2:2.6.1-4~deb12u2,Apache-2.0 OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libdb5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib
+postgres,libdebconfclient0,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,libdevmapper1.02.1,2:1.02.185-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only
+postgres,libedit2,3.1-20221030-2,BSD-3-Clause
+postgres,libext2fs2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,libfdisk1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libffi8,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11
+postgres,libgcc-s1,12.2.0-14+deb12u1,NOASSERTION
+postgres,libgcrypt20,1.10.1-3+deb12u1,NOASSERTION
+postgres,libgdbm-compat4,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,libgdbm6,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,libgmp10,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,libgnutls30,3.7.9-2+deb12u7,NOASSERTION
+postgres,libgpg-error0,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libgssapi-krb5-2,1.20.1-2+deb12u5,NOASSERTION
+postgres,libhogweed6,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+postgres,libicu72,72.1-3+deb12u1,GPL-3.0-only OR MIT
+postgres,libidn2-0,2.3.3-1+b1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,libip4tc2,1.8.9-2,GPL-2.0-only OR GPL-2.0-or-later
+postgres,libjson-c5,0.16-2,NOASSERTION
+postgres,libjson-perl,4.10000-1,GPL-1.0-only OR GPL-1.0-or-later
+postgres,libk5crypto3,1.20.1-2+deb12u5,NOASSERTION
+postgres,libkeyutils1,1.6.3-2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libkmod2,30+20221128-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libkrb5-3,1.20.1-2+deb12u5,NOASSERTION
+postgres,libkrb5support0,1.20.1-2+deb12u5,NOASSERTION
+postgres,libksba8,1.6.3-2,NOASSERTION
+postgres,libldap-2.5-0,2.5.13+dfsg-5,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,libllvm19,1:19.1.7-3~deb12u1,Apache-2.0 OR BSD-3-Clause OR MIT
+postgres,liblz4-1,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,liblzma5,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libmd0,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC
+postgres,libmount1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libncursesw6,6.4-4,BSD-3-Clause OR X11
+postgres,libnettle8,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later
+postgres,libnpth0,1.6-3,LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libnss-wrapper,1.1.12-1,NOASSERTION
+postgres,libp11-kit0,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libpam-modules,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libpam-modules-bin,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libpam-runtime,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libpam0g,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later
+postgres,libpcre2-8-0,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11
+postgres,libperl5.36,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+postgres,libpq5,19.0-2.pgdg12+1,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR BSL-1.0 OR GPL-1.0-only OR PostgreSQL OR TCL
+postgres,libreadline8,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,libsasl2-2,2.1.28+dfsg-10+deb12u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR OpenSSL OR RSA-MD
+postgres,libsasl2-modules-db,2.1.28+dfsg-10+deb12u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR OpenSSL OR RSA-MD
+postgres,libseccomp2,2.5.4-1+deb12u1,LGPL-2.1-only
+postgres,libselinux1,3.4-1+b6,NOASSERTION
+postgres,libsemanage-common,3.4-1,NOASSERTION
+postgres,libsemanage2,3.4-1+b5,NOASSERTION
+postgres,libsepol2,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib
+postgres,libsmartcols1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libsqlite3-0,3.40.1-2+deb12u2,GPL-2.0-only OR GPL-2.0-or-later
+postgres,libss2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,libssl3,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+postgres,libstdc++6,12.2.0-14+deb12u1,NOASSERTION
+postgres,libsystemd-shared,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libsystemd0,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libtasn1-6,4.19.0-2+deb12u1,NOASSERTION
+postgres,libtinfo6,6.4-4,BSD-3-Clause OR X11
+postgres,libudev1,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,libunistring2,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libuuid1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,libxml2,2.9.14+dfsg-1.3~deb12u6,ISC
+postgres,libxslt1.1,1.1.35-1+deb12u4,NOASSERTION
+postgres,libxxhash0,0.8.1-1,BSD-2-Clause OR GPL-2.0-only
+postgres,libz3-4,4.8.12-3.1,GPL-2.0-only OR GPL-2.0-or-later
+postgres,libzstd1,1.5.4+dfsg2-5+deb12u1,BSD-3-Clause OR GPL-2.0-only OR Zlib
+postgres,locales,2.36-9+deb12u15,NOASSERTION
+postgres,login,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,logsave,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e
+postgres,mawk,1.3.4.20200120-3.1,CC-BY-3.0 OR GPL-2.0-only OR X11
+postgres,mount,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,ncurses-base,6.4-4,BSD-3-Clause OR X11
+postgres,ncurses-bin,6.4-4,BSD-3-Clause OR X11
+postgres,netbase,6.4,GPL-2.0-only
+postgres,openssl,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later
+postgres,passwd,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later
+postgres,perl,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+postgres,perl-base,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+postgres,perl-modules-5.36,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib
+postgres,pinentry-curses,1.2.1-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11
+postgres,postgresql-16,16.16-1.pgdg12+1,BSD-2-Clause OR BSD-3-Clause OR GPL-1.0-only OR PostgreSQL OR TCL
+postgres,postgresql-client-16,16.16-1.pgdg12+1,BSD-2-Clause OR BSD-3-Clause OR GPL-1.0-only OR PostgreSQL OR TCL
+postgres,postgresql-client-common,297.pgdg12+1,GPL-2.0-only OR GPL-2.0-or-later
+postgres,postgresql-common,297.pgdg12+1,GPL-2.0-only OR GPL-2.0-or-later
+postgres,readline-common,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later
+postgres,sed,4.9-1+deb12u1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11
+postgres,sensible-utils,0.0.17+nmu1,GPL-2.0-only OR GPL-2.0-or-later
+postgres,ssl-cert,1.1.2,BSD-3-Clause
+postgres,systemd,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,sysvinit-utils,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only
+postgres,tar,1.34+dfsg-1.2+deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later
+postgres,tzdata,2026f-0+deb12u1,NOASSERTION
+postgres,ucf,3.0043+nmu1+deb12u1,GPL-2.0-only
+postgres,usr-is-merged,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later
+postgres,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,util-linux-extra,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT
+postgres,xz-utils,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later
+postgres,zlib1g,1:1.2.13.dfsg-1,Zlib
+postgres,zstd,1.5.4+dfsg2-5+deb12u1,BSD-3-Clause OR GPL-2.0-only OR Zlib

@@ -1,0 +1,12 @@
+{
+  "id": "pdf-rotate",
+  "name": "PDF 旋转",
+  "category": "文档",
+  "description": "顺时针旋转所选页面，页码留空时旋转全部。",
+  "aliases": ["角度", "方向"],
+  "icon": "document",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

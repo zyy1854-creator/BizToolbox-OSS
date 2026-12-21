@@ -1,0 +1,36 @@
+{
+  "host": {
+    "samples": 25,
+    "span_s": 128.0,
+    "host_cpu_pct": 5.83,
+    "peak": {
+      "queued": 0,
+      "running": 1,
+      "failed": 0,
+      "retried": 0,
+      "bad_outputs": 0,
+      "overdue_purge": 0,
+      "connections": 7,
+      "oldest_wait_s": 0,
+      "bytes": 390057984,
+      "restarts": 0,
+      "oom": 0,
+      "memory_pct": 10.67
+    },
+    "memory_delta_bytes": -421888,
+    "min_free_bytes": 1008985571328,
+    "queue_delta": 0,
+    "alerts": []
+  },
+  "alerts": [],
+  "steady_seconds": 90,
+  "steady_requests": 180,
+  "request_errors": 0,
+  "steady_jobs": 9,
+  "checked_deleted": 9,
+  "renewals": 15,
+  "worst_window_api_p95_ms": 7.0,
+  "jobs_under_100": true,
+  "under_24h": true,
+  "windows_under_100_requests": 6
+}

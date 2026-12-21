@@ -1,0 +1,12 @@
+{
+  "id": "word-to-pdf",
+  "name": "Word 转 PDF",
+  "category": "文档",
+  "description": "将 DOCX 转为 PDF，需部署 LibreOffice 和中文字体。",
+  "aliases": ["docx", "导出"],
+  "icon": "document",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

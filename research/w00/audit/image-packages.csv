@@ -1,0 +1,982 @@
+image,spdx_id,name,version,declared,concluded
+python,SPDXRef-DocumentRoot,sbom,,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-e6e1344f713e84156b5b96513fc8274e,acl,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-959e5f87c3d602707ea4c992d7e53fcd,adduser,3.134,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-7a91eb23d78ae16da8aaba47f76da27d,apt,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-66e4df6a0d1d5da6451ddf5c4f12fb0f,attr,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-a3dd5b59abf7379681d97eef7b8c34d9,audit,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-bddec28fb21ef7c4d6495a08dfef1a6b,base-files,12.4+deb12u15,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-1642f2cee178b4ab3bfc77c06860f940,base-passwd,3.6.1,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-f38b11e0835c33642ab059815caea8e2,bash,5.2.15-2+b13,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e,NOASSERTION
+python,SPDXRef-Package-98b34f24b0901f3fffe4aa5743c14667,bsdutils,1:2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-b191bdade9f62d9a989c2db21411aae8,bzip2,1.0.8-5,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-df8f31a6f6f1a4a1c20d2d2780276512,ca-certificates,20250419~deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0,NOASSERTION
+python,SPDXRef-Package-f02e0a1146370ab93aa90b9f80bcd906,cdebconf,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-f652a11ee6d5c08a981b1f96a7ce50ba,coreutils,9.1-1,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC,NOASSERTION
+python,SPDXRef-Package-763a1c0107d55e0a7e855b6d923d236a,dash,0.5.12-2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-772d9141cc9ebeac7fd79ea46add00e9,db5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,NOASSERTION
+python,SPDXRef-Package-c73dcb445e1ee1fc47f656ee6d752261,debconf,1.5.82,BSD-2-Clause,NOASSERTION
+python,SPDXRef-Package-fdbd0f39d72f6210d9ed1865ef353ea9,debian-archive-keyring,2023.3+deb12u2,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-78024a33d2dab6f5997b76997385c616,debianutils,5.7-0.5~deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL,NOASSERTION
+python,SPDXRef-Package-61cdb5c01cf9612b26b879ff7d4114da,diffutils,1:3.8-4,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+python,SPDXRef-Package-fa93139b4c53f9f8dedd697a2826881d,dpkg,1.21.23,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-495661ce522b8269f2911e65f6ee9148,e2fsprogs,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+python,SPDXRef-Package-47c681df0a920b062d409b9d3ce06cb8,e2fsprogs,1.47.0-2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+python,SPDXRef-Package-b1ad5d58b2146e0341f88202670ec1a0,findutils,4.9.0-4,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+python,SPDXRef-Package-0a3cd4006e13f4ac3672a1c622305b80,gcc-12-base,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only,NOASSERTION
+python,SPDXRef-Package-787fabc4c26dd702b4a6de5d82facc1f,gcc-12,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only,NOASSERTION
+python,SPDXRef-Package-d48bb8f26a0dc33c8595485b517be2ce,gdbm,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-398028e97176ebf2898ce9b07b0d5a2b,glibc,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-369ca8ce266d8f729fe652d7fdfc07ff,gmp,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-9c8a05b84341a23801d54f3817b1274b,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-f7919d89812145840541f6b81b2ee433,gnutls28,3.7.9-2+deb12u7,Apache-2.0 OR BSD-3-Clause OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only,NOASSERTION
+python,SPDXRef-Package-6ec8a51316e19f1f0de485c061596d4f,gpgv,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-e4edf29b14a545a831e0646c44ec81be,grep,3.8-5,GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-d5a05e6bd925e8cbe0cbc544294f7302,gzip,1.12-1,GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-015fd954efbb0723c6e780d60f6a6905,hostname,3.23+nmu1,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-a74b219b06c64c81915a8f3ece06eb51,init-system-helpers,1.65.2+deb12u1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-8f42a34479da274f012637484bd15fc1,keyutils,1.6.3-2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-f5fe989c1bb781f2663c7005716c7217,krb5,1.20.1-2+deb12u5,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-ef447de7d634c5f5cfdf4eed88b07065,libacl1,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-ff37295f2af53f5c1eca93452a7a6852,libapt-pkg6.0,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-391eae51417b26f980cdc1fc5a20cb49,libattr1,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-e9ce5084927a0de9ab58c949f9435124,libaudit-common,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-8dd9258337c6f0e0ccbd8dac655ce6bb,libaudit1,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-3595433ef0db220b67593a4ab6154225,libblkid1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-a7e409095e89d48050b392a49c176b81,libbz2-1.0,1.0.8-5+b1,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-b1e7d6946c6e05a2fb59f5e7a043ed3b,libc-bin,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-c0097d6f78e392e378edbb2523a8128c,libc6,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-6cef181a899a6f1fa683e732b7efdb07,libcap-ng0,0.8.3-1+b3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-281fab11c588a2a0ae5e05630b21659e,libcap-ng,0.8.3-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-0af5b0af416a85b04f14100ba84bbf71,libcap2,1:2.66-4+deb12u3+b1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-8f5cefb428fcea63d3ebcbcf1a2ea378,libcom-err2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+python,SPDXRef-Package-c264d9389fad473fcdadb9de13dc1ffb,libcrypt1,1:4.4.33-2,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-132315599a16a99f1d3e9b29de715b4b,libdb5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,NOASSERTION
+python,SPDXRef-Package-76149045df5c6a39cc42e8730ef1b628,libdebconfclient0,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-70685f15a87ba3a11155168654acd65d,libext2fs2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+python,SPDXRef-Package-29b1e87e6a671b609a79446594a84849,libffi8,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,NOASSERTION
+python,SPDXRef-Package-d778bd0ddcb5b40d437ed0c8c09450d3,libffi,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,NOASSERTION
+python,SPDXRef-Package-fd65ae72cb0295692e204ac960065afd,libgcc-s1,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only,NOASSERTION
+python,SPDXRef-Package-dc1deced01450da1b9f618c25c971cdb,libgcrypt20,1.10.1-3+deb12u1,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-a0e7326fbf87af5bf17c57f6c8df3299,libgdbm6,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-8cd7d1dbbce226f582703955e93d52e1,libgmp10,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-6737915dadee989198f55639fab3f1f3,libgnutls30,3.7.9-2+deb12u7,Apache-2.0 OR BSD-3-Clause OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only,NOASSERTION
+python,SPDXRef-Package-31fee4be3ac94813b0f877473803cc51,libgpg-error0,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-0449d89db74dc4d72178c712321a9f39,libgpg-error,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-0bb9e7454dcbf73f4f4252ac91478b2d,libgssapi-krb5-2,1.20.1-2+deb12u5,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-6e98e6a9c5ae87310f61b415e3658361,libhogweed6,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-1ccc798db91b8179c78073cb90c1726e,libidn2-0,2.3.3-1+b1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-5f17d78710e1373098fd8fe5eef05dec,libidn2,2.3.3-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-bb59cab639321c47c7210bc84413a61d,libk5crypto3,1.20.1-2+deb12u5,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-3dde2900ecc52f986d6242d98c50adf5,libkeyutils1,1.6.3-2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-691251f063b78ca8154ea006e6c7af81,libkrb5-3,1.20.1-2+deb12u5,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-237515265a522f453adbb78ab8c339fd,libkrb5support0,1.20.1-2+deb12u5,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-b320554f5c0d741baf9659b52e8974d2,liblz4-1,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-f2d61042cca52291ab6db2fe9cd8f6b7,liblzma5,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-c2deb8d52a0c4e58895cc14644118505,libmd0,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+python,SPDXRef-Package-ddfe8ab7fbfc3fe11a66a4150d1f1f30,libmd,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+python,SPDXRef-Package-4ae1737ff3d051b2e495184bf997ade8,libmount1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-771e7cf14f6a9e9915d9b8bbea0e5f7d,libncursesw6,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+python,SPDXRef-Package-98d78bb922d967b8379c9a2075ddc652,libnettle8,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-15c5951130e46e4cf252f07031f077af,libnsl2,1.3.0-2,BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-123e0491d06f67c7d4688aff865dd8a3,libnsl,1.3.0-2,BSD-3-Clause OR GPL-2.0-only OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-2ebcb21d6068f15e5d164d8e5a975a18,libp11-kit0,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-5179071720c721a57c8bbe07dae69601,libpam-modules-bin,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-0ccde019787cf93830c8d7ba9f1a0a76,libpam-modules,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-e088b1a4456bba1ef0a669b354952035,libpam-runtime,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-30fd16650c46c47fb5a2ec4824e69eea,libpam0g,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-7226ca7f77475b0757c1e2699ae5a2bb,libpcre2-8-0,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11,NOASSERTION
+python,SPDXRef-Package-35f85ebdb0dcb395eabdb9a6fc67f092,libreadline8,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-dd8858d4419291024923a07231af2c87,libseccomp2,2.5.4-1+deb12u1,LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-47a2f591cd5873462e8cf3490ff13e22,libseccomp,2.5.4-1+deb12u1,LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-ce283a25ad6b1028465d4a79be58c9f8,libselinux1,3.4-1+b6,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-f53a9af57aa86ce133fd80db3af024f4,libselinux,3.4-1,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-0e70e1bef980f2277d3e19a92cfe7135,libsemanage-common,3.4-1,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-7f1f8f6b773230fad3b57aa769ce8977,libsemanage2,3.4-1+b5,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-0e7e57363b7a82e47e217ab16352731f,libsemanage,3.4-1,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-0108dc4aab39124445c72bf6373b09d0,libsepol2,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,NOASSERTION
+python,SPDXRef-Package-f0d29d7a8eb43404cb8b138b624350f5,libsepol,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,NOASSERTION
+python,SPDXRef-Package-ca346d53fab3e459fb5bfce905f2956b,libsmartcols1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-bfb04dca5411019a925f192d80d945d0,libsqlite3-0,3.40.1-2+deb12u2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-9766803ef4e4461a2a7ec0f565f2b170,libss2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+python,SPDXRef-Package-83d3924defa0be1167cbc5cbb18b5726,libssl3,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+python,SPDXRef-Package-44ef9fb99ae9839613c048c77e3637e8,libstdc++6,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only,NOASSERTION
+python,SPDXRef-Package-5c26d991f8ad2ffa3169663d699355cd,libsystemd0,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-98fb00cd42eb408246971f3ec618ef6d,libtasn1-6,4.19.0-2+deb12u1,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-55c134640591707fab5d2e9a7cff4911,libtinfo6,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+python,SPDXRef-Package-e1589bc7ebe05e10e2f86783cf4ea515,libtirpc-common,1.3.3+ds-1,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-0a5c795ebddf32564696062b10b3033b,libtirpc3,1.3.3+ds-1,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-07aa4eabe98c602c7c86c848c29be933,libtirpc,1.3.3+ds-1,BSD-3-Clause OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+python,SPDXRef-Package-6bed74d0d299d992ebfb294d937d3cfc,libudev1,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-495351c301066e600865dcff8127b2dd,libunistring2,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-ce1ab37c77110566b32f701da9d74449,libunistring,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-2488cc493233a475265932c6dac108fc,libuuid1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-0f4eb8c56aa826b3edd6d3aa952ce3c4,libxcrypt,1:4.4.33-2,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-c949cf7b8f8d6d1c70712c74e297ae44,libxxhash0,0.8.1-1,BSD-2-Clause OR GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-4755b351a4e48b3adfe1e7ffc3031c7b,libzstd1,1.5.4+dfsg2-5,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+python,SPDXRef-Package-707eac61cdeca02d0daa6083960b58c7,libzstd,1.5.4+dfsg2-5,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+python,SPDXRef-Package-9ab06f5d71805716fbe82f10634b2d7a,login,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-cd0841013279f9e57fb03ac40396fd4e,logsave,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+python,SPDXRef-Package-2b35e6502cab9492b8335329baa858fa,lz4,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-ffe4919b1c0ff13d5d3b3ed057fc7634,mawk,1.3.4.20200120-3.1,CC-BY-3.0 OR GPL-2.0-only OR X11,NOASSERTION
+python,SPDXRef-Package-0c9d36115d32edea13d881a0bb26b57f,mount,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-f575f56c3ccd774e444796c23d0e54e0,ncurses-base,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+python,SPDXRef-Package-6dc0126efc8d5b7c63ce81eea8515502,ncurses-bin,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+python,SPDXRef-Package-514abb7ca947cf3d7813a6e7679d5b8c,ncurses,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+python,SPDXRef-Package-0ab24b60d9555c47744510419634ab8c,netbase,6.4,GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-0f4362d1f95f0f9f05972fc72aa89aa8,nettle,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-fd275eda44c72f5baade5e9b7f95a552,openssl,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+python,SPDXRef-Package-cd85d6ee7bcf82fc1247a66d998733db,p11-kit,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-890f8d13af082bb66bbaa6714cf01ec4,pam,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-d49ad8e50d73cb74aebd84e665f70a82,passwd,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-f8f08d611521336bff2d7545b9680e22,pcre2,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11,NOASSERTION
+python,SPDXRef-Package-66b3852dd8e84b9e175adb5510f871d4,perl-base,5.36.0-7+deb12u4,Artistic-2.0 OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+python,SPDXRef-Package-7de0d20cb558063b1c77e6ce299175b1,perl,5.36.0-7+deb12u4,Artistic-2.0 OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+python,SPDXRef-Package-566f70d50b5f6defdf3df5920b41d9a4,readline-common,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-ce9273190ce2a13dedc7a635b98d2fc5,readline,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-ab3b47b0b325721bbfc810e9ccdcf712,sed,4.9-1+deb12u1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11,NOASSERTION
+python,SPDXRef-Package-41ab6de96514b7afd7a18169f8920b53,shadow,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-ccaa4461dd35352bc1a4204a6ea6f094,sqlite3,3.40.1-2+deb12u2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-b57c4b5ad8754c9ed064799afe121e1d,systemd,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-6beaf66676f01a31b171534d65888d98,sysvinit-utils,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only,NOASSERTION
+python,SPDXRef-Package-88488e4ecddb26b8b37f2b8249cea7d1,sysvinit,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only,NOASSERTION
+python,SPDXRef-Package-689e1a32bd0b6331060d73244213120d,tar,1.34+dfsg-1.2+deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+python,SPDXRef-Package-17b256874f3379d66c434230e0cbaec8,tzdata,2026f-0+deb12u1,NOASSERTION,NOASSERTION
+python,SPDXRef-Package-8947aa3f06db72688dc14bb5e2422819,usr-is-merged,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-e397546d7566a728927608f3698b2d6f,usrmerge,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+python,SPDXRef-Package-4eb85d2eb1be13b468bac5f7573fe62e,util-linux-extra,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-7bc1409c473d5ca3961ef05a5cfd6759,util-linux,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+python,SPDXRef-Package-0e2f5e796b18971eee4862969649c361,xxhash,0.8.1-1,BSD-2-Clause OR GPL-2.0-only,NOASSERTION
+python,SPDXRef-Package-4aa1429621e688197d7d1c58623892e5,xz-utils,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+python,SPDXRef-Package-360f0c46ae3dd36e4b4834b1663a7067,zlib1g,1:1.2.13.dfsg-1,Zlib,NOASSERTION
+python,SPDXRef-Package-39e58fb03f6843420ff9d8c5b8a63f07,zlib,1:1.2.13.dfsg-1,Zlib,NOASSERTION
+python,SPDXRef-Package-469e7178289dc8e9dbe88ba3d1bc696e,pip,25.0.1,MIT,NOASSERTION
+python,SPDXRef-Package-d14e82df577e4934cac645cf2fa8f131,python,3.12.16,NOASSERTION,NOASSERTION
+postgres,SPDXRef-DocumentRoot,sbom,,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-e6e1344f713e84156b5b96513fc8274e,acl,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-5c421304fd467ce475b46b60450dd5f1,adduser,3.134,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-a6a58ed625fad37ccd6503f9224e8863,apparmor,3.0.8-3,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-d516d3edf889b6330c8f4f9d2f3ef8e7,apt,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-8abbd99415d1f1931e74edee4660987d,apt,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-043eeebe7c8a0b6d0f9acb6f96d57c7e,argon2,0~20171227-0.3+deb12u1,Apache-2.0,NOASSERTION
+postgres,SPDXRef-Package-66e4df6a0d1d5da6451ddf5c4f12fb0f,attr,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-f33c022bde55b20ff8be88f4dbe3c767,audit,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-6c2357511783e9682a84d2b6f8bd83a2,audit,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-7ffde69c5272c5911db4fafece3af8da,base-files,12.4+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-7eb75ad2e68531bfce26925152981591,base-passwd,3.6.1,GPL-2.0-only,NOASSERTION
+postgres,SPDXRef-Package-27fef2f214414af92a5b56612100d437,bash,5.2.15-2+b13,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-de0a9e3479a9601c07ebb9f47979c6c9,bsdutils,1:2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-b191bdade9f62d9a989c2db21411aae8,bzip2,1.0.8-5,GPL-2.0-only,NOASSERTION
+postgres,SPDXRef-Package-f02e0a1146370ab93aa90b9f80bcd906,cdebconf,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-bc1469636653683e8c47cf3367fb6f6e,coreutils,9.1-1,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC,NOASSERTION
+postgres,SPDXRef-Package-eda84c724da9839db70e22280f549947,cryptsetup,2:2.6.1-4~deb12u2,Apache-2.0 OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-00e8b48cfa1a7b75f1b5c9f3e560b4cd,cyrus-sasl2,2.1.28+dfsg-10+deb12u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR OpenSSL OR RSA-MD,NOASSERTION
+postgres,SPDXRef-Package-974cd75c8d746dd8759bdf4fbc224688,cyrus-sasl2,2.1.28+dfsg-10+deb12u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR OpenSSL OR RSA-MD,NOASSERTION
+postgres,SPDXRef-Package-103efca31e87ca14d028b0720ebcf992,dash,0.5.12-2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-772d9141cc9ebeac7fd79ea46add00e9,db5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-bc9ed570a4cdb842c74ab3cf88b482b4,debconf,1.5.82,BSD-2-Clause,NOASSERTION
+postgres,SPDXRef-Package-61e41a929e0670b1a2fb93740b421daf,debian-archive-keyring,2023.3+deb12u2,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-a66f3e4e3000665d4fd393da03b5356d,debianutils,5.7-0.5~deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL,NOASSERTION
+postgres,SPDXRef-Package-32fafed3806446367ba67a64fbcabf17,diffutils,1:3.8-4,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+postgres,SPDXRef-Package-f439d02772c84f5f200b7e393c125ae4,dirmngr,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-acdf842620134675ad149cc51637db60,dmsetup,2:1.02.185-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-ad12ff01a2a34f521268e6308b2e48a1,dpkg,1.21.23,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-2bf420ecb189fdab660fdbf665dd3706,e2fsprogs,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-122561d459582084b01445d7e6404408,e2fsprogs,1.47.0-2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-971687ff9971f29147fe6f0667c0edb6,e2fsprogs,1.47.0-2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-12144a7a549ca57a0d043e22128b5f02,e2fsprogs,1.47.0-2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-b38a4dffe56081a32fdedf0fc502ecb0,e2fsprogs,1.47.0-2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-d227b5e761bd82213560a034077cbad5,findutils,4.9.0-4,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+postgres,SPDXRef-Package-1918ce6151483c07ff66c826434a70c1,gcc-12-base,12.2.0-14+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-8a8e0ff113aeeebac30841ccce4d4457,gcc-12,12.2.0-14+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-1adf5bcb07af49a79ae1169139409644,gcc-12,12.2.0-14+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-19542d0f2a4f554062ea2f6e8376fe0b,gcc-12,12.2.0-14+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-c703bdafe373b4ba1453038f96663d70,gdbm,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-f90b3254d7b93da5137f09ec9cad9202,gdbm,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-8c6d53b4d8478953c37e12f639b80838,glibc,2.36-9+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-d77079c3c7954fb0d36a74aff1da73f2,glibc,2.36-9+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-5b607c6eccfff315003e9e82017ff2e7,glibc,2.36-9+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-30905fe905e0a55572f8160b2fa064dd,glibc,2.36-9+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-369ca8ce266d8f729fe652d7fdfc07ff,gmp,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-d09d6205300714a9b1c69d7db8a610c1,gnupg-l10n,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-3101945f6b2492f60a3e708f5e6cdc2c,gnupg-utils,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-fbed149dfd932f91fbe9b96ec3bd3bd2,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-a43c5ea3918274523f1ea59caf0ede2c,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-d9c70b29e53969784ce346375e6c6ae1,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-1c5c71afd9849bde93027d020ed5a1dd,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-5e8049c312f3588e0ae9ffc4cdcfdd2a,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-d0b89b608c288e51f6e077a8aaa3becd,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-c45a4d07eba043ecb1ed47f092d99c50,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-2171e6cddc2073a639b7e817173c8a4b,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-d2588959d353b58c214b39f2a722d0dd,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-91435afe22dfe9f6e36fbb41eee258bc,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-f455e27c72d897a0c77aacc23a17fc42,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-22cf890d926cd8728693f53f498aaf2c,gnupg,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-f7919d89812145840541f6b81b2ee433,gnutls28,3.7.9-2+deb12u7,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-31bcf705901acadda34a37d7510cc04a,gpg-agent,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-7939768550f59f486c4d3a1097f26e12,gpg-wks-client,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-83dc0a01c07b99391953caab42fe892e,gpg-wks-server,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-e4eae56fbdc51002b28edd0fdb696421,gpg,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-f51b3280bc9cc78b6d8c3d83a0317ff5,gpgconf,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-725f32b4d8abf16584cfd5de9c139e59,gpgsm,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-13d15a3bac762f7ef73aff2e4bc8fdfe,gpgv,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-3f8d4962cc781b718a6efccfa3b87814,grep,3.8-5,GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-69cd641d6ae4e55fb2daddd3be8fabe3,gzip,1.12-1,GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-5b030cd67eecdd72dc3ceb595e0f4f65,hostname,3.23+nmu1,GPL-2.0-only,NOASSERTION
+postgres,SPDXRef-Package-6ee047dcadf4b4e2cc89967b3f59b3b7,icu,72.1-3+deb12u1,GPL-3.0-only OR MIT,NOASSERTION
+postgres,SPDXRef-Package-becf91002bf0042969fa7695223ee286,init-system-helpers,1.65.2+deb12u1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-32bcece135b1f6ee0856e7471cbbb1be,iptables,1.8.9-2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-a7c9c5f7b62b5109c2b1d4ccd01a4ce5,json-c,0.16-2,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-8f42a34479da274f012637484bd15fc1,keyutils,1.6.3-2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-b2a8f201d3a302a814c50d4ae3ed51df,kmod,30+20221128-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-e66fe4fbf586b62bd80ae09ea08b2ce9,krb5,1.20.1-2+deb12u5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-d6483f41ec0d2b923e0d72b4e36a8403,krb5,1.20.1-2+deb12u5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-1e83b54455752ef6b7a679353827cf94,krb5,1.20.1-2+deb12u5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-bff237f149477186b9d9942078c6553d,krb5,1.20.1-2+deb12u5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-3d02013629ff93eafe310618ce9353de,less,590-2.1~deb12u2,GPL-3.0-only OR GPL-3.0-or-later OR Spencer-86 OR X11,NOASSERTION
+postgres,SPDXRef-Package-27c550040b092d06abeb9295d19d80c3,libacl1,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-45ada48d24d43c5bb47c94eb222cff04,libapparmor1,3.0.8-3,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-45994886e7c53480b05b5b27f924af4b,libapt-pkg6.0,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-74a58cbf71469182ff2be1af2e337255,libargon2-1,0~20171227-0.3+deb12u1,Apache-2.0,NOASSERTION
+postgres,SPDXRef-Package-3b6f0c4ac39b37ba28289c4f5dac7a89,libassuan0,2.5.5-5,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-a18c967751e696e22668e07d45174c29,libassuan,2.5.5-5,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-409328152836bf25a08a0952618325c3,libattr1,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-b4e0d216e1c08f86f9f3a9a298872f53,libaudit-common,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-b7fe223c3d9d327f9423f78edeb33204,libaudit1,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-f0e86d92208b2ab2554b4daf10e404f3,libblkid1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-8800abbe40ab28157b1fa6968523503f,libbsd0,0.11.7-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC OR libutil-David-Nugent,NOASSERTION
+postgres,SPDXRef-Package-96742e1c04204b8a54f222df172e8f94,libbsd,0.11.7-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC OR libutil-David-Nugent,NOASSERTION
+postgres,SPDXRef-Package-e27c33469dac64229dd4c7bb27537dc0,libbz2-1.0,1.0.8-5+b1,GPL-2.0-only,NOASSERTION
+postgres,SPDXRef-Package-9b1363418147f6a0cbf47078bb5d73f7,libc-bin,2.36-9+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-f644c7b6279b9764e78bd3fcc9b276fa,libc-l10n,2.36-9+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-ebf553c1668f81ec86c960e05ab491d8,libc6,2.36-9+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-d07099f3c2fd85bce6daa54e9dc72a15,libcap-ng0,0.8.3-1+b3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-281fab11c588a2a0ae5e05630b21659e,libcap-ng,0.8.3-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-e9131bdab3a6950093500d5b73918a50,libcap2,1:2.66-4+deb12u3+b1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-a81fd3e0e2550717d423474edc7c96ed,libcom-err2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-621b2a1cfc442c3c6c04a68a4a5b8511,libcrypt1,1:4.4.33-2,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-995369c2b6bc9bc1a5d28451b3ba4ef3,libcryptsetup12,2:2.6.1-4~deb12u2,Apache-2.0 OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-7b50423ad21411d6f5e1222e3a5c6aca,libdb5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-83fa70b71efbea5b42c6229a9d8fa207,libdebconfclient0,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-1af61fbd02206a9b32e126127f9f8892,libdevmapper1.02.1,2:1.02.185-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-0dc1f0241629faad83b5f7d668a5a9fd,libedit2,3.1-20221030-2,BSD-3-Clause,NOASSERTION
+postgres,SPDXRef-Package-95d512c6912d7d940ee65fd80f8dd244,libedit,3.1-20221030-2,BSD-3-Clause,NOASSERTION
+postgres,SPDXRef-Package-329e32632602ce0f3166015f7b4a5781,libext2fs2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-303bac0b4eef3f22e2689abab4c3c317,libfdisk1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-849a61e81a2b27edf1fb1accd48b2125,libffi8,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,NOASSERTION
+postgres,SPDXRef-Package-d778bd0ddcb5b40d437ed0c8c09450d3,libffi,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,NOASSERTION
+postgres,SPDXRef-Package-dac702ca09f33e4701744a262dbcb46c,libgcc-s1,12.2.0-14+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-989e838148d19ebf03944c2099169f71,libgcrypt20,1.10.1-3+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-d2ea926dd641cf4c1967a2857a8be8a1,libgdbm-compat4,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-134dd811e03bd92153edc79d724ffa94,libgdbm6,1.23-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-8e1a6a9464bf85797a501fc9c89cf5ae,libgmp10,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-b5d67cc9aa2f0430210e025d17f6e508,libgnutls30,3.7.9-2+deb12u7,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-505ab9b34af126806be0d48cde95f879,libgpg-error0,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-0449d89db74dc4d72178c712321a9f39,libgpg-error,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-dd2ba6813b4e1f7ae44159aadaf70132,libgssapi-krb5-2,1.20.1-2+deb12u5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-fb79ea99be506e2089072eff2697a8b4,libhogweed6,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-1c21bd88c70dbb3a0fff195a869b069d,libicu72,72.1-3+deb12u1,GPL-3.0-only OR MIT,NOASSERTION
+postgres,SPDXRef-Package-cc27a3b9bade9d4c5d3e549f6bb1a7e1,libidn2-0,2.3.3-1+b1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-5f17d78710e1373098fd8fe5eef05dec,libidn2,2.3.3-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-b3fe4949d64799661aa66ebbbc811f84,libip4tc2,1.8.9-2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-e206492067851d1ddb5112d94433cf8e,libjson-c5,0.16-2,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-3f6c24c2e118db9f0aa06f4bc6019f17,libjson-perl,4.10000-1,GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-c4324039a54ae2ca22438ec972e8412e,libk5crypto3,1.20.1-2+deb12u5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-4b5e85383c8fc72cdba6d724c966de61,libkeyutils1,1.6.3-2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-467015cb9874a0c81565a4a60ed21841,libkmod2,30+20221128-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-59c94f9674c411b0c08657febfc7c038,libkrb5-3,1.20.1-2+deb12u5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-9bca0819e3705ce0a2f7055f1e6741b3,libkrb5support0,1.20.1-2+deb12u5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-24fc827b0b77dcad3ba9b7141bc36e7d,libksba8,1.6.3-2,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-9c2e114f70e87b57703ffd14af3090b1,libksba,1.6.3-2,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-4e2caf418e66092bb075ad0e454eac9a,libldap-2.5-0,2.5.13+dfsg-5,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-d4729cb4c3d30eb7d0a3d69f0b669d79,libllvm19,1:19.1.7-3~deb12u1,Apache-2.0 OR BSD-3-Clause OR MIT,NOASSERTION
+postgres,SPDXRef-Package-bbd56a1254b185b4fcac00b2fcd8cb0e,liblz4-1,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-d537d58e5b0837819d40fde35096fe12,liblzma5,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-e3e9459188c089b457371b1683b12306,libmd0,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+postgres,SPDXRef-Package-ddfe8ab7fbfc3fe11a66a4150d1f1f30,libmd,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+postgres,SPDXRef-Package-5d03c50474200e6e969eafd78b4a8225,libmount1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-029009b7deae82476937ab3a806840b4,libncursesw6,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-fa19c99089eeaa6600bf70b1943bcf53,libnettle8,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-0afa386d0242e454c54d65618ca7215c,libnpth0,1.6-3,LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-9238cdc8c305bd6655c648f8473cea79,libnss-wrapper,1.1.12-1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-33d772d1ad6f875f7b16c1b81494195f,libp11-kit0,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-9f378dbc9a321f3b98a652308953f140,libpam-modules-bin,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-5812698765e0ac61f24669d2e29795de,libpam-modules,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-c82429ec90cbd14dc7c54519d885ab36,libpam-runtime,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-17d6bb004ce5941ebfcdc6e61d9e8f3e,libpam0g,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-8c3e2aea7474ef925639c653400c18b8,libpcre2-8-0,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-20a2264d12450c96721553dd916a5555,libperl5.36,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-feb6aa28a3c1e5f1a8d457e2f07811a4,libpq5,19.0-2.pgdg12+1,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR BSL-1.0 OR GPL-1.0-only OR PostgreSQL OR TCL,NOASSERTION
+postgres,SPDXRef-Package-db512685050c5a9ae1c7e4bbe8f3136d,libreadline8,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-cc0aca20f6ddbbf03edbc0b9a84a184b,libsasl2-2,2.1.28+dfsg-10+deb12u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR OpenSSL OR RSA-MD,NOASSERTION
+postgres,SPDXRef-Package-0821130494d0f62d955f572cc8999aa4,libsasl2-modules-db,2.1.28+dfsg-10+deb12u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR OpenSSL OR RSA-MD,NOASSERTION
+postgres,SPDXRef-Package-defce75f41fe261ae1a2b3954fc50e86,libseccomp2,2.5.4-1+deb12u1,LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-47a2f591cd5873462e8cf3490ff13e22,libseccomp,2.5.4-1+deb12u1,LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-d77b21006dbece8f7d0ebb6030a0bf71,libselinux1,3.4-1+b6,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-f53a9af57aa86ce133fd80db3af024f4,libselinux,3.4-1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-9bc33f1e36b532a387603e96a4b8a1ca,libsemanage-common,3.4-1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-8ffb1d2fd3849fbf0b49dd76549970f7,libsemanage2,3.4-1+b5,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-d6fad854fb0b81b8526dc5ec5d64a747,libsemanage,3.4-1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-1a09cee10e0caae4d45ffa37ce9e2817,libsemanage,3.4-1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-4235544c6531fef32d2263847d4c607d,libsepol2,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-f0d29d7a8eb43404cb8b138b624350f5,libsepol,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-359de4503c5a146849567bb384caf41b,libsmartcols1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-583015d5fab6adbaeea844ba60b85f4c,libsqlite3-0,3.40.1-2+deb12u2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-784d5a197bfceab0971507ae07720a51,libss2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-e6ea3056953faabdb53a477bfd1b5021,libssl3,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-fa7318e146ce4d0da5f7947f8c52633b,libstdc++6,12.2.0-14+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-fecc2b82893bd3cbabbc737f9ec2184d,libsystemd-shared,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-a0074deef03d164eafbb465ff9a0dd71,libsystemd0,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-0857e2adfe992c50b1c39f2475716197,libtasn1-6,4.19.0-2+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-134486fa35d82b7f3184718ea6a01552,libtinfo6,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-e4c8ef852acee889653d2035dcf93f8b,libudev1,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-98628a4adc319010b67800cc18448c76,libunistring2,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-ce1ab37c77110566b32f701da9d74449,libunistring,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-b7b6449066a89e610072a6cb41bf0bf6,libuuid1,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-0f4eb8c56aa826b3edd6d3aa952ce3c4,libxcrypt,1:4.4.33-2,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-c1a77802b51517d93790d7534c6c9aff,libxml2,2.9.14+dfsg-1.3~deb12u6,ISC,NOASSERTION
+postgres,SPDXRef-Package-0d171d737ff3392eb2175167a17b3070,libxslt1.1,1.1.35-1+deb12u4,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-b44f38133b22f4d1973304e51159049c,libxslt,1.1.35-1+deb12u4,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-6f314ca00f344c09607375c0984d32e7,libxxhash0,0.8.1-1,BSD-2-Clause OR GPL-2.0-only,NOASSERTION
+postgres,SPDXRef-Package-1614f666c2ac77abf14a769136747aa4,libz3-4,4.8.12-3.1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-4073f9a0c5b00cdfcb644ae86a50f438,libzstd1,1.5.4+dfsg2-5+deb12u1,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-ad8daa6695a35ade2b7b265b9d4f2a15,libzstd,1.5.4+dfsg2-5+deb12u1,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-652bf0aed5e0ef3948d8fc8052855a8f,libzstd,1.5.4+dfsg2-5+deb12u1,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-1bf6f01117757229d6bb16e603a64c30,llvm-toolchain-19,1:19.1.7-3~deb12u1,Apache-2.0 OR BSD-3-Clause OR MIT,NOASSERTION
+postgres,SPDXRef-Package-e2f2439bce50c0d0d56785d5e0f72afd,locales,2.36-9+deb12u15,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-92b33718b73d3a0872ac48fd2f5374d0,login,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-ae7126e7eb6fa51a87b1a1b13f666ea4,logsave,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+postgres,SPDXRef-Package-6863055509d9725e2ae0d847d1c78e3c,lvm2,2.03.16-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-e9b970b4bc0f9f147df7abc7d8e4805f,lvm2,2.03.16-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+postgres,SPDXRef-Package-2b35e6502cab9492b8335329baa858fa,lz4,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-f81f8025ddbeed5c9ca5d098fb5dab18,mawk,1.3.4.20200120-3.1,CC-BY-3.0 OR GPL-2.0-only OR X11,NOASSERTION
+postgres,SPDXRef-Package-876a5e66a9b1b48ac2bcbb2e75ea00bf,mount,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-250b58c9fb445ccb58179da1eb49ef1d,ncurses-base,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-26c8ca6de21e75ad0cbb43263ef8794a,ncurses-bin,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-60c742f58f586d03dce268616b9671d6,ncurses,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-ea3dd50f6445887f95209a980d6430d8,ncurses,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-ebdbbcad3d61ce212d558c3d6c4425ca,ncurses,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-35d963e6cfe7c2e9188b3ae8b336a8d1,ncurses,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-56e206ac803f1a979dc992ab6f203d9e,netbase,6.4,GPL-2.0-only,NOASSERTION
+postgres,SPDXRef-Package-e2f8f865a11c8bf09fdc39b36d36f5d9,nettle,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-52b140631e74de45dc5b7c20ee4d6a30,nettle,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-fb3198479feef674489e97ca065a3e14,npth,1.6-3,LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-c5271f20496fed378d5727b90a64cb37,nss-wrapper,1.1.12-1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-c4773c44d3070050e214196dab83301e,openldap,2.5.13+dfsg-5,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-3aa94c4e3374b4297a791e2d48a397f0,openssl,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-a5b272c0e4f8468fedd5467ae7905739,openssl,3.0.22-1~deb12u2,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-cd85d6ee7bcf82fc1247a66d998733db,p11-kit,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-d3a019532e20d2f83ba3cac0e7dfd2cb,pam,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-d80b090ba29e6bd9318530175a5b9773,pam,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-9137535123452e0fa56fc9245c971a1e,pam,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-0667774da04ce51f10df1d78f536c6df,pam,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-44b9ed42e16a707349bb077802405699,passwd,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-f8f08d611521336bff2d7545b9680e22,pcre2,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11,NOASSERTION
+postgres,SPDXRef-Package-6cbc867fc7da2a8fb0aa3e2a0fb92b75,perl-base,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-ae04e1c7a57e747a3a5469814f1469a8,perl-modules-5.36,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-427e4a4fc1a612db52e6cc258b5aecaa,perl,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-c8ec55ab098b557915c2db3940853387,perl,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-ca73fa9c5c80a239298b2f8b37c60207,perl,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-bd77416b8d96f360fb6ee93b8bbd6310,perl,5.36.0-7+deb12u4,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-f13139454e8f368b1016eeef493c46dc,pinentry-curses,1.2.1-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+postgres,SPDXRef-Package-a9c1ef620970ff8fb879beb301e6ca49,pinentry,1.2.1-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+postgres,SPDXRef-Package-1cf167aa7e469f4af85042674bcd644e,postgresql-16,16.16-1.pgdg12+1,BSD-2-Clause OR BSD-3-Clause OR GPL-1.0-only OR PostgreSQL OR TCL,NOASSERTION
+postgres,SPDXRef-Package-ff047dad1dcc464fb687ef2eff21207f,postgresql-16,16.16-1.pgdg12+1,BSD-2-Clause OR BSD-3-Clause OR GPL-1.0-only OR PostgreSQL OR TCL,NOASSERTION
+postgres,SPDXRef-Package-421d1b7df781e31115d0c8610703fa5b,postgresql-19,19.0-2.pgdg12+1,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR BSL-1.0 OR GPL-1.0-only OR PostgreSQL OR TCL,NOASSERTION
+postgres,SPDXRef-Package-b09ab2acd5ae9da51064accc79c648f2,postgresql-client-16,16.16-1.pgdg12+1,BSD-2-Clause OR BSD-3-Clause OR GPL-1.0-only OR PostgreSQL OR TCL,NOASSERTION
+postgres,SPDXRef-Package-d08007cf88b51b1f232dcee98a370844,postgresql-client-common,297.pgdg12+1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-2992b47d6338611892757e6049cf202b,postgresql-common,297.pgdg12+1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-f9241c658ab01b975ae0b03fbaf15b03,postgresql-common,297.pgdg12+1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-51110212153129647fac23757a078708,readline-common,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-548195fd8f4d4070fe261e7221c017a3,readline,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-b981afa54c309afd0df8ed1cab90aa88,readline,8.2-1.3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-7239d82643c5aa2dde9ed675f1e04cca,sed,4.9-1+deb12u1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11,NOASSERTION
+postgres,SPDXRef-Package-89e9f87e3ef23cde7249f1f9898f8c19,sensible-utils,0.0.17+nmu1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-bf4ed01a2525dd9905caba8bdbb9d811,shadow,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-3bad8df78d33ec6a8a4efdf7298171e0,shadow,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-ccaa4461dd35352bc1a4204a6ea6f094,sqlite3,3.40.1-2+deb12u2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-928a295506147fa660c84511d5a3ec88,ssl-cert,1.1.2,BSD-3-Clause,NOASSERTION
+postgres,SPDXRef-Package-37651e1a222ed7be738df16b5ed2d043,systemd,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-4fd45dc737c2f3454b249a33f743cf16,systemd,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-f30bb9cf1214e4a5edc36fc8292e9d72,systemd,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-405020581146bc95016490b233c15c4b,systemd,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-8d4f14150943614b1b9d6f3ac52192f8,sysvinit-utils,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only,NOASSERTION
+postgres,SPDXRef-Package-88488e4ecddb26b8b37f2b8249cea7d1,sysvinit,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only,NOASSERTION
+postgres,SPDXRef-Package-d6b982d0db04de6d57054c4f749a5f20,tar,1.34+dfsg-1.2+deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-3d076b1f875bd5b290683afe2f84036b,tzdata,2026f-0+deb12u1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-385c83c683db88e9be4676b4b28a19b9,ucf,3.0043+nmu1+deb12u1,GPL-2.0-only,NOASSERTION
+postgres,SPDXRef-Package-087a8d331e6ded0609b4c5b912cf179a,usr-is-merged,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-e397546d7566a728927608f3698b2d6f,usrmerge,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-e7657a46c368d4595978e587f2bf3fbe,util-linux-extra,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-e8f63052d0ec322963fbf323a583bf63,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-24bcf82887623074817dbc191f9d8dc5,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-bc231a8c8231767d4bd57ae4394524e3,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-f9665000adddcc41fc14ff309d023c0c,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-986f1dd5e4a6c879061d0f7b2ae610b4,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-d888851932a06c2cb666762bac604be5,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-ff37cd1f8e654a415db60e91393a985c,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-34bc19b77fe1023fb3e982a73a6b1da7,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-f64d5d85cf0b698b61071fe31b59d790,util-linux,2.38.1-5+deb12u4,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+postgres,SPDXRef-Package-0e2f5e796b18971eee4862969649c361,xxhash,0.8.1-1,BSD-2-Clause OR GPL-2.0-only,NOASSERTION
+postgres,SPDXRef-Package-387161eec5e3eac42d8989d21d19a027,xz-utils,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-167e54ab6c1b223a3ac4f13b3e9dae28,xz-utils,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+postgres,SPDXRef-Package-df93bfb948eb4161aa86a8bd48b56b46,z3,4.8.12-3.1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+postgres,SPDXRef-Package-17df13004e38571ec00b0da4a87a1a97,zlib1g,1:1.2.13.dfsg-1,Zlib,NOASSERTION
+postgres,SPDXRef-Package-39e58fb03f6843420ff9d8c5b8a63f07,zlib,1:1.2.13.dfsg-1,Zlib,NOASSERTION
+postgres,SPDXRef-Package-d2b89c770d527c6a5a3f3015b8d70d48,zstd,1.5.4+dfsg2-5+deb12u1,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+postgres,SPDXRef-Package-4bc6ddc36fa9bedec6c2b902306d3338,github.com/moby/sys/user,0.4.1,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-8d8312860d34e039c38149217271df46,github.com/tianon/gosu,1.20.0,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-c4adfad9db678388c5c7151ed7c1991a,golang.org/x/sys,0.1.0,NOASSERTION,NOASSERTION
+postgres,SPDXRef-Package-f55a3cb25f6156acd722fb4a618f10d4,stdlib,1.24.6,BSD-3-Clause,NOASSERTION
+postgres,SPDXRef-Package-433abc6cd17529dc3d5d3e2bcf98a9c9,stdlib,1.24.6,BSD-3-Clause,NOASSERTION
+postgres,SPDXRef-Package-22c99503550631ccba5786e6b0998e36,stdlib,1.24.6,BSD-3-Clause,NOASSERTION
+postgres,SPDXRef-Package-0d5d50b168f20107b7f69ce5650a032b,stdlib,1.24.6,BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-DocumentRoot,sbom,,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-dd04b91bd6dae853653060098258e962,abseil,20240722.0-4,Apache-2.0,NOASSERTION
+nginx,SPDXRef-Package-93bd1c920854d3ea54091f1460ba6798,acl,2.3.2-2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-7c2bb373ed884561cdbda6b64dcaa8df,aom,3.12.1-1+deb13u1,BSD-2-Clause OR BSD-3-Clause OR ISC,NOASSERTION
+nginx,SPDXRef-Package-11b8b1fcb9657ec3cb6c29a5e0815215,apt,3.0.4,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR curl,NOASSERTION
+nginx,SPDXRef-Package-4071db2ba67968632ef80ba78a0aa74a,attr,1:2.5.2-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-08fb813f522fcf25adb8bf94e7ae224a,audit,1:4.0.2-2+deb13u1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-53abf669650b916cf4ca769764a51190,base-files,13.8+deb13u8,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-2c3f88677ad431593367af04c038ea5b,base-passwd,3.6.7,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-24d3b1eb3aea15a9c84af7af01b1e041,bash,5.2.37-2+b10,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e,NOASSERTION
+nginx,SPDXRef-Package-0ee6107a121f44f0413cb8b454847e4f,brotli,1.1.0-2+deb13u1,MIT,NOASSERTION
+nginx,SPDXRef-Package-98a222a98b4c83fc567c61bdc1b5dbfa,bsdutils,1:2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-c9fbb1e6159fd2f3708cd103cda4f593,bzip2,1.0.8-6,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-b0862041a5f996157c74bc11cd0c907a,ca-certificates,20250419+deb13u1,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0,NOASSERTION
+nginx,SPDXRef-Package-81ff56ccef416310950723196baeabb9,cdebconf,0.280,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-e06ca5ca1b19314aa5268c5a7e297742,coreutils,9.7-3,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC,NOASSERTION
+nginx,SPDXRef-Package-81730a216fa42433252aa05a1b73ed23,curl,8.14.1-2+deb13u7,BSD-3-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR OLDAP-2.8 OR X11 OR curl,NOASSERTION
+nginx,SPDXRef-Package-5b2643f6d55b408704ceee4f171258bb,cyrus-sasl2,2.1.28+dfsg1-9,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD,NOASSERTION
+nginx,SPDXRef-Package-1e28e26d24b628f89a06f1dfdb406edb,dash,0.5.12-12,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-e2d926126572d1373dc27ec82973612b,dav1d,1.5.1-1,BSD-2-Clause OR ISC,NOASSERTION
+nginx,SPDXRef-Package-2bb6caac75a6f4cabfc0d78016a8ebe1,db5.3,5.3.28+dfsg2-9,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-5e0124d66015307aa6f05eb1be5f5ea9,debconf,1.5.91,BSD-2-Clause,NOASSERTION
+nginx,SPDXRef-Package-3cd69302188ba1aa89f1e2aef1a9bc2f,debian-archive-keyring,2025.1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-8535194951c4cf118f18adb326161c72,debianutils,5.23.2,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL,NOASSERTION
+nginx,SPDXRef-Package-cde4da818c0e9c49e351a818c63522c0,diffutils,1:3.10-4,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+nginx,SPDXRef-Package-8346c4c73751a9401db8c46d28116490,dpkg,1.22.22,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-5b9b21e95706808312aaf72e5f9b0119,e2fsprogs,1.47.2-3,0BSD OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+nginx,SPDXRef-Package-72417450b099d9aed030f11c2792e712,expat,2.9.0-1~deb13u1,MIT,NOASSERTION
+nginx,SPDXRef-Package-869a1ff455854013d3f257360a154782,findutils,4.10.0-3,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+nginx,SPDXRef-Package-3fa9fdfcb036daf8d03567e097bc564a,fontconfig-config,2.15.0-2.3,HPND-sell-variant,NOASSERTION
+nginx,SPDXRef-Package-87a5c12c9adf8b06794fed303982ff28,fontconfig,2.15.0-2.3,HPND-sell-variant,NOASSERTION
+nginx,SPDXRef-Package-7db31594b6a8eb7daf12ba1fc0260422,fonts-dejavu-core,2.37-8,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-71da34ef6e404da68839fdedc1367209,fonts-dejavu-mono,2.37-8,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-4a5c7fe4375aa63f297996012f886dfb,fonts-dejavu,2.37-8,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-613f3c5840a6341972038ef297b1163d,freetype,2.13.3+dfsg-1+deb13u2,BSD-3-Clause OR BSL-1.0 OR FSFAP OR FTL OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-Modern-Variant OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-26ab7fa49a859230998e229455240cb5,gcc-14-base,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only,NOASSERTION
+nginx,SPDXRef-Package-7f7e7b711aaaa224d1ab3f6e22951c64,gcc-14,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only,NOASSERTION
+nginx,SPDXRef-Package-4351f37de69719364448e91e44ff396c,geoip,1.6.12-11.2~deb13u1,ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-f46daed8612e975bf656ff2837f37ae9,gettext-base,0.23.1-2,GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-6cd5fd17d5e604f34b6c73d7ca6498fd,gettext,0.23.1-2,GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-062fb590c84ecd19da82ae3c6154ac83,glibc,2.41-12+deb13u5,BSD-2-Clause OR BSL-1.0 OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR SunPro OR Unicode-DFS-2016,NOASSERTION
+nginx,SPDXRef-Package-d71fcd6c8105140a776255c3d6a91e66,gmp,2:6.3.0+dfsg-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-6ea1c51b45f5bb0ce9c23a29bf9d2551,gnutls28,3.8.9-3+deb13u4,Apache-2.0 OR BSD-3-Clause OR FSFAP OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only,NOASSERTION
+nginx,SPDXRef-Package-be2a9e0ee1bf64d0ced318cbb7b5f823,grep,3.11-4,GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-9938892a137bfce6f8ea7aa6f8da8e4a,gzip,1.13-1+deb13u1,GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-349f1ff89a2b95019eaf0a1e08d5687f,hostname,3.25,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-1affcc4058a3c992c9f585e296888d5d,init-system-helpers,1.69~deb13u1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-438733d5db3934fbc34d79f9b257620b,jbigkit,2.1-6.1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-cab959689052af0d17786d0663b329eb,keyutils,1.6.3-6,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-9fc91a92077cc0ef851a8f62e32744d3,krb5,1.21.3-5+deb13u2,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-310aebad0eb824470844b7caabfcdcee,lerc,4.0.0+ds-5,Apache-2.0,NOASSERTION
+nginx,SPDXRef-Package-4822342b8dfadaa44223e54698249cfc,libabsl20240722,20240722.0-4,Apache-2.0,NOASSERTION
+nginx,SPDXRef-Package-d09926acae3d2b8539232c2a1c3cd828,libacl1,2.3.2-2+b1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-477ccf87c911f516867e2c43c351c652,libaom3,3.12.1-1+deb13u1,BSD-2-Clause OR BSD-3-Clause OR ISC,NOASSERTION
+nginx,SPDXRef-Package-05e2bb53eca9dc67ae67f6bf699871e4,libapt-pkg7.0,3.0.4,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR curl,NOASSERTION
+nginx,SPDXRef-Package-24b6135493750eab7330a4a6fb1db47f,libattr1,1:2.5.2-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-f914a4afd9ee4c898743bda1345c2861,libaudit-common,1:4.0.2-2+deb13u1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-b14c869e3662c91ade3e6252ec462025,libaudit1,1:4.0.2-2+deb13u1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-fe0eda2fa212ee251547b3ced768b206,libavif16,1.2.1-1.2,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR CC0-1.0 OR MIT,NOASSERTION
+nginx,SPDXRef-Package-a02f1fe34e82cfeef3aecca8912f0e71,libavif,1.2.1-1.2,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR CC0-1.0 OR MIT,NOASSERTION
+nginx,SPDXRef-Package-7c5b746b26a8b9ee0baadca88afe869f,libblkid1,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-f0b938ededf2e361b79bfb74b05b96bc,libbrotli1,1.1.0-2+deb13u1,MIT,NOASSERTION
+nginx,SPDXRef-Package-7acf1809036e5d1e1db43f4702373af1,libbsd0,0.12.2-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+nginx,SPDXRef-Package-05fa858ed0667a419713313cb4524f24,libbsd,0.12.2-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+nginx,SPDXRef-Package-37c5d908ac1f02b5bd07591a6d352d35,libbz2-1.0,1.0.8-6,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-6f402813fc311a09e14dcdbc073d48bc,libc-bin,2.41-12+deb13u5,BSD-2-Clause OR BSL-1.0 OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR SunPro OR Unicode-DFS-2016,NOASSERTION
+nginx,SPDXRef-Package-dc1ee2e9e5608ff3b2ac6bba1426d1b6,libc6,2.41-12+deb13u5,BSD-2-Clause OR BSL-1.0 OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR SunPro OR Unicode-DFS-2016,NOASSERTION
+nginx,SPDXRef-Package-db9759b70955975b4d673703a946ee03,libcap-ng0,0.8.5-4+b1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-d8a81eed5a6f1a08658a9911cbd417bd,libcap-ng,0.8.5-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-fec3956e1fecb5860a4291876bc4d83d,libcap2,1:2.75-10+deb13u1+b3,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-d23decd0c13b9e2b8f3be0ecb3b1b619,libcom-err2,1.47.2-3+b12,0BSD OR Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+nginx,SPDXRef-Package-8341623ee4bae47746631f18ceda8c57,libcrypt1,1:4.4.38-1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-5668bf3c2e30eefc92053fd3d3a62655,libcurl4t64,8.14.1-2+deb13u7,BSD-3-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR OLDAP-2.8 OR X11 OR curl,NOASSERTION
+nginx,SPDXRef-Package-97cce1a85bd8f53c63a52490306e054b,libdav1d7,1.5.1-1,BSD-2-Clause OR ISC,NOASSERTION
+nginx,SPDXRef-Package-ae19ac1d15bda68c4aa5e90461209251,libdb5.3t64,5.3.28+dfsg2-9,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-77220dd235aa6bd98cba5b8e6e656ccb,libde265-0,1.1.3-0+deb13u1,BSD-4-Clause-UC OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-9713df91325cda329d6dd7a761a9918f,libde265,1.1.3-0+deb13u1,BSD-4-Clause-UC OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-949fdc9e8d9ab05ba7eca0b9de042b61,libdebconfclient0,0.280,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-cba3a88984ef7db800d889245eb9a6a4,libdeflate0,1.23-2,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-d1eb33b03677df8f796e79f6885179a6,libdeflate,1.23-2,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-b993058f2aa19723ad2272c2581644da,libedit2,3.1-20250104-1,BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-4dda806c7222032e192982b9718f6a53,libedit,3.1-20250104-1,BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-3ef34da3f2f5c5c945b53c678b0f996c,libexpat1,2.9.0-1~deb13u1,MIT,NOASSERTION
+nginx,SPDXRef-Package-468d9f9f055a951e0a6695b99450f166,libffi8,3.4.8-2,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,NOASSERTION
+nginx,SPDXRef-Package-d6b2335fd91c0556d1f07350a7c062c2,libffi,3.4.8-2,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,NOASSERTION
+nginx,SPDXRef-Package-cdaa92684a192a1a84e6cf495f70d218,libfontconfig1,2.15.0-2.3,HPND-sell-variant,NOASSERTION
+nginx,SPDXRef-Package-83793f6eeb40cd57fb51942c27e0fc28,libfreetype6,2.13.3+dfsg-1+deb13u2,BSD-3-Clause OR BSL-1.0 OR FSFAP OR FTL OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-Modern-Variant OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-998f8a40efc035a583124625c970dc86,libgav1-1,0.19.0-3+b1,Apache-2.0 OR BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-91470c81bc1bcd633f645d67d580deeb,libgav1,0.19.0-3,Apache-2.0 OR BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-7757e41348fbb4eb165d971e24aefb74,libgcc-s1,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only,NOASSERTION
+nginx,SPDXRef-Package-c617bd100fe62292e4317284703bfb2b,libgcrypt20,1.11.0-7+deb13u1,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-81a995d075ebb9e3b357573ff1934233,libgd2,2.3.3-14~deb13u3,BSD-3-Clause OR GD OR GPL-2.0-only OR GPL-2.0-or-later OR HPND OR MIT OR Xfig,NOASSERTION
+nginx,SPDXRef-Package-0eb9a9952bc428b02a9330e54a08b9b0,libgd3,2.3.3-14~deb13u3,BSD-3-Clause OR GD OR GPL-2.0-only OR GPL-2.0-or-later OR HPND OR MIT OR Xfig,NOASSERTION
+nginx,SPDXRef-Package-4f9a9c8d8c31b68ba8aa41c98deb00a2,libgeoip1t64,1.6.12-11.2~deb13u1,ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-48ba69ad745be2c92c48b2486359ec99,libgmp10,2:6.3.0+dfsg-3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-fee44d165770041470063297205e8c24,libgnutls30t64,3.8.9-3+deb13u4,Apache-2.0 OR BSD-3-Clause OR FSFAP OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only,NOASSERTION
+nginx,SPDXRef-Package-3d585bdb930c7b1e176e687025468755,libgomp1,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only,NOASSERTION
+nginx,SPDXRef-Package-299cceae2945faf3a5cb3826a0195cd5,libgpg-error0,1.51-4,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-9270e984d35d69d3d630774c13b7dc85,libgpg-error,1.51-4,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-869e5edd7de1a41a0ae6f3196f10a6f4,libgssapi-krb5-2,1.21.3-5+deb13u2,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-00d250ec24af80c6bc9420646f145024,libheif-plugin-dav1d,1.23.6-2~deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-8d921963f431da63b77019c488b425d8,libheif-plugin-libde265,1.23.6-2~deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-b7339a761ac3b9846e834bad44c22333,libheif1,1.23.6-2~deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-f7ef8e4eaca370af757ccace21f7b68c,libheif,1.23.6-2~deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC OR BSL-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-c5a9e256ad282929551b3915013fc38c,libhogweed6t64,3.10.1-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-de9ef27ebfe451fcc131864fa9af7d8f,libidn2-0,2.3.8-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-5a946c3a103fdf7b6538f2842c0bfe09,libidn2,2.3.8-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-210cfa9bd5269c93319af7930a0d4da6,libimagequant0,2.18.0-1+b2,GPL-3.0-only OR GPL-3.0-or-later OR MIT,NOASSERTION
+nginx,SPDXRef-Package-f46ab10a940aad3816e27f214a514db7,libimagequant,2.18.0-1,GPL-3.0-only OR GPL-3.0-or-later OR MIT,NOASSERTION
+nginx,SPDXRef-Package-944112f4214f78cb0b1cebd4a44226b6,libjbig0,2.1-6.1+b2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-14f6d701d64e79e9f7e0ea1aa592c832,libjpeg-turbo,1:2.1.5-4,BSD-3-Clause OR NTP OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-4409298878dd840795fdb294909d0d6a,libjpeg62-turbo,1:2.1.5-4,BSD-3-Clause OR NTP OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-1b0793994b2e27ad6010d13d957cad80,libk5crypto3,1.21.3-5+deb13u2,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-bdc625aa5b20f3b3329a669330a4809f,libkeyutils1,1.6.3-6,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-199f24998457276ce00ae0c4dd5009df,libkrb5-3,1.21.3-5+deb13u2,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-354edf1263bf27fedcf0806bb2c25801,libkrb5support0,1.21.3-5+deb13u2,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-5602d79dfa5f96c4a419404370671a4e,liblastlog2-2,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-cf45c683c6a61c5169c3e1e5853d0ed4,libldap2,2.6.10+dfsg-1,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-534ef5f37fd4c5fcd2687260aceeaa77,liblerc4,4.0.0+ds-5,Apache-2.0,NOASSERTION
+nginx,SPDXRef-Package-40dc8ad2d3f1c0d51d83ce2cb7275097,liblz4-1,1.10.0-4,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-ebda21668d90ae954875797df419cf1f,liblzma5,5.8.1-1+deb13u2,0BSD OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-e60638ed22baa7feec132360952543d2,libmd0,1.1.0-2+b1,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+nginx,SPDXRef-Package-d37f35e75540324e214bb7b269c616a7,libmd,1.1.0-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+nginx,SPDXRef-Package-ee48c6cf7afdabaa7eba6814e75f2cbb,libmount1,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-bdc18f92cd0da6f5083d2ceea4a85cdd,libnettle8t64,3.10.1-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-a7dd45036d6e1ded7379da85f27aa91b,libnghttp2-14,1.64.0-1.1+deb13u2,BSD-2-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,NOASSERTION
+nginx,SPDXRef-Package-8228cca7910f679ecc0f94d3ba269c71,libnghttp3-9,1.8.0-1,FSFAP OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,NOASSERTION
+nginx,SPDXRef-Package-edc08764ddf312b89a660dadc4a34498,libp11-kit0,0.25.5-3,Apache-2.0 OR BSD-3-Clause OR FSFAP OR FSFULLR OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later OR X11,NOASSERTION
+nginx,SPDXRef-Package-2b9c01a24f96bc991c70c07b0b288e1a,libpam-modules-bin,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-e2fad71055ba2ac1079c725aa4d5b42c,libpam-modules,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-4755d2e4fb2b18e8f9257e194b90a8c5,libpam-runtime,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-f635b3896bb566b3bfbf852953aaa416,libpam0g,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-a0fd9ae43429721814a2123468090052,libpcre2-8-0,10.46-1~deb13u3,BSD-2-Clause OR BSD-3-Clause OR X11,NOASSERTION
+nginx,SPDXRef-Package-09c90a240543c799d87414a8b79e46ba,libpng1.6,1.6.48-1+deb13u6,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR Libpng,NOASSERTION
+nginx,SPDXRef-Package-1b5d9095124d5dc4832fe477d4286d40,libpng16-16t64,1.6.48-1+deb13u6,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR Libpng,NOASSERTION
+nginx,SPDXRef-Package-6a3d59ffafab371fc3704566633e8f44,libpsl5t64,0.21.2-1.1+b1,MIT,NOASSERTION
+nginx,SPDXRef-Package-319ffcbdfdc76abca873967be9281402,libpsl,0.21.2-1.1,MIT,NOASSERTION
+nginx,SPDXRef-Package-51d16b5803298640495bad6781a5a8ea,librav1e0.7,0.7.1-9+b2,BSD-2-Clause OR ISC,NOASSERTION
+nginx,SPDXRef-Package-9be9deed11fd6ba309f1b97142b6ed9f,librtmp1,2.4+20151223.gitfa8646d.1-2+b5,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-8076dc2d0113621ebf948da45011b96c,libsasl2-2,2.1.28+dfsg1-9,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD,NOASSERTION
+nginx,SPDXRef-Package-654d99b7a7e6ca38d99ac01c4957605a,libsasl2-modules-db,2.1.28+dfsg1-9,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD,NOASSERTION
+nginx,SPDXRef-Package-f61e7cd4f523785e846a81f3721fcc51,libseccomp2,2.6.0-2,LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-3288b671e27cd591730d3c825fbffe28,libseccomp,2.6.0-2,LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-d1a0d2ee4302634368ffdc589b051d62,libselinux1,3.8.1-1,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-f58852f5537d4e85667d6dc362c1dbd0,libselinux,3.8.1-1,GPL-2.0-only,NOASSERTION
+nginx,SPDXRef-Package-51840d28384be8f75270e4324997a514,libsemanage-common,3.8.1-1,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-36f5ae8417ac9a47d149d7741d9b1287,libsemanage2,3.8.1-1,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-0ef8bdb0a9aba50f238b4e932dc45b89,libsemanage,3.8.1-1,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-c08052a2d4b6c54d99f1533b46d4bd28,libsepol2,3.8.1-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-58d568dec02f159a4dcf45662c75c5a2,libsepol,3.8.1-1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-5d4b7e57ff67d859887b88744330b1d8,libsharpyuv0,1.5.0-0.1,Apache-2.0 OR BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-45d581546495d8deeb83add933a1e6f4,libsmartcols1,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-810e9cd478339b7568af00187f3bfa19,libsqlite3-0,3.46.1-7+deb13u2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-e4ee75af54d3eec2e6466999958754b8,libssh2-1t64,1.11.1-1+deb13u2,ISC,NOASSERTION
+nginx,SPDXRef-Package-50dd406bcf7c41aa390f43f91ebed51a,libssh2,1.11.1-1+deb13u2,ISC,NOASSERTION
+nginx,SPDXRef-Package-b03271076d038986ad7804ffba5db416,libssl3t64,3.5.10-1~deb13u1,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-5bb59cc08e09d2d13581a4d6a603a8dd,libstdc++6,14.2.0-19,GFDL-1.2-only OR GPL-3.0-only,NOASSERTION
+nginx,SPDXRef-Package-754feb7d3959ef6ee3d581c075a8e45d,libsvtav1enc2,2.3.0+dfsg-1,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Clear OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-66ec437694ae794a102c12b8c1b041b2,libsystemd0,257.13-1~deb13u1,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-14032920ea11f59762f79848c7583b2e,libtasn1-6,4.20.0-2+deb13u1,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-1ccefcb43862015f6a1f9c3f8bb886f6,libtiff6,4.7.0-3+deb13u3,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-9e3acb9bd967a963b2b0956a83e4879d,libtinfo6,6.5+20250216-2,BSD-3-Clause OR X11,NOASSERTION
+nginx,SPDXRef-Package-68cece2973d96409e1a5518e0b5ff6a8,libudev1,257.13-1~deb13u1,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-1e098212a6b50dd03733adeb376ceeec,libunistring5,1.3-2,BSD-3-Clause OR GFDL-1.2-or-later OR GFDL-1.3-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR Unicode-DFS-2016 OR X11,NOASSERTION
+nginx,SPDXRef-Package-24f4c6f36fac82eff862bbfc1ccd103d,libunistring,1.3-2,BSD-3-Clause OR GFDL-1.2-or-later OR GFDL-1.3-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR Unicode-DFS-2016 OR X11,NOASSERTION
+nginx,SPDXRef-Package-146f5f43a46bf74dfd5de9e3a4e75739,libuuid1,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-a66ad868f1f2f89ee4c38e6d80179fdb,libwebp7,1.5.0-0.1,Apache-2.0 OR BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-be05e042d79da13f59b29dd7992b487e,libwebp,1.5.0-0.1,Apache-2.0 OR BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-423c73626a6b46459a041925adc8ac14,libx11-6,2:1.8.12-1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT,NOASSERTION
+nginx,SPDXRef-Package-2b4aa37dae583e000b7383df64791c59,libx11-data,2:1.8.12-1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT,NOASSERTION
+nginx,SPDXRef-Package-6c5c703255768d20da47017a1898a4fd,libx11,2:1.8.12-1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT,NOASSERTION
+nginx,SPDXRef-Package-29e0f83d94aafd2a0bfc560d9c062baa,libxau6,1:1.0.11-1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-940868e037aa1b1866a6188aaacb64e5,libxau,1:1.0.11-1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-11751c0c496a59ede5461cd74526aaea,libxcb1,1.17.0-2+b1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-861ea965cca39fa4a3a31756c28acedd,libxcb,1.17.0-2,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-cb4eefb88ee7e7cb40918d848299286f,libxcrypt,1:4.4.38-1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-73d335e890bf1cb5688dcd7b003618ce,libxdmcp6,1:1.1.5-1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-e8d8b3cf5ae728f5f6286198b1a9db72,libxdmcp,1:1.1.5-1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-dc359a15b2d5a6ee76406b513bacb847,libxml2,2.12.7+dfsg+really2.9.14-2.1+deb13u3,ISC,NOASSERTION
+nginx,SPDXRef-Package-4be3b8890e0c60c4ad71a3b1fb38234c,libxpm4,1:3.5.17-1+deb13u1,MIT,NOASSERTION
+nginx,SPDXRef-Package-a0c254c1420eb8527c592b11b2c73188,libxpm,1:3.5.17-1+deb13u1,MIT,NOASSERTION
+nginx,SPDXRef-Package-b2db86c351665a3051b0068c25549d6c,libxslt1.1,1.1.35-1.2+deb13u3,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-a9b32623e8044056aa91ec1ad16e806f,libxslt,1.1.35-1.2+deb13u3,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-eb12cc362f1bad39d9b18796a4e64c8a,libxxhash0,0.8.3-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-a8c5c7d651ee6b286af761a7a7bbc669,libyuv0,0.0.1904.20250204-1,BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-5f81ba28b0f96d7fccf39a2dd1f5dc37,libyuv,0.0.1904.20250204-1,BSD-3-Clause,NOASSERTION
+nginx,SPDXRef-Package-e56f5a900043acad2268b5e7258ef4fc,libzstd1,1.5.7+dfsg-1,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-98a1a0dc5f1ccffceedb4e80f6538d39,libzstd,1.5.7+dfsg-1,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-df64415e6efeffe8406d3498bcfd2efc,login.defs,1:4.17.4-2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-0505a06a4b889dd547458d9724459912,login,1:4.16.0-2+really2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-2b601c6a0e86e80fea172ec2d083c246,lz4,1.10.0-4,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-adc2ae95963d9b9aeaf99d73d6bda1c0,mawk,1.3.4.20250131-1,CC-BY-3.0 OR GPL-2.0-only OR X11,NOASSERTION
+nginx,SPDXRef-Package-c2802d403200b9c95e7f616541f54756,mount,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-d7e0be9a80ac513a19c68bfa4cfab6da,ncurses-base,6.5+20250216-2,BSD-3-Clause OR X11,NOASSERTION
+nginx,SPDXRef-Package-f10dd27e0a7c860d3d51a2bab554c575,ncurses-bin,6.5+20250216-2,BSD-3-Clause OR X11,NOASSERTION
+nginx,SPDXRef-Package-94e1206f70525f46db46e865c625226a,ncurses,6.5+20250216-2,BSD-3-Clause OR X11,NOASSERTION
+nginx,SPDXRef-Package-9b06a5d701a2dc4169712ed7e2066c65,nettle,3.10.1-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-9ded42180b4ddb7d5e874e06a7710f05,nghttp2,1.64.0-1.1+deb13u2,BSD-2-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,NOASSERTION
+nginx,SPDXRef-Package-26ff8bbd6aefed43d44ef9c507cc62c2,nghttp3,1.8.0-1,FSFAP OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,NOASSERTION
+nginx,SPDXRef-Package-965dc187a00061270cd668e81b2460bd,nginx-module-acme,1.30.9+0.4.2-1~trixie,Apache-2.0,NOASSERTION
+nginx,SPDXRef-Package-5494e346b997074fc25cbc2d64f63ca6,nginx-module-geoip,1.30.9-1~trixie,BSD-2-Clause,NOASSERTION
+nginx,SPDXRef-Package-ab087dab2ae74a8e7b1b401c4eb1f141,nginx-module-image-filter,1.30.9-1~trixie,BSD-2-Clause,NOASSERTION
+nginx,SPDXRef-Package-759fc3f53467d422d16a5eecea6fa777,nginx-module-njs,1.30.9+1.0.2-1~trixie,BSD-2-Clause,NOASSERTION
+nginx,SPDXRef-Package-a3bb74972729d7aa306356bcac04f264,nginx-module-xslt,1.30.9-1~trixie,BSD-2-Clause,NOASSERTION
+nginx,SPDXRef-Package-1966769010f272095446d99df6bf71e9,nginx,1.30.9-1~trixie,BSD-2-Clause,NOASSERTION
+nginx,SPDXRef-Package-9c3f83011ba4a39fd7190c484b8be09c,openldap,2.6.10+dfsg-1,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-e1d9cb19c1810adb275e45930cec070c,openssl-provider-legacy,3.5.10-1~deb13u1,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-efa5a7ee8f7a973ebe982e7befc78e8f,openssl,3.5.10-1~deb13u1,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-761fa282c31eb55a0a6fb5607676bd66,p11-kit,0.25.5-3,Apache-2.0 OR BSD-3-Clause OR FSFAP OR FSFULLR OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later OR X11,NOASSERTION
+nginx,SPDXRef-Package-df9be288a38e8fef45ce5cbffda05d3a,pam,1.7.0-5,BSD-3-Clause OR Beerware OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-ec48f1546ec934252547fbb776fc8afd,passwd,1:4.17.4-2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-05d34228d34776e740c0c5b4f6677b76,pcre2,10.46-1~deb13u3,BSD-2-Clause OR BSD-3-Clause OR X11,NOASSERTION
+nginx,SPDXRef-Package-44589ba2a33d3f24681e446083c4cba5,perl-base,5.40.1-6+deb13u1,Artistic-2.0 OR BSD-3-Clause OR FSFAP OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-f5634933449b721284bf1e731f4a1d67,perl,5.40.1-6+deb13u1,Artistic-2.0 OR BSD-3-Clause OR FSFAP OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+nginx,SPDXRef-Package-c1a23a50a95132dfe2b06c2c6c2117bc,rtmpdump,2.4+20151223.gitfa8646d.1-2,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+nginx,SPDXRef-Package-391ba48cae961174f88f3347c8f5b6f1,rust-rav1e,0.7.1-9,BSD-2-Clause OR ISC,NOASSERTION
+nginx,SPDXRef-Package-7ed7ec2eb9aa83ec81ef0457ec0b3213,rust-sequoia-sqv,1.3.0-3,LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-38adcdd62edaa4a3fb2be02dd6b7722b,sed,4.9-2+deb13u1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11,NOASSERTION
+nginx,SPDXRef-Package-4ac6b4d63150802b6b44793088a3fd51,shadow,1:4.17.4-2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-8491152f0db676f7ecdd9f3b60802986,sqlite3,3.46.1-7+deb13u2,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-f5167d4f8ef0a2d3cd4bc8876f8f2e4a,sqv,1.3.0-3+b2,LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-931406a26dbf46126d27e95c91f23df9,svt-av1,2.3.0+dfsg-1,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Clear OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-0819da928b9db20b63e0759e891bd816,systemd,257.13-1~deb13u1,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-cc5987b162950271528456cefbef2354,sysvinit-utils,3.14-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-b93822c63ad7944986d18ad15fb6d115,sysvinit,3.14-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-50409e283c60292ab0e370d790c263dc,tar,1.35+dfsg-3.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-30d8cdea223fb749157495bc0aa10b36,tiff,4.7.0-3+deb13u3,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-09709ac45be4f1c9edf2129db2f070ca,tzdata,2026f-0+deb13u1,NOASSERTION,NOASSERTION
+nginx,SPDXRef-Package-25a021056e1e3c800e13e14bfe12690d,util-linux,2.41.5-0+deb13u1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-40bceca5070cfa30065766d28046a71e,xxhash,0.8.3-2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+nginx,SPDXRef-Package-f9904aad75250b73dedce7fdc193ff5a,xz-utils,5.8.1-1+deb13u2,0BSD OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+nginx,SPDXRef-Package-3eefb01faf36303f211029f6b28f571a,zlib1g,1:1.3.dfsg+really1.3.1-1+deb13u1,Zlib,NOASSERTION
+nginx,SPDXRef-Package-51d03813f36a39b9b1a5f448a38646c1,zlib,1:1.3.dfsg+really1.3.1-1+deb13u1,Zlib,NOASSERTION
+nginx,SPDXRef-Package-602f77293ae8cb0f06d1405c5de9083f,libintl/libintl,0.23.1,NOASSERTION,NOASSERTION
+node,SPDXRef-DocumentRoot,sbom,,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-e6e1344f713e84156b5b96513fc8274e,acl,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-959e5f87c3d602707ea4c992d7e53fcd,adduser,3.134,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-7a91eb23d78ae16da8aaba47f76da27d,apt,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-66e4df6a0d1d5da6451ddf5c4f12fb0f,attr,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-a3dd5b59abf7379681d97eef7b8c34d9,audit,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-bddec28fb21ef7c4d6495a08dfef1a6b,base-files,12.4+deb12u15,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-1642f2cee178b4ab3bfc77c06860f940,base-passwd,3.6.1,GPL-2.0-only,NOASSERTION
+node,SPDXRef-Package-f38b11e0835c33642ab059815caea8e2,bash,5.2.15-2+b13,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e,NOASSERTION
+node,SPDXRef-Package-98b34f24b0901f3fffe4aa5743c14667,bsdutils,1:2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-b191bdade9f62d9a989c2db21411aae8,bzip2,1.0.8-5,GPL-2.0-only,NOASSERTION
+node,SPDXRef-Package-f02e0a1146370ab93aa90b9f80bcd906,cdebconf,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-f652a11ee6d5c08a981b1f96a7ce50ba,coreutils,9.1-1,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC,NOASSERTION
+node,SPDXRef-Package-763a1c0107d55e0a7e855b6d923d236a,dash,0.5.12-2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-772d9141cc9ebeac7fd79ea46add00e9,db5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,NOASSERTION
+node,SPDXRef-Package-c73dcb445e1ee1fc47f656ee6d752261,debconf,1.5.82,BSD-2-Clause,NOASSERTION
+node,SPDXRef-Package-fdbd0f39d72f6210d9ed1865ef353ea9,debian-archive-keyring,2023.3+deb12u2,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-78024a33d2dab6f5997b76997385c616,debianutils,5.7-0.5~deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL,NOASSERTION
+node,SPDXRef-Package-61cdb5c01cf9612b26b879ff7d4114da,diffutils,1:3.8-4,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+node,SPDXRef-Package-fa93139b4c53f9f8dedd697a2826881d,dpkg,1.21.23,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-495661ce522b8269f2911e65f6ee9148,e2fsprogs,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+node,SPDXRef-Package-47c681df0a920b062d409b9d3ce06cb8,e2fsprogs,1.47.0-2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+node,SPDXRef-Package-b1ad5d58b2146e0341f88202670ec1a0,findutils,4.9.0-4,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,NOASSERTION
+node,SPDXRef-Package-0a3cd4006e13f4ac3672a1c622305b80,gcc-12-base,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only,NOASSERTION
+node,SPDXRef-Package-787fabc4c26dd702b4a6de5d82facc1f,gcc-12,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only,NOASSERTION
+node,SPDXRef-Package-398028e97176ebf2898ce9b07b0d5a2b,glibc,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-369ca8ce266d8f729fe652d7fdfc07ff,gmp,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-9c8a05b84341a23801d54f3817b1274b,gnupg2,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-f7919d89812145840541f6b81b2ee433,gnutls28,3.7.9-2+deb12u7,Apache-2.0 OR BSD-3-Clause OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only,NOASSERTION
+node,SPDXRef-Package-6ec8a51316e19f1f0de485c061596d4f,gpgv,2.2.40-1.1+deb12u2,BSD-3-Clause OR CC0-1.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-e4edf29b14a545a831e0646c44ec81be,grep,3.8-5,GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-d5a05e6bd925e8cbe0cbc544294f7302,gzip,1.12-1,GPL-3.0-only OR GPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-015fd954efbb0723c6e780d60f6a6905,hostname,3.23+nmu1,GPL-2.0-only,NOASSERTION
+node,SPDXRef-Package-a74b219b06c64c81915a8f3ece06eb51,init-system-helpers,1.65.2+deb12u1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-ef447de7d634c5f5cfdf4eed88b07065,libacl1,2.3.1-3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-ff37295f2af53f5c1eca93452a7a6852,libapt-pkg6.0,2.6.2,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-391eae51417b26f980cdc1fc5a20cb49,libattr1,1:2.5.1-4,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-e9ce5084927a0de9ab58c949f9435124,libaudit-common,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-8dd9258337c6f0e0ccbd8dac655ce6bb,libaudit1,1:3.0.9-1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-3595433ef0db220b67593a4ab6154225,libblkid1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-a7e409095e89d48050b392a49c176b81,libbz2-1.0,1.0.8-5+b1,GPL-2.0-only,NOASSERTION
+node,SPDXRef-Package-b1e7d6946c6e05a2fb59f5e7a043ed3b,libc-bin,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-c0097d6f78e392e378edbb2523a8128c,libc6,2.36-9+deb12u14,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-6cef181a899a6f1fa683e732b7efdb07,libcap-ng0,0.8.3-1+b3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-281fab11c588a2a0ae5e05630b21659e,libcap-ng,0.8.3-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-0af5b0af416a85b04f14100ba84bbf71,libcap2,1:2.66-4+deb12u3+b1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-8f5cefb428fcea63d3ebcbcf1a2ea378,libcom-err2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+node,SPDXRef-Package-c264d9389fad473fcdadb9de13dc1ffb,libcrypt1,1:4.4.33-2,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-132315599a16a99f1d3e9b29de715b4b,libdb5.3,5.3.28+dfsg2-1,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,NOASSERTION
+node,SPDXRef-Package-76149045df5c6a39cc42e8730ef1b628,libdebconfclient0,0.270,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-70685f15a87ba3a11155168654acd65d,libext2fs2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+node,SPDXRef-Package-29b1e87e6a671b609a79446594a84849,libffi8,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,NOASSERTION
+node,SPDXRef-Package-d778bd0ddcb5b40d437ed0c8c09450d3,libffi,3.4.4-1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,NOASSERTION
+node,SPDXRef-Package-fd65ae72cb0295692e204ac960065afd,libgcc-s1,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only,NOASSERTION
+node,SPDXRef-Package-dc1deced01450da1b9f618c25c971cdb,libgcrypt20,1.10.1-3+deb12u1,GPL-2.0-only,NOASSERTION
+node,SPDXRef-Package-8cd7d1dbbce226f582703955e93d52e1,libgmp10,2:6.2.1+dfsg1-1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-6737915dadee989198f55639fab3f1f3,libgnutls30,3.7.9-2+deb12u7,Apache-2.0 OR BSD-3-Clause OR GFDL-1.3-only OR GPL-3.0-only OR LGPL-3.0-only,NOASSERTION
+node,SPDXRef-Package-31fee4be3ac94813b0f877473803cc51,libgpg-error0,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-0449d89db74dc4d72178c712321a9f39,libgpg-error,1.46-1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-6e98e6a9c5ae87310f61b415e3658361,libhogweed6,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-1ccc798db91b8179c78073cb90c1726e,libidn2-0,2.3.3-1+b1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-5f17d78710e1373098fd8fe5eef05dec,libidn2,2.3.3-1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-b320554f5c0d741baf9659b52e8974d2,liblz4-1,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-f2d61042cca52291ab6db2fe9cd8f6b7,liblzma5,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-c2deb8d52a0c4e58895cc14644118505,libmd0,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+node,SPDXRef-Package-ddfe8ab7fbfc3fe11a66a4150d1f1f30,libmd,1.0.4-2,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,NOASSERTION
+node,SPDXRef-Package-4ae1737ff3d051b2e495184bf997ade8,libmount1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-98d78bb922d967b8379c9a2075ddc652,libnettle8,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-2ebcb21d6068f15e5d164d8e5a975a18,libp11-kit0,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-5179071720c721a57c8bbe07dae69601,libpam-modules-bin,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-0ccde019787cf93830c8d7ba9f1a0a76,libpam-modules,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-e088b1a4456bba1ef0a669b354952035,libpam-runtime,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-30fd16650c46c47fb5a2ec4824e69eea,libpam0g,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-7226ca7f77475b0757c1e2699ae5a2bb,libpcre2-8-0,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11,NOASSERTION
+node,SPDXRef-Package-dd8858d4419291024923a07231af2c87,libseccomp2,2.5.4-1+deb12u1,LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-47a2f591cd5873462e8cf3490ff13e22,libseccomp,2.5.4-1+deb12u1,LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-ce283a25ad6b1028465d4a79be58c9f8,libselinux1,3.4-1+b6,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-f53a9af57aa86ce133fd80db3af024f4,libselinux,3.4-1,GPL-2.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-0e70e1bef980f2277d3e19a92cfe7135,libsemanage-common,3.4-1,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-7f1f8f6b773230fad3b57aa769ce8977,libsemanage2,3.4-1+b5,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-0e7e57363b7a82e47e217ab16352731f,libsemanage,3.4-1,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-0108dc4aab39124445c72bf6373b09d0,libsepol2,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,NOASSERTION
+node,SPDXRef-Package-f0d29d7a8eb43404cb8b138b624350f5,libsepol,3.4-2.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,NOASSERTION
+node,SPDXRef-Package-ca346d53fab3e459fb5bfce905f2956b,libsmartcols1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-9766803ef4e4461a2a7ec0f565f2b170,libss2,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+node,SPDXRef-Package-44ef9fb99ae9839613c048c77e3637e8,libstdc++6,12.2.0-14+deb12u1,GFDL-1.2-only OR GPL-2.0-only OR GPL-3.0-only,NOASSERTION
+node,SPDXRef-Package-5c26d991f8ad2ffa3169663d699355cd,libsystemd0,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-98fb00cd42eb408246971f3ec618ef6d,libtasn1-6,4.19.0-2+deb12u1,GFDL-1.3-only OR GPL-3.0-only OR LGPL-2.1-only,NOASSERTION
+node,SPDXRef-Package-55c134640591707fab5d2e9a7cff4911,libtinfo6,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+node,SPDXRef-Package-6bed74d0d299d992ebfb294d937d3cfc,libudev1,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-495351c301066e600865dcff8127b2dd,libunistring2,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-ce1ab37c77110566b32f701da9d74449,libunistring,1.0-2,GFDL-1.2-only OR GFDL-1.2-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-2488cc493233a475265932c6dac108fc,libuuid1,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-0f4eb8c56aa826b3edd6d3aa952ce3c4,libxcrypt,1:4.4.33-2,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-c949cf7b8f8d6d1c70712c74e297ae44,libxxhash0,0.8.1-1,BSD-2-Clause OR GPL-2.0-only,NOASSERTION
+node,SPDXRef-Package-4755b351a4e48b3adfe1e7ffc3031c7b,libzstd1,1.5.4+dfsg2-5,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+node,SPDXRef-Package-707eac61cdeca02d0daa6083960b58c7,libzstd,1.5.4+dfsg2-5,BSD-3-Clause OR GPL-2.0-only OR Zlib,NOASSERTION
+node,SPDXRef-Package-9ab06f5d71805716fbe82f10634b2d7a,login,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-cd0841013279f9e57fb03ac40396fd4e,logsave,1.47.0-2+b2,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,NOASSERTION
+node,SPDXRef-Package-2b35e6502cab9492b8335329baa858fa,lz4,1.9.4-1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-ffe4919b1c0ff13d5d3b3ed057fc7634,mawk,1.3.4.20200120-3.1,CC-BY-3.0 OR GPL-2.0-only OR X11,NOASSERTION
+node,SPDXRef-Package-0c9d36115d32edea13d881a0bb26b57f,mount,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-f575f56c3ccd774e444796c23d0e54e0,ncurses-base,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+node,SPDXRef-Package-6dc0126efc8d5b7c63ce81eea8515502,ncurses-bin,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+node,SPDXRef-Package-514abb7ca947cf3d7813a6e7679d5b8c,ncurses,6.4-4,BSD-3-Clause OR X11,NOASSERTION
+node,SPDXRef-Package-0f4362d1f95f0f9f05972fc72aa89aa8,nettle,3.8.1-2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-cd85d6ee7bcf82fc1247a66d998733db,p11-kit,0.24.1-2,Apache-2.0 OR BSD-3-Clause OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-890f8d13af082bb66bbaa6714cf01ec4,pam,1.5.2-6+deb12u2,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-d49ad8e50d73cb74aebd84e665f70a82,passwd,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-f8f08d611521336bff2d7545b9680e22,pcre2,10.42-1+deb12u2,BSD-2-Clause OR BSD-3-Clause OR X11,NOASSERTION
+node,SPDXRef-Package-66b3852dd8e84b9e175adb5510f871d4,perl-base,5.36.0-7+deb12u4,Artistic-2.0 OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+node,SPDXRef-Package-7de0d20cb558063b1c77e6ce299175b1,perl,5.36.0-7+deb12u4,Artistic-2.0 OR BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,NOASSERTION
+node,SPDXRef-Package-ab3b47b0b325721bbfc810e9ccdcf712,sed,4.9-1+deb12u1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11,NOASSERTION
+node,SPDXRef-Package-41ab6de96514b7afd7a18169f8920b53,shadow,1:4.13+dfsg1-1+deb12u2,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-b57c4b5ad8754c9ed064799afe121e1d,systemd,252.39-1~deb12u2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-6beaf66676f01a31b171534d65888d98,sysvinit-utils,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only,NOASSERTION
+node,SPDXRef-Package-88488e4ecddb26b8b37f2b8249cea7d1,sysvinit,3.06-4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only,NOASSERTION
+node,SPDXRef-Package-689e1a32bd0b6331060d73244213120d,tar,1.34+dfsg-1.2+deb12u1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,NOASSERTION
+node,SPDXRef-Package-17b256874f3379d66c434230e0cbaec8,tzdata,2026f-0+deb12u1,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-8947aa3f06db72688dc14bb5e2422819,usr-is-merged,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-e397546d7566a728927608f3698b2d6f,usrmerge,37~deb12u1,GPL-2.0-only OR GPL-2.0-or-later,NOASSERTION
+node,SPDXRef-Package-4eb85d2eb1be13b468bac5f7573fe62e,util-linux-extra,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-7bc1409c473d5ca3961ef05a5cfd6759,util-linux,2.38.1-5+deb12u3,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,NOASSERTION
+node,SPDXRef-Package-0e2f5e796b18971eee4862969649c361,xxhash,0.8.1-1,BSD-2-Clause OR GPL-2.0-only,NOASSERTION
+node,SPDXRef-Package-4aa1429621e688197d7d1c58623892e5,xz-utils,5.4.1-1+deb12u2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,NOASSERTION
+node,SPDXRef-Package-360f0c46ae3dd36e4b4834b1663a7067,zlib1g,1:1.2.13.dfsg-1,Zlib,NOASSERTION
+node,SPDXRef-Package-39e58fb03f6843420ff9d8c5b8a63f07,zlib,1:1.2.13.dfsg-1,Zlib,NOASSERTION
+node,SPDXRef-Package-b4af3439e8b63caa7e59aafd8adda952,@isaacs/cliui,8.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-af0d2844460d90df83f5a327302b7826,@isaacs/fs-minipass,4.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-df0fdebbd970d61925697d5cca13c28b,@isaacs/string-locale-compare,1.1.0,ISC,NOASSERTION
+node,SPDXRef-Package-24f4e33b3667caea75edfd24871013ea,@npmcli/agent,3.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-e1aa528e6c1619e79f3738ef051141c7,@npmcli/arborist,8.0.5,ISC,NOASSERTION
+node,SPDXRef-Package-7b633d20b19841238245a75c7b892322,@npmcli/config,9.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-ca9bc2f03f91b8b67f3be7ca69f9c89e,@npmcli/fs,4.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-75984c69b1a746d8114c1e772c39bd16,@npmcli/git,6.0.3,ISC,NOASSERTION
+node,SPDXRef-Package-57d76fe305646a2992a149d8b15eecfd,@npmcli/installed-package-contents,3.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-8ee2d61ae6c6b2efd2282e3ac3b5e7d9,@npmcli/map-workspaces,4.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-568d3a9dc73be2e06a2d5350eebf7dfb,@npmcli/metavuln-calculator,8.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-66819053292b2be86a7a0030587ab856,@npmcli/name-from-folder,3.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-4a33c8755e6673a1edb5c27d59439acc,@npmcli/node-gyp,4.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-8507cf689e96ca5c0f9712ee48e20b2d,@npmcli/package-json,6.2.0,ISC,NOASSERTION
+node,SPDXRef-Package-288e05b518b3bc1900f2dd7af5b8c5b5,@npmcli/promise-spawn,8.0.3,ISC,NOASSERTION
+node,SPDXRef-Package-6065ea40fa9a1f389f7dacacc23a0336,@npmcli/query,4.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-ded37f23403a17d310255cddf23d8922,@npmcli/redact,3.2.2,ISC,NOASSERTION
+node,SPDXRef-Package-ba4df69ff48bb32358de5c92eeeb3f97,@npmcli/run-script,9.1.0,ISC,NOASSERTION
+node,SPDXRef-Package-61530708c33ab2f12db6ed9b270f6cdb,@pkgjs/parseargs,0.11.0,MIT,NOASSERTION
+node,SPDXRef-Package-ee928aff3b2536998943abd8571cfce5,@sigstore/bundle,3.1.0,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-d98fde1c2f5cc3cfa049e5c9ffd33a90,@sigstore/core,2.0.0,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-a7eddb02be589839465fbe12258b4b67,@sigstore/protobuf-specs,0.4.3,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-b40b240686a4c8c41bd73615f3ca96ef,@sigstore/sign,3.1.0,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-06c214e3e73640bad7c7182acf01dae1,@sigstore/tuf,3.1.1,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-fc9d64c6ddb0adeb6752f829d25429b6,@sigstore/verify,2.1.1,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-c6555d352351ef98e02c8193f507ea37,@tufjs/canonical-json,2.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-961e8bbaddd72df2c85143207526e4d7,@tufjs/models,3.0.1,MIT,NOASSERTION
+node,SPDXRef-Package-53cba7651ea7344d923613707d60937e,abbrev,3.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-2a92e16b48ec1cd6ba4873c2641d3d7a,agent-base,7.1.4,MIT,NOASSERTION
+node,SPDXRef-Package-1f038c73831be32b9c6e5449d6ac807b,ansi-regex,5.0.1,MIT,NOASSERTION
+node,SPDXRef-Package-73685f795660b59eeb50d82b38beb7ba,ansi-regex,6.2.2,MIT,NOASSERTION
+node,SPDXRef-Package-e30e851c76a89663ba3331abb833f5ac,ansi-styles,4.3.0,MIT,NOASSERTION
+node,SPDXRef-Package-fb35eea6e4285828a7af0e9fe0727255,ansi-styles,6.2.3,MIT,NOASSERTION
+node,SPDXRef-Package-503b0dd7f1dfcd45c600891a5553c8b6,aproba,2.1.0,ISC,NOASSERTION
+node,SPDXRef-Package-47d737c4583198ca48c0b7f202999373,archy,1.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-4a9f2dbd58a3c425c59c065151de4cf8,balanced-match,1.0.2,MIT,NOASSERTION
+node,SPDXRef-Package-728b1a0c6bab4a7f73f96e806a50f8dd,bin-links,5.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-a59a4990e3cefc416f793ce66e99bac4,binary-extensions,2.3.0,MIT,NOASSERTION
+node,SPDXRef-Package-8547103454e9b6dd685c9025249fcec5,brace-expansion,2.0.2,MIT,NOASSERTION
+node,SPDXRef-Package-d30c59971098197da2675c703963b4ff,cacache,19.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-2dccba846654cc8e0c57d04a452bdfe3,chalk,5.6.2,MIT,NOASSERTION
+node,SPDXRef-Package-6fe18808d3d3bd491018ec4c498a36e5,chownr,3.0.0,BlueOak-1.0.0,NOASSERTION
+node,SPDXRef-Package-0ad8b3fca9dae7f614a8a4d67c337cc9,ci-info,4.4.0,MIT,NOASSERTION
+node,SPDXRef-Package-b89c9ad0b3725a026d9b34c0f17e141b,cidr-regex,4.1.3,BSD-2-Clause,NOASSERTION
+node,SPDXRef-Package-55afbd7272dfc7049817544e07889b0f,cli-columns,4.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-9b995b2e539fc67d0ac7406ede4d50cf,cmd-shim,7.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-e1a89c7595b1fcba5f3c96432a26834a,color-convert,2.0.1,MIT,NOASSERTION
+node,SPDXRef-Package-22a4cd6d3f48a7e62a1a8f48f2a29127,color-name,1.1.4,MIT,NOASSERTION
+node,SPDXRef-Package-49990e985cd684817f640a8be63685c3,common-ancestor-path,1.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-ddf18152fb46b07ea6d292c5aae147c2,corepack,0.37.0,MIT,NOASSERTION
+node,SPDXRef-Package-93a4fa64e68cea583589dd659234b110,cross-spawn,7.0.6,MIT,NOASSERTION
+node,SPDXRef-Package-38ae76c350732f312c0022e012372e52,cssesc,3.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-a3181e669fdc5ff511e479d928d26562,debug,4.4.3,MIT,NOASSERTION
+node,SPDXRef-Package-641c2d3ec94e19457aadef88e860ae84,diff,5.2.2,BSD-3-Clause,NOASSERTION
+node,SPDXRef-Package-9668a027a20f3e57a8e4fe3b95aeddc9,eastasianwidth,0.2.0,MIT,NOASSERTION
+node,SPDXRef-Package-0c41867bbab3b5c9a4b7d4b264fbe89c,emoji-regex,8.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-2ec1367062abca4d5ba21522e01c26f2,emoji-regex,9.2.2,MIT,NOASSERTION
+node,SPDXRef-Package-7bb44ad313aae90b7474f8fac486eaee,encoding,0.1.13,MIT,NOASSERTION
+node,SPDXRef-Package-13f0e9786bd45e04fb92da1672a4d7cd,env-paths,2.2.1,MIT,NOASSERTION
+node,SPDXRef-Package-cf553f3623b0fc93bb39c0340637d070,err-code,2.0.3,MIT,NOASSERTION
+node,SPDXRef-Package-de49b9f986425c949f575ca508cb32fc,exponential-backoff,3.1.3,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-2afe4b3a6cf2876d894121eef9fcbb0a,fastest-levenshtein,1.0.16,MIT,NOASSERTION
+node,SPDXRef-Package-04b6314ebba8991bfe2ee3b65585f1b7,fdir,6.5.0,MIT,NOASSERTION
+node,SPDXRef-Package-3381bae64fe431cdb473eae35c77fd8c,foreground-child,3.3.1,ISC,NOASSERTION
+node,SPDXRef-Package-c76401db6ba2a7990a77bb444524c5bb,fs-minipass,3.0.3,ISC,NOASSERTION
+node,SPDXRef-Package-f5b9a1308835129e21bbc839f9cc73f2,glob,10.5.0,ISC,NOASSERTION
+node,SPDXRef-Package-39e1ef5cb611f199f56ebe02deb053bf,graceful-fs,4.2.11,ISC,NOASSERTION
+node,SPDXRef-Package-773e65bb9dcebfc2a00fe349b7ea2b99,hosted-git-info,8.1.0,ISC,NOASSERTION
+node,SPDXRef-Package-980031db5c89f1e9fd57cf7b83227a91,http-cache-semantics,4.2.0,BSD-2-Clause,NOASSERTION
+node,SPDXRef-Package-5182fdd8a99948951398c911ec8f89e9,http-proxy-agent,7.0.2,MIT,NOASSERTION
+node,SPDXRef-Package-397527cc19b20ba9aa0dfa32fa4c59fe,https-proxy-agent,7.0.6,MIT,NOASSERTION
+node,SPDXRef-Package-48aaecad739a3e0ad265108ae6532cc1,iconv-lite,0.6.3,MIT,NOASSERTION
+node,SPDXRef-Package-966f3881838294c5f3656ef22e366e1a,ignore-walk,7.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-d6944b9f7f183d2689fe8c4b77e8e585,imurmurhash,0.1.4,MIT,NOASSERTION
+node,SPDXRef-Package-81c8eaea4ee3a49f2531fe519ea2be66,ini,5.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-ac8b852e66d29a9287bc1a49e6140db4,init-package-json,7.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-7c92d055f76ea535b0b1207abfae3a6f,ip-address,10.1.0,MIT,NOASSERTION
+node,SPDXRef-Package-6ad00612cbe8c058a7cc38dca460d148,ip-regex,5.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-f2a833617cc997c7aef05e455e8bef63,is-cidr,5.1.1,BSD-2-Clause,NOASSERTION
+node,SPDXRef-Package-b4b398209031fe11ae3bf43353b34f4e,is-fullwidth-code-point,3.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-4ba1a56cb24e865c45805ac97907f4ca,isexe,2.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-50f084296b578a64eefcf30aa5ec48fd,isexe,3.1.5,BlueOak-1.0.0,NOASSERTION
+node,SPDXRef-Package-de5284ecf4e17858904f7f5fb9b4b180,jackspeak,3.4.3,BlueOak-1.0.0,NOASSERTION
+node,SPDXRef-Package-6a5dd44e731a7f1a46d2d94803b21ede,json-parse-even-better-errors,4.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-b342638af98fe367808116e0b07fd60a,json-stringify-nice,1.1.4,ISC,NOASSERTION
+node,SPDXRef-Package-07464432134a56a04fef3665bfa93932,jsonparse,1.3.1,MIT,NOASSERTION
+node,SPDXRef-Package-5ff445e4c3408a48f71b2d112fd0c03f,just-diff-apply,5.5.0,MIT,NOASSERTION
+node,SPDXRef-Package-bfc749aca56fc1983ff4b3778a03d96e,just-diff,6.0.2,MIT,NOASSERTION
+node,SPDXRef-Package-af85e354be092fe9293292d8a642b91d,libnpmaccess,9.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-fc8c237f04ffbe1916ced240f21f3fbf,libnpmdiff,7.0.5,ISC,NOASSERTION
+node,SPDXRef-Package-c1308b5d9e401c33c107143540ce722c,libnpmexec,9.0.5,ISC,NOASSERTION
+node,SPDXRef-Package-1737ff646032713fb63bfe50b1ec87af,libnpmfund,6.0.5,ISC,NOASSERTION
+node,SPDXRef-Package-1003f37f8b91b1f7e733b5b5187ecc8b,libnpmhook,11.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-92cce4999854c6c8202b52af70d74813,libnpmorg,7.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-398d0f95dc1d52496684b52fd83168ad,libnpmpack,8.0.5,ISC,NOASSERTION
+node,SPDXRef-Package-0b6aa0506e21c817767dbe76a9953362,libnpmpublish,10.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-46980846e45cb03de18643e60cd2edfd,libnpmsearch,8.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-c8716de633e60e8fd4c4c3e049ad8c43,libnpmteam,7.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-06e2e1a08a7ef5ff1da3619944e72fcd,libnpmversion,7.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-c3cb7228fa14013b5c7584714e10b483,lru-cache,10.4.3,ISC,NOASSERTION
+node,SPDXRef-Package-e48d09391798765390c4781c1cca70a4,make-fetch-happen,14.0.3,ISC,NOASSERTION
+node,SPDXRef-Package-9208dd5385a769a583e2f593e3959d36,minimatch,9.0.9,ISC,NOASSERTION
+node,SPDXRef-Package-5794a24301887e9b51619d33c3d794ac,minipass-collect,2.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-038784eac6c00d4d56f13dc217801e13,minipass-fetch,4.0.1,MIT,NOASSERTION
+node,SPDXRef-Package-41226afb8a6b8040f3e341b5832a9726,minipass-flush,1.0.5,ISC,NOASSERTION
+node,SPDXRef-Package-d1094b096e7f3e724ba53097abc5c608,minipass-pipeline,1.2.4,ISC,NOASSERTION
+node,SPDXRef-Package-8380a87748e34bd90e4c48907398d315,minipass-sized,1.0.3,ISC,NOASSERTION
+node,SPDXRef-Package-7e758bea714adba5ea1cac93271e094d,minipass,3.3.6,ISC,NOASSERTION
+node,SPDXRef-Package-d0897f9b94e93a0a1cb47f812ceb9859,minipass,7.1.3,BlueOak-1.0.0,NOASSERTION
+node,SPDXRef-Package-968614e44d26a6e395f5b0c09f1fec86,minizlib,3.1.0,MIT,NOASSERTION
+node,SPDXRef-Package-9b79439f81af75ab3e8eca3adee1563a,ms,2.1.3,MIT,NOASSERTION
+node,SPDXRef-Package-dd417c26f78e65a8a501bb3af2413af5,mute-stream,2.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-50671628f64c0dcb8eea30fa4dfcccb6,negotiator,1.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-735508cafc1c912aa13b398ded1cac38,node-gyp,11.5.0,MIT,NOASSERTION
+node,SPDXRef-Package-fc69a4a5607ada350dfdb8e5514c0a62,nopt,8.1.0,ISC,NOASSERTION
+node,SPDXRef-Package-91c6c31326ab20286ebde3c7e57fd6ba,normalize-package-data,7.0.1,BSD-2-Clause,NOASSERTION
+node,SPDXRef-Package-d731e14af7e8ee4b0b6b29b5870ac7d9,npm-audit-report,6.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-1fb4b060885639bc71a03f95d40aa409,npm-bundled,4.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-fbf6623a401e6eaacd10f188cc58d19b,npm-install-checks,7.1.2,BSD-2-Clause,NOASSERTION
+node,SPDXRef-Package-7ac9807c8024d9f84e885c5bd096c003,npm-normalize-package-bin,4.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-78bf458e750b65916c687e669ed40d0c,npm-package-arg,12.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-faa69423bcc98e5abcdc03d748218593,npm-packlist,9.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-3868bab60b9b55ba2e2f3d9256c7da26,npm-pick-manifest,10.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-e4ffb5012eb933a301a2336c3015b6b0,npm-profile,11.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-1aa17e1bcb1f89bfc95addd71494783f,npm-registry-fetch,18.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-ffefe61f7c363fe35d3fbb7bf072e3d1,npm-user-validate,3.0.0,BSD-2-Clause,NOASSERTION
+node,SPDXRef-Package-e93f8e361d174a3fb90de70b9982410b,npm,10.9.9,Artistic-2.0,NOASSERTION
+node,SPDXRef-Package-d13d8e32a68b77b8cf6e2b6d2b38cd31,p-map,7.0.4,MIT,NOASSERTION
+node,SPDXRef-Package-eff4b80ed56a4c5316dd0658be2df610,package-json-from-dist,1.0.1,BlueOak-1.0.0,NOASSERTION
+node,SPDXRef-Package-06f9d0553793228444dcb3637e5d8692,pacote,19.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-b3616897ebcca081a1c5aebb725b41af,pacote,20.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-db16a8c08a41c8f0815f30eb795c8e51,parse-conflict-json,4.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-9f44c618d63faeb043b4e4499a056b86,path-key,3.1.1,MIT,NOASSERTION
+node,SPDXRef-Package-c63f27c3a80fa944bb5485e964f155ae,path-scurry,1.11.1,BlueOak-1.0.0,NOASSERTION
+node,SPDXRef-Package-531be25c18a3c3733bdabe0f6515978e,picomatch,4.0.3,MIT,NOASSERTION
+node,SPDXRef-Package-b70bab9a4fb63eac9b5ea1e8bb58c2ac,postcss-selector-parser,7.1.1,MIT,NOASSERTION
+node,SPDXRef-Package-e5634bf429afe5730e9b7d524c8d6ddd,proc-log,5.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-e505dbc6784ea0a440bab1b4881e1104,proggy,3.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-fdcfa5961a41b37d99b19ba8744fc130,promise-all-reject-late,1.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-a019db7094e191fc4b007e402d7cc789,promise-call-limit,3.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-995a0bc26a2f8d19e2d0525b8f1cdbe9,promise-retry,2.0.1,MIT,NOASSERTION
+node,SPDXRef-Package-76169b3792ecaecfdf29f31cddfb24a9,promzard,2.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-8ba60fb9af6a5613e4d8d7b87e6e0b2f,qrcode-terminal,0.12.0,NOASSERTION,NOASSERTION
+node,SPDXRef-Package-6e1b886a8d171fb2ef25ab1bcc8dc0eb,read-cmd-shim,5.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-10a451597a2be5005a95c552ac0be0e3,read-package-json-fast,4.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-cf44df1c89639bb0c3e4e2a18d3eb6bb,read,4.1.0,ISC,NOASSERTION
+node,SPDXRef-Package-a25f841943b4d9fd9662f73b19664aa8,retry,0.12.0,MIT,NOASSERTION
+node,SPDXRef-Package-95b4b4440a86fa76e68510e52b8b74bf,safer-buffer,2.1.2,MIT,NOASSERTION
+node,SPDXRef-Package-e06db3734371df170a43528b75ae7f48,semver,7.7.4,ISC,NOASSERTION
+node,SPDXRef-Package-55a2c687e59399c75b9604dfabdd5d90,shebang-command,2.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-da2baa53ab07f2f2026913e421d14d7e,shebang-regex,3.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-5ff927a98889db6c21f5ee4ae9487cda,signal-exit,4.1.0,ISC,NOASSERTION
+node,SPDXRef-Package-236226f978cbc201f2194e2ddff6592e,sigstore,3.1.0,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-7786c319ea48e406267dd4dc1caf8deb,smart-buffer,4.2.0,MIT,NOASSERTION
+node,SPDXRef-Package-f548e861c21dc895be7611d63f98d00e,socks-proxy-agent,8.0.5,MIT,NOASSERTION
+node,SPDXRef-Package-4aeae11df9da801845530fb66d65576e,socks,2.8.7,MIT,NOASSERTION
+node,SPDXRef-Package-cc9936323a72379db1df7831188385d0,spdx-correct,3.2.0,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-6737560c97192d84f45771232c623851,spdx-exceptions,2.5.0,CC-BY-3.0,NOASSERTION
+node,SPDXRef-Package-06a10f571d2be05bd25191da00155820,spdx-expression-parse,3.0.1,MIT,NOASSERTION
+node,SPDXRef-Package-2640684dccf0c931be7be73ff70b1513,spdx-expression-parse,4.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-50ba27254eab24269a44e20c182d036c,spdx-license-ids,3.0.23,CC0-1.0,NOASSERTION
+node,SPDXRef-Package-fb7b6c2b117a40fdf05cd69ba5fc8f5d,ssri,12.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-840704770e3cfc1f43fa43331be19374,string-width,4.2.3,MIT,NOASSERTION
+node,SPDXRef-Package-071f5889d315e960b6abdf818e8205bf,string-width,5.1.2,MIT,NOASSERTION
+node,SPDXRef-Package-1337b0a61ae01a2391e7e7d492831f59,strip-ansi,6.0.1,MIT,NOASSERTION
+node,SPDXRef-Package-23c31b94cac11833d951b3503618e921,strip-ansi,7.2.0,MIT,NOASSERTION
+node,SPDXRef-Package-7181c15ca780d9f67a16e9b11c2d307f,supports-color,9.4.0,MIT,NOASSERTION
+node,SPDXRef-Package-3d2e531ee71e1b5f374b3c905d365c40,tar,7.5.22,BlueOak-1.0.0,NOASSERTION
+node,SPDXRef-Package-d5f5f41708c3057d01f060f6f712977b,text-table,0.2.0,MIT,NOASSERTION
+node,SPDXRef-Package-5dda7c940a78b816cd935bdbf3a76035,tiny-relative-date,1.3.0,MIT,NOASSERTION
+node,SPDXRef-Package-1e6f3bab775a40d605706ee0ba14f9e7,tinyglobby,0.2.15,MIT,NOASSERTION
+node,SPDXRef-Package-73299b48a6564c447aa724babfdf6e56,treeverse,3.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-f0c64f94305af0972bcd875d494077c3,tuf-js,3.1.0,MIT,NOASSERTION
+node,SPDXRef-Package-a9a8479378323576e61a514f34f6af1f,unique-filename,4.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-6d1122e10a4f6102eb0b3e5c00b1ef7f,unique-slug,5.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-ebf70e517a210ebe607d01013f5f6785,util-deprecate,1.0.2,MIT,NOASSERTION
+node,SPDXRef-Package-878ba8101695065f1617e09881453b3e,validate-npm-package-license,3.0.4,Apache-2.0,NOASSERTION
+node,SPDXRef-Package-3f003be4f66974363082a70376796519,validate-npm-package-name,6.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-7a63ebe33d9ff90bbc7d18e0aff92e99,walk-up-path,3.0.1,ISC,NOASSERTION
+node,SPDXRef-Package-bef564e394fa9e37182cbe9725033e53,which,2.0.2,ISC,NOASSERTION
+node,SPDXRef-Package-596d88a647224d1c9519a3ca8bdda431,which,5.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-1d11127c7f172f9e45d1e820bc3f9704,wrap-ansi,7.0.0,MIT,NOASSERTION
+node,SPDXRef-Package-6992f46775fcad7ceba8990ec2574665,wrap-ansi,8.1.0,MIT,NOASSERTION
+node,SPDXRef-Package-fee87358aaa76c096606d76aa0ad0f32,write-file-atomic,6.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-382da87583bb0ed631fe65ddbdbeb054,yallist,4.0.0,ISC,NOASSERTION
+node,SPDXRef-Package-07f5122b283ab62def476fe0aa149c63,yallist,5.0.0,BlueOak-1.0.0,NOASSERTION
+node,SPDXRef-Package-7649eb9fd483160cafdb19e817257b63,yarn,1.22.22,BSD-2-Clause,NOASSERTION
+node,SPDXRef-Package-4c95d91df504fb759366d322d4ed856d,node,22.24.0,NOASSERTION,NOASSERTION

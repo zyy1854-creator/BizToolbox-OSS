@@ -1,0 +1,113 @@
+{
+  "tool": "RPM version 4.18.2",
+  "keys": {
+    "vault.centos.org": {
+      "primary": "6341AB2753D78A78A7C27BB124C6A8A7F4A80EB5",
+      "signer": "6341AB2753D78A78A7C27BB124C6A8A7F4A80EB5",
+      "key_file_sha256": "8b48b04b336bd725b9e611c441c65456a4168083c4febc28e88828d8ec14827f",
+      "expires_unix": [
+        null
+      ]
+    },
+    "repo.almalinux.org": {
+      "primary": "5E9B8F5617B5066CE92057C3488FCF7C3ABB34F8",
+      "signer": "E53CF5EF91CEB0AD1812ECB851D6647EC21AD6EA",
+      "key_file_sha256": "2cbe597b108cefbf571d8d430d238d0a7a6575eebf6c80649be5e10c323e7023",
+      "expires_unix": [
+        1705059214,
+        1705059214
+      ]
+    },
+    "archives.fedoraproject.org": {
+      "primary": "91E97D7C4A5E96F17F3E888F6A2FAEA2352C64E5",
+      "signer": "91E97D7C4A5E96F17F3E888F6A2FAEA2352C64E5",
+      "key_file_sha256": "028b9accc59bab1d21f2f3f544df5469910581e728a64fd8c411a725a82300c2",
+      "expires_unix": [
+        null
+      ]
+    }
+  },
+  "files": {
+    "gcc-4.8.5-44.el7.src.rpm": {
+      "source": "vault.centos.org",
+      "sha256": "642c4085f6af9565e39583e54a9d7a5d9e6b93dd8c8e9474aec8a892d6c7aa36",
+      "header_utc": "RSA/SHA256, Wed Oct 14 19:29:46 2020, Key ID 24c6a8a7f4a80eb5",
+      "checks": [
+        "Header V3 RSA/SHA256 Signature, key ID f4a80eb5: OK",
+        "V3 RSA/SHA256 Signature, key ID f4a80eb5: OK"
+      ]
+    },
+    "gcc-libraries-8.3.1-2.1.1.el7.src.rpm": {
+      "source": "vault.centos.org",
+      "sha256": "cf2a1d2c2e5a56eb2e495c2638e64769b73db07555e1f7ce34cbd9feff6891f5",
+      "header_utc": "RSA/SHA256, Thu Aug 29 23:24:27 2019, Key ID 24c6a8a7f4a80eb5",
+      "checks": [
+        "Header V3 RSA/SHA256 Signature, key ID f4a80eb5: OK",
+        "V3 RSA/SHA256 Signature, key ID f4a80eb5: OK"
+      ]
+    },
+    "libXau-1.0.9-3.el8.src.rpm": {
+      "source": "repo.almalinux.org",
+      "sha256": "f9e5775417473caa6b5699171eec64253ef90473f36f0efe81d020b52a5de49a",
+      "header_utc": "RSA/SHA256, Thu Jan 14 09:53:51 2021, Key ID 51d6647ec21ad6ea",
+      "checks": [
+        "Header V4 RSA/SHA256 Signature, key ID c21ad6ea: OK",
+        "V4 RSA/SHA256 Signature, key ID c21ad6ea: OK"
+      ]
+    },
+    "libXau-1.0.9-3.el8.x86_64.rpm": {
+      "source": "repo.almalinux.org",
+      "sha256": "09c85c9941434b51302e2818d1739931219342e21a62803ca2a221ac4be0caec",
+      "header_utc": "RSA/SHA256, Thu Jan 14 10:01:58 2021, Key ID 51d6647ec21ad6ea",
+      "checks": [
+        "Header V4 RSA/SHA256 Signature, key ID c21ad6ea: OK",
+        "V4 RSA/SHA256 Signature, key ID c21ad6ea: OK"
+      ]
+    },
+    "libgfortran-4.8.5-44.el7.x86_64.rpm": {
+      "source": "vault.centos.org",
+      "sha256": "fcb704ac8a8c78ac003a7cc630918237ed74b1e02832ab79f127da2a551d96ae",
+      "header_utc": "RSA/SHA256, Wed Oct 14 18:53:00 2020, Key ID 24c6a8a7f4a80eb5",
+      "checks": [
+        "Header V3 RSA/SHA256 Signature, key ID f4a80eb5: OK",
+        "V3 RSA/SHA256 Signature, key ID f4a80eb5: OK"
+      ]
+    },
+    "libgfortran5-8.3.1-2.1.1.el7.x86_64.rpm": {
+      "source": "vault.centos.org",
+      "sha256": "f0bebfc9c53dbbd867f3e6a509afb3352a7a9bd2bee0f34f798f7d17b7ff9f66",
+      "header_utc": "RSA/SHA256, Thu Aug 22 21:29:38 2019, Key ID 24c6a8a7f4a80eb5",
+      "checks": [
+        "Header V3 RSA/SHA256 Signature, key ID f4a80eb5: OK",
+        "V3 RSA/SHA256 Signature, key ID f4a80eb5: OK"
+      ]
+    },
+    "libquadmath-4.8.5-44.el7.x86_64.rpm": {
+      "source": "vault.centos.org",
+      "sha256": "72c210666a44092430a965f8319492faf4950959d56650067d0629ee71caa2ab",
+      "header_utc": "RSA/SHA256, Wed Oct 14 18:53:43 2020, Key ID 24c6a8a7f4a80eb5",
+      "checks": [
+        "Header V3 RSA/SHA256 Signature, key ID f4a80eb5: OK",
+        "V3 RSA/SHA256 Signature, key ID f4a80eb5: OK"
+      ]
+    },
+    "openblas-0.3.3-2.el7.src.rpm": {
+      "source": "archives.fedoraproject.org",
+      "sha256": "b413cdc1542e71bb50c06aaef7cbdce186c738f124794c8d34ed59f49ed90114",
+      "header_utc": "RSA/SHA256, Sun Sep 30 13:48:29 2018, Key ID 6a2faea2352c64e5",
+      "checks": [
+        "Header V3 RSA/SHA256 Signature, key ID 352c64e5: OK",
+        "V3 RSA/SHA256 Signature, key ID 352c64e5: OK"
+      ]
+    },
+    "openblas-serial-0.3.3-2.el7.x86_64.rpm": {
+      "source": "archives.fedoraproject.org",
+      "sha256": "867f9b873795aa61a3eeb9f4592e94740ab9193b21688910f86f1da865af6d0b",
+      "header_utc": "RSA/SHA256, Sun Sep 30 13:48:28 2018, Key ID 6a2faea2352c64e5",
+      "checks": [
+        "Header V3 RSA/SHA256 Signature, key ID 352c64e5: OK",
+        "V3 RSA/SHA256 Signature, key ID 352c64e5: OK"
+      ]
+    }
+  }
+}

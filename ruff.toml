@@ -1,0 +1,6 @@
+target-version = "py312"
+src = ["backend"]
+
+[lint.isort]
+known-third-party = ["alembic"]
+known-first-party = ["app"]

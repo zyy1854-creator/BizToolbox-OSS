@@ -1,0 +1,12 @@
+{
+  "id": "regex",
+  "name": "正则测试",
+  "category": "文本与编码",
+  "description": "全局匹配，显示位置与内容。可随时停止，超过两秒自动中止。",
+  "aliases": ["正则表达式", "RegExp"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

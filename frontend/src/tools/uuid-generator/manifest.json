@@ -1,0 +1,12 @@
+{
+  "id": "uuid-generator",
+  "name": "UUID 生成",
+  "category": "文本与编码",
+  "description": "生成 1 至 1000 个随机 UUID v4，每行一个。",
+  "aliases": ["GUID", "随机"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

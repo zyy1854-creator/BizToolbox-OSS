@@ -1,0 +1,115 @@
+name: biztoolbox-oss
+x-runtime: &runtime
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  environment: &database
+    BIZ_FILE_ROOT: /files
+    BIZ_LIBRARY_ROOT: /library
+    BIZ_LIBRARY_MB: ${BIZ_LIBRARY_MB:-20480}
+    BIZ_DATABASE_URL: postgresql+asyncpg://biz_oss:${BIZ_DB_PASSWORD:?run scripts/configure.py}@postgres:5432/biz_oss
+  volumes: ["jobdata:/files"]
+  networks: [private]
+  depends_on:
+    migrate:
+      condition: service_completed_successfully
+  restart: unless-stopped
+  security_opt: ["no-new-privileges:true"]
+  read_only: true
+  tmpfs: ["/tmp:size=32m"]
+
+services:
+  postgres:
+    networks: [private]
+    image: postgres@sha256:3f9514d13b464ba211d65cc5b5da2d934fd76504ed9f798f84690fc43ad6c65e
+    environment:
+      POSTGRES_DB: biz_oss
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${BIZ_POSTGRES_PASSWORD:?run scripts/configure.py}
+      BIZ_DB_PASSWORD: ${BIZ_DB_PASSWORD:?run scripts/configure.py}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/init-role.sql:/docker-entrypoint-initdb.d/01-role.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -q -h 127.0.0.1 -U biz_oss -d biz_oss && psql -XAtq -U biz_oss -d biz_oss -c 'SELECT 1' >/dev/null"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+  migrate:
+    <<: *runtime
+    restart: "no"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["alembic", "upgrade", "head"]
+
+  api:
+    <<: *runtime
+    volumes: ["jobdata:/files", "librarydata:/library"]
+    networks: [private, default]
+    environment:
+      <<: *database
+      BIZ_ACCEL: "1"
+      BIZ_OFFLINE: ${BIZ_OFFLINE:-0}
+      BIZ_DINGTALK_TENANT: ${BIZ_DINGTALK_TENANT:-}
+      BIZ_DINGTALK_APP: ${BIZ_DINGTALK_APP:-}
+      BIZ_DINGTALK_SECRET: ${BIZ_DINGTALK_SECRET:-}
+      BIZ_DINGTALK_REACTIVATE: ${BIZ_DINGTALK_REACTIVATE:-}
+      BIZ_FEISHU_TENANT: ${BIZ_FEISHU_TENANT:-}
+      BIZ_FEISHU_APP: ${BIZ_FEISHU_APP:-}
+      BIZ_FEISHU_SECRET: ${BIZ_FEISHU_SECRET:-}
+      BIZ_WECOM_TENANT: ${BIZ_WECOM_TENANT:-}
+      BIZ_WECOM_APP: ${BIZ_WECOM_APP:-}
+      BIZ_WECOM_SECRET: ${BIZ_WECOM_SECRET:-}
+      BIZ_ORIGIN: ${BIZ_ORIGIN:?run scripts/configure.py}
+      BIZ_SETUP_KEY: ${BIZ_SETUP_KEY:?run scripts/configure.py}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=5)"]
+      interval: 5s
+      timeout: 6s
+      retries: 15
+
+  worker:
+    <<: *runtime
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        WITH_OFFICE: ${BIZ_WITH_OFFICE:-0}
+        WITH_OCR: ${BIZ_WITH_OCR:-0}
+    tmpfs: ["/tmp:size=256m"]
+    mem_limit: 1280m
+    cpus: 1.5
+    pids_limit: 64
+    cap_drop: [ALL]
+    command: ["python", "-m", "app.service", "worker"]
+
+  maintenance:
+    <<: *runtime
+    volumes: ["jobdata:/files", "librarydata:/library"]
+    command: ["python", "-m", "app.service", "maintenance"]
+
+  web:
+    volumes: ["jobdata:/files:ro", "librarydata:/library:ro"]
+    build:
+      context: ./frontend
+    ports:
+      - "127.0.0.1:${BIZ_PORT:?run scripts/configure.py}:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp:size=32m"]
+    security_opt: ["no-new-privileges:true"]
+
+networks:
+  private:
+    internal: true
+
+volumes:
+  jobdata:
+  librarydata:
+  pgdata:

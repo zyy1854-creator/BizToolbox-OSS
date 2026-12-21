@@ -1,0 +1,10 @@
+{"tool": "word-to-pdf", "scale": 1, "bytes": 1048576, "result": "checked", "elapsed_s": 1.601}
+{"tool": "word-to-pdf", "scale": 10, "bytes": 10485760, "result": "checked", "elapsed_s": 1.666}
+{"tool": "word-to-pdf", "scale": 50, "bytes": 52428800, "result": "checked", "elapsed_s": 1.613}
+{"tool": "word-to-pdf", "scale": 100, "bytes": 104857600, "result": "HTTP_413", "elapsed_s": 0.049}
+{"tool": "pdf-to-word", "scale": 1, "bytes": 14604, "result": "checked", "elapsed_s": 2.861}
+{"tool": "pdf-to-word", "scale": 10, "bytes": 17125, "result": "checked", "elapsed_s": 8.124}
+{"tool": "pdf-to-word", "scale": 50, "bytes": 28325, "result": "LIMIT", "elapsed_s": 0.969}
+{"tool": "excel-merge", "scale": 10000, "bytes": 81344, "result": "checked", "elapsed_s": 1.038}
+{"tool": "excel-merge", "scale": 100000, "bytes": 767331, "result": "LIMIT", "elapsed_s": 1.592}
+{"tool": "excel-merge", "scale": 500000, "bytes": 3835369, "result": "LIMIT", "elapsed_s": 4.729}

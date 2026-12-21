@@ -1,0 +1,83 @@
+{
+  "archive_bytes": 1074268160,
+  "archive_sha256": "8990617b1c03d19861cb3aa1636d82d1f99dd87ed765036579ddc554af721bf2",
+  "distribution_approved": false,
+  "groups": 204,
+  "references": 663,
+  "signed_indexes": {
+    "bookworm": {
+      "date": "Sat, 11 Jul 2026 10:16:37 UTC",
+      "groups": 70,
+      "index_sha256": "92d11a035571df011f06f28c61cb9825130ef1d92abb2f2e0525e8674dc44af8",
+      "keyring_sha256": "506b815cbb32d9b6066b4a2aa524071e071761e7e7f68c3ac74f3061ba852017",
+      "primary": "4D64FEC119C2029067D6E791F8D2585B8783D481",
+      "release_sha256": "77737fa4b34f2693e982cc9ee35736816c35a7778fc2d326cc1bbf5b301fe1aa",
+      "signers": [
+        "4CB50190207B4758A3F73A796ED0E7B82643E131",
+        "B8E5F13176D2A7A75220028078DBA3BC47EF2265",
+        "4D64FEC119C2029067D6E791F8D2585B8783D481"
+      ]
+    },
+    "bookworm-security": {
+      "date": "Sun, 20 Dec 2026 13:53:58 UTC",
+      "groups": 17,
+      "index_sha256": "2e26d72de3db9820f9605666f915907d8d18db4d41d28091d539791199f83ec1",
+      "keyring_sha256": "506b815cbb32d9b6066b4a2aa524071e071761e7e7f68c3ac74f3061ba852017",
+      "primary": "05AB90340C0C5E797F44A8C8254CF3B5AEC0A8F0",
+      "release_sha256": "e79b53db56eccfbdc5f784a91decce4c41def5c0bf87534d2dc444cf193e09ce",
+      "signers": [
+        "ED541312A33F1128F10B1C6C54404762BBB6E853",
+        "B0CAB9266E8C3929798B3EEEBDE6D2B9216EC7A8"
+      ]
+    },
+    "nginx": {
+      "date": "Thu, 10 Dec 2026 20:56:26 UTC",
+      "groups": 6,
+      "index_sha256": "ffcdb8e8dba1cb5535ac21255fdacfe3319e9c6cc175dda24589b9993287f454",
+      "keyring_sha256": "051325206ec7acfb7563a991b4baf4a50045a8c4142dfe583cef58d957c6cfd1",
+      "primary": "8540A6F18833A80E9C1653A42FD21310B49F6B46",
+      "release_sha256": "8790a654053ec9a39e03401ceca1ef96e801d75cebaf902ad3bfda7bed8bf605",
+      "signers": [
+        "8540A6F18833A80E9C1653A42FD21310B49F6B46"
+      ]
+    },
+    "pg": {
+      "date": "Fri, 18 Dec 2026 13:42:46 UTC",
+      "groups": 3,
+      "index_sha256": "90d1f834aa070ee696163232539d53e29273f090cb866202c58eb98215d29a4a",
+      "keyring_sha256": "8ca1b2fb3a2533cc44b87ee146a03858f6e8ea31c1f165dfd38dc270c04ada0f",
+      "primary": "B97B0AFCAA1A47F044F244A07FCC7D46ACCC4CF8",
+      "release_sha256": "d7753b4bdd9502ee42089b05be98312876d24008142e7ce97c50ec029fc1310d",
+      "signers": [
+        "B97B0AFCAA1A47F044F244A07FCC7D46ACCC4CF8"
+      ]
+    },
+    "trixie": {
+      "date": "Sat, 21 Nov 2026 09:15:44 UTC",
+      "groups": 104,
+      "index_sha256": "b449439c113900c8607c1005f7a1ec0704d0f3b7376ba312b2150c79e4e4e06c",
+      "keyring_sha256": "506b815cbb32d9b6066b4a2aa524071e071761e7e7f68c3ac74f3061ba852017",
+      "primary": "41587F7DB8C774BCCF131416762F67A0B2C39DE4",
+      "release_sha256": "bfacad4ca61899ce20d4a0d439f29339f66541561b67506364efb88e27dee870",
+      "signers": [
+        "4CB50190207B4758A3F73A796ED0E7B82643E131",
+        "B8E5F13176D2A7A75220028078DBA3BC47EF2265",
+        "41587F7DB8C774BCCF131416762F67A0B2C39DE4"
+      ]
+    },
+    "trixie-security": {
+      "date": "Sun, 20 Dec 2026 13:53:59 UTC",
+      "groups": 4,
+      "index_sha256": "4a9196924aa73e47044678ac54b71669e8f306a31d39bc9b89a15e7cce8ad588",
+      "keyring_sha256": "506b815cbb32d9b6066b4a2aa524071e071761e7e7f68c3ac74f3061ba852017",
+      "primary": "5E04A1E3223A19A20706E20F9904613D4CCE68C6",
+      "release_sha256": "b1da90e8cff8ef3a6906102d746f0be40e68b75ed16f940794c15f4a52bef63e",
+      "signers": [
+        "B0CAB9266E8C3929798B3EEEBDE6D2B9216EC7A8",
+        "89C87ACEA5DD6B8E6A7068808E9F831205B4BA95"
+      ]
+    }
+  },
+  "unique_bytes": 992395515,
+  "unique_files": 647
+}

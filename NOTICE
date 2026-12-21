@@ -1,0 +1,10 @@
+BizToolbox-OSS
+Copyright 2026 BizToolbox Contributors
+
+This is the public core of BizToolbox. Private enterprise extensions and
+deployment-specific data are outside the scope of the public core.
+
+Components from other projects retain their respective notices and terms.
+See THIRD_PARTY_NOTICES.md and the notices supplied with each distribution.
+The project name identifies the origin of this software and does not imply
+endorsement of downstream products.

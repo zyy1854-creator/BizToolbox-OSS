@@ -1,0 +1,12 @@
+*
+!backend/requirements.txt
+!backend/requirements-ocr.txt
+!backend/worker-linux-amd64.csv
+!backend/notices/**
+!scripts/worker_cache.py
+!backend/app/**
+!backend/alembic.ini
+!backend/alembic/**
+!frontend/src/tools/*/manifest.json
+**/__pycache__/
+**/*.pyc

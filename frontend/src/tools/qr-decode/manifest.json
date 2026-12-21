@@ -1,0 +1,12 @@
+{
+  "id": "qr-decode",
+  "name": "二维码解析",
+  "category": "办公",
+  "description": "从图片中识别二维码。链接需确认后打开。",
+  "aliases": ["扫码", "QRCode"],
+  "icon": "qr",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

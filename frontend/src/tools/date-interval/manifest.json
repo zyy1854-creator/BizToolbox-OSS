@@ -1,0 +1,12 @@
+{
+  "id": "date-interval",
+  "name": "日期间隔",
+  "category": "办公",
+  "description": "按公历计算结束日减开始日，不含首日。同日为零，倒序为负。",
+  "aliases": ["天数", "日期差"],
+  "icon": "office",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

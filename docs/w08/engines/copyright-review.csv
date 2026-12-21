@@ -1,0 +1,27 @@
+packages,sha256,lines,observations
+fontconfig fontconfig-config libfontconfig1,b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db,12–19,无偿使用与分发条款，保留版权及许可声明
+libavahi-client3 libavahi-common-data libavahi-common3,66849d0ab7cbf0d770e40e00276ed8d264ed8974c0e064fb12814c0f80430c5d,19–54、59 起,LGPL 条款与独立文件的 GPL、LGPL 及其他声明并存，核对各文件范围
+libcairo2,408fb9e704e875cd42d432e7c9b3b378f568e3c89db2b5c5ef3d11c025319574,17–24、42–62,Cairo 实现段列出 LGPL 2.1 与 MPL 1.1 选择，另有独立文件声明
+libexttextcat-2.0-0 libexttextcat-data,d366e07dc27346697664a413ef875ac920b3336ebc18f8decec7d7e19e14f5c1,10–28,源码和二进制再分发条件，核对声明、免责声明及署名
+libhunspell-1.7-0,8f5b0b3dbf9cbe743d3156b59a43ade68e80f4ac33bdfc0119581c1a1c28049b,11–15,列出 MPL 1.1、GPL 2.0 和 LGPL 2.1，确认文件范围及选用条款
+libice6,fc16500a74acc2d0a7bb2fa1005956a52551abdce2afe0642a9a8dc2b6af53c6,6–14,X 系列无偿授权段与版权声明
+libmhash2,7d2676617b1b9bf607818390727339cea90fe94fbafb36ee0db398f38ca876bd,25–41,LGPL 第 2 版或后续版本，正文路径指向 LGPL-2
+libmythes-1.2-0,5220dbb66eb21537c019a7f416f63f222ee415761b3f810b82aceb751dbe5b56,11–30、48 起,主库再分发条件，另有 WordNet 数据条款，需核对实装范围
+liborc-0.4-0,3601f6d868864e700ffd87005f75c813a8652db0563f32dc3891f8c3e77ac4ca,11–25、38 起,源码及二进制再分发条件，示例代码另列
+libpixman-1-0,1b3fb5690861e15ca4fd6640fd4def4b2576617942eec04b6fcb7d8bc6c4c9da,6–10、29 起,正文提及 MIT 及多数贡献者，需按不同贡献核对
+librdf0,45d354f03a3254ce70b6c5c440605cad2e654487e8f6ca4aa3746a59bb636873,8–17、40–51,Redland 列出 LGPL 2.1 与 Apache 2.0 选项，另述 GPL 选择
+librtmp1,4302abcc1ea1b6cbe8d19c79b892acf78878030220210707c19006828866207c,15–29、36–55,区分程序的 GPL 与库的 LGPL 2.1 或后续版本
+libsm6,333d829128c80619625f7e43a0ff0e79f36812b2b7ba12696eec9b4b42ce729b,6–15,X 系列无偿授权段与版权声明
+libwebp7,01eb328708a9454061dd13931b19135e1c2c6251a7e6a6d0efc4b9bc436109c7,15–30、45–50,库的再分发条件与 Debian 打包的 Apache 2.0 分列
+libwpg-0.3-3,63c22a70a80afa6da251eac7946d15865e8f8e6c59f0892c8f940b0c1b0de48e,17–22,列出 MPL 2.0 与 LGPL 2.1 或后续版本的选择
+libx11-6 libx11-data libx11-xcb1,0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e,5–15、44 起,X.Org 首选文本及历史版权人分段，按来源文件核对
+libxau6,118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a,6–15,X 系列无偿授权段与版权声明
+libxcb-render0 libxcb-shm0 libxcb1,4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80,16–29,无偿使用、修改与分发条款，核对署名和声明
+libxdmcp6,1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e,6–15,X 系列无偿授权段与版权声明
+libxext6,bc57e445ca1d9fe082c8d54189dd411ff26caa8552c9c63d44ea06a982f32124,6–15、28 起,多段授权及版权人，需保留各段完整文本
+libxinerama1,e49d9732f261b3ffcb50c40914bd9d144de5557dad9b2ae20dbe8e3c5b3d17fb,6–20,无偿使用与分发条款，核对各段署名及声明
+libxmlsec1 libxmlsec1-nss,c8087695b08db8176cda995f660c4d91ca42ea2aa92f736b59f6a48862921313,10–19,无偿使用与分发条款，核对署名和声明
+libxrandr2,6d8e6239cfe9dd25bbeef06dcf0610d802ebbdc8968db87cf5adf00ff98927d4,8、31、53 起,多段无偿授权及版权人，分别保留声明
+libxrender1,ed2a78123a5076b4f11da38cb1ffb85b5cb9fdc26b5746c517b1d7e7a9029704,7、27 起,多段无偿授权及版权人，分别保留声明
+libxslt1.1,4b82c8dd6e55001a5921bea1d6db20be5c51e5976d892e870324026c23f37b6f,11–33、38–61,区分 libxslt 和 libexslt，另查宣传使用名称限制
+x11-common,2badb73e6e70d0bd2e0b85d39ce18d3c66cfebc3e301720374fa20e6539c947d,7–26、32–52、62–73、80 起,多组许可段落含 GPL 2 或后续版本，逐文件复核

@@ -1,0 +1,104 @@
+name: Toolbox integration
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install locked dependencies
+        working-directory: backend
+        run: |
+          python -m pip install --only-binary=:all: -r requirements-dev.txt
+          python -m pip check
+          ruff check app alembic tests ../scripts
+          ruff format --check app alembic tests ../scripts
+          python -m compileall -q app alembic tests ../scripts
+          ruff check ../tests/performance ../research/w04
+          ruff format --check ../tests/performance ../research/w04
+          python -m unittest discover -s ../tests/performance
+          ruff check ../tests/deployment ../research/w08 ../tests/conversion
+          ruff format --check ../tests/deployment ../research/w08 ../tests/conversion
+          (cd .. && python -m unittest discover -s tests/deployment)
+      - name: Fresh PostgreSQL, migration replay and API tests
+        working-directory: backend
+        env:
+          BIZ_ORIGIN: http://127.0.0.1:18461
+          BIZ_TEST_DATABASE: biz_w01_test
+        run: |
+          export POSTGRES_PASSWORD="$(openssl rand -hex 24)"
+          export BIZ_DB_PASSWORD="$(openssl rand -hex 24)"
+          export BIZ_SETUP_KEY="$(openssl rand -hex 24)"
+          pg=$(docker run -d --rm -p 127.0.0.1::5432 -e POSTGRES_PASSWORD -e BIZ_DB_PASSWORD \
+            -e POSTGRES_DB="$BIZ_TEST_DATABASE" \
+            -v "$PWD/../scripts/init-role.sql:/docker-entrypoint-initdb.d/01-role.sql:ro" \
+            postgres@sha256:3f9514d13b464ba211d65cc5b5da2d934fd76504ed9f798f84690fc43ad6c65e)
+          trap 'docker stop "$pg" >/dev/null' EXIT
+          port=$(docker port "$pg" 5432/tcp | cut -d: -f2)
+          export BIZ_DATABASE_URL="postgresql+asyncpg://biz_oss:$BIZ_DB_PASSWORD@127.0.0.1:$port/$BIZ_TEST_DATABASE"
+          for i in {1..40}; do
+            if docker exec "$pg" pg_isready -h 127.0.0.1 -U biz_oss -d "$BIZ_TEST_DATABASE"; then break; fi
+            sleep 1
+          done
+          python -m alembic upgrade head
+          python -m alembic upgrade head
+          python -m alembic downgrade 005_links
+          python -m alembic upgrade head
+          python -m pytest -q --tb=short
+
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      COMPOSE_PROJECT_NAME: biz-oss-ci-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and prepare browser
+        working-directory: frontend
+        run: |
+          npm ci --ignore-scripts
+          node --check tests/w06.cjs
+          node --check tests/w07.cjs
+          npm test
+          npm run build
+          ./node_modules/.bin/playwright-core install --with-deps --only-shell chromium
+      - name: Prepare images
+        run: |
+          python3 scripts/configure.py
+          docker compose config --quiet
+          docker compose pull postgres
+          docker compose build
+      - name: Fresh volume, first login, restart and worker failure
+        env:
+          BIZ_E2E_TEST: disposable
+        run: |
+          export BIZ_E2E_PASSWORD="$(openssl rand -hex 24)"
+          export BIZ_START_TIME="$(date +%s)"
+          docker compose up -d --no-build --wait
+          node --env-file=.env frontend/tests/w01.cjs
+          node --env-file=.env frontend/tests/w05.cjs
+          node --env-file=.env frontend/tests/w06.cjs
+          node --env-file=.env frontend/tests/w07.cjs
+          docker compose stop worker
+          docker compose restart api
+          node --env-file=.env frontend/tests/w01.cjs --offline
+          node --env-file=.env frontend/tests/w03.cjs --queue
+          docker compose start worker
+          node --env-file=.env frontend/tests/w03.cjs
+          bash tests/deployment/recovery.sh
+      - name: Remove the disposable CI project
+        if: always() && hashFiles('.env') != ''
+        run: docker compose -p "$COMPOSE_PROJECT_NAME" down --volumes

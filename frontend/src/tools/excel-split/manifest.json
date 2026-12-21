@@ -1,0 +1,12 @@
+{
+  "id": "excel-split",
+  "name": "Excel 拆分",
+  "category": "表格",
+  "description": "按工作表拆分 XLSX，保留合并单元格，结果打包为 ZIP。",
+  "aliases": ["工作表", "xlsx"],
+  "icon": "table",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

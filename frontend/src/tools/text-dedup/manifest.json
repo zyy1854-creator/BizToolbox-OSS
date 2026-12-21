@@ -1,0 +1,12 @@
+{
+  "id": "text-dedup",
+  "name": "文本去重",
+  "category": "文本与编码",
+  "description": "逐行去重，保留首次出现的顺序、空格与一个空行。",
+  "aliases": ["去重", "重复行"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

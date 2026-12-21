@@ -1,0 +1,12 @@
+{
+  "id": "pdf-split",
+  "name": "PDF 拆分",
+  "category": "文档",
+  "description": "按页码或范围拆分，多个范围按顺序打包为 ZIP。",
+  "aliases": ["提取", "分页"],
+  "icon": "document",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

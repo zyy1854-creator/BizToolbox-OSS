@@ -1,0 +1,12 @@
+{
+  "id": "batch-replace",
+  "name": "批量文本替换",
+  "category": "文本与编码",
+  "description": "按顺序逐行执行字面替换。每行写 查找=>替换，右侧留空表示删除。",
+  "aliases": ["查找", "替换"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

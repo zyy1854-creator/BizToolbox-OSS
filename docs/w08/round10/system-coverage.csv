@@ -1,0 +1,301 @@
+source,version,services,package_rows,archive,directory
+abseil,20220623.1-1+deb12u2,worker,1,r7-review.tar,sources/debian
+abseil,20240722.0-4,web,1,r7-base-sources.tar,sources/088
+acl,2.3.1-3,api postgres worker,3,r7-base-sources.tar,sources/001
+acl,2.3.2-2,web,1,r7-base-sources.tar,sources/089
+adduser,3.134,api postgres worker,3,r7-base-sources.tar,sources/002
+aom,3.12.1-1+deb13u1,web,1,r7-base-sources.tar,sources/090
+apparmor,3.0.8-3,postgres,1,r7-base-sources.tar,sources/003
+apt,2.6.2,api postgres worker,6,r7-base-sources.tar,sources/071
+apt,3.0.4,web,2,r7-base-sources.tar,sources/091
+argon2,0~20171227-0.3+deb12u1,postgres,1,r7-base-sources.tar,sources/004
+attr,1:2.5.1-4,api postgres worker,3,r7-base-sources.tar,sources/005
+attr,1:2.5.2-3,web,1,r7-base-sources.tar,sources/092
+audit,1:3.0.9-1,api postgres worker,6,r7-base-sources.tar,sources/006
+audit,1:4.0.2-2+deb13u1,web,2,r7-base-sources.tar,sources/093
+avahi,0.8-10+deb12u1,worker,3,r7-review.tar,sources/debian
+base-files,12.4+deb12u15,api postgres worker,3,r7-base-sources.tar,sources/007
+base-files,13.8+deb13u8,web,1,r7-base-sources.tar,sources/094
+base-passwd,3.6.1,api postgres worker,3,r7-base-sources.tar,sources/008
+base-passwd,3.6.7,web,1,r7-base-sources.tar,sources/095
+bash,5.2.15-2,api postgres worker,3,r7-base-sources.tar,sources/009
+bash,5.2.37-2,web,1,r7-base-sources.tar,sources/096
+boost1.74,1.74.0+ds1-21,worker,4,r7-review.tar,sources/debian
+brotli,1.0.9-2+deb12u1,worker,1,r7-review.tar,sources/debian
+brotli,1.1.0-2+deb13u1,web,1,r7-base-sources.tar,sources/097
+bzip2,1.0.8-5,api postgres worker,3,r7-base-sources.tar,sources/010
+bzip2,1.0.8-6,web,1,r7-base-sources.tar,sources/098
+ca-certificates,20250419+deb13u1,web,1,r7-base-sources.tar,sources/099
+ca-certificates,20250419~deb12u2,api worker,2,r7-base-sources.tar,sources/072
+cairo,1.16.0-7,worker,1,r7-review.tar,sources/debian
+cdebconf,0.270,api postgres worker,3,r7-base-sources.tar,sources/011
+cdebconf,0.280,web,1,r7-base-sources.tar,sources/100
+clucene-core,2.3.3.4+dfsg-1.1,worker,2,r7-review.tar,sources/debian
+coreutils,9.1-1,api postgres worker,3,r7-base-sources.tar,sources/012
+coreutils,9.7-3,web,1,r7-base-sources.tar,sources/101
+cryptsetup,2:2.6.1-4~deb12u2,postgres,1,r7-base-sources.tar,sources/013
+cups,2.4.2-3+deb12u11,worker,1,r7-review.tar,sources/debian
+curl,7.88.1-10+deb12u15,worker,1,r7-review.tar,sources/debian
+curl,8.14.1-2+deb13u7,web,2,r7-base-sources.tar,sources/102
+cyrus-sasl2,2.1.28+dfsg-10+deb12u1,postgres worker,4,r7-review.tar,sources/debian
+cyrus-sasl2,2.1.28+dfsg1-9,web,2,r7-base-sources.tar,sources/103
+dash,0.5.12-12,web,1,r7-base-sources.tar,sources/104
+dash,0.5.12-2,api postgres worker,3,r7-base-sources.tar,sources/014
+dav1d,1.5.1-1,web,1,r7-base-sources.tar,sources/105
+db5.3,5.3.28+dfsg2-1,api postgres worker,3,r7-base-sources.tar,sources/015
+db5.3,5.3.28+dfsg2-9,web,1,r7-base-sources.tar,sources/106
+dbus,1.14.10-1~deb12u2,worker,1,r7-review.tar,sources/debian
+dconf,0.40.0-4,worker,1,r7-review.tar,sources/debian
+debconf,1.5.82,api postgres worker,3,r7-base-sources.tar,sources/016
+debconf,1.5.91,web,1,r7-base-sources.tar,sources/107
+debian-archive-keyring,2023.3+deb12u2,api postgres worker,3,r7-base-sources.tar,sources/017
+debian-archive-keyring,2025.1,web,1,r7-base-sources.tar,sources/108
+debianutils,5.23.2,web,1,r7-base-sources.tar,sources/109
+debianutils,5.7-0.5~deb12u1,api postgres worker,3,r7-base-sources.tar,sources/018
+diffutils,1:3.10-4,web,1,r7-base-sources.tar,sources/110
+diffutils,1:3.8-4,api postgres worker,3,r7-base-sources.tar,sources/019
+dpkg,1.21.23,api postgres worker,3,r7-base-sources.tar,sources/020
+dpkg,1.22.22,web,1,r7-base-sources.tar,sources/111
+e2fsprogs,1.47.0-2,api postgres worker,15,r7-base-sources.tar,sources/021
+e2fsprogs,1.47.2-3,web,1,r7-base-sources.tar,sources/112
+elfutils,0.188-2.1,worker,2,r7-review.tar,sources/debian
+expat,2.5.0-1+deb12u5,worker,1,r7-review.tar,sources/debian
+expat,2.9.0-1~deb13u1,web,1,r7-base-sources.tar,sources/113
+findutils,4.10.0-3,web,1,r7-base-sources.tar,sources/114
+findutils,4.9.0-4,api postgres worker,3,r7-base-sources.tar,sources/022
+fontconfig,2.14.1-4,worker,3,r7-review.tar,sources/debian
+fontconfig,2.15.0-2.3,web,2,r7-base-sources.tar,sources/115
+fonts-dejavu,2.37-6,worker,1,r7-review.tar,sources/debian
+fonts-dejavu,2.37-8,web,2,r7-base-sources.tar,sources/116
+fonts-wqy-zenhei,0.9.45-8,worker,1,r7-review.tar,sources/debian
+freetype,2.12.1+dfsg-5+deb12u4,worker,1,r7-review.tar,sources/debian
+freetype,2.13.3+dfsg-1+deb13u2,web,1,r7-base-sources.tar,sources/117
+gcc-12,12.2.0-14+deb12u1,api postgres worker,9,r7-base-sources.tar,sources/073
+gcc-14,14.2.0-19,web,4,r7-base-sources.tar,sources/118
+gdbm,1.23-3,api postgres worker,4,r7-base-sources.tar,sources/023
+geoip,1.6.12-11.2~deb13u1,web,1,r7-base-sources.tar,sources/119
+gettext,0.23.1-2,web,1,r7-base-sources.tar,sources/120
+glib2.0,2.74.6-2+deb12u9,worker,1,r7-review.tar,sources/debian
+glibc,2.36-9+deb12u14,api worker,4,r7-base-sources.tar,sources/024
+glibc,2.36-9+deb12u15,postgres,4,r7-base-sources.tar,sources/074
+glibc,2.41-12+deb13u5,web,2,r7-base-sources.tar,sources/121
+gmp,2:6.2.1+dfsg1-1.1,api postgres worker,3,r7-base-sources.tar,sources/025
+gmp,2:6.3.0+dfsg-3,web,1,r7-base-sources.tar,sources/122
+gnupg2,2.2.40-1.1+deb12u2,api postgres worker,23,r7-review.tar,sources/debian
+gnutls28,3.7.9-2+deb12u7,api postgres worker,3,r7-base-sources.tar,sources/075
+gnutls28,3.8.9-3+deb13u4,web,1,r7-base-sources.tar,sources/123
+gpgme1.0,1.18.0-3+deb12u1,worker,2,r7-review.tar,sources/debian
+graphite2,1.3.14-1+deb12u1,worker,1,r7-review.tar,sources/debian
+grep,3.11-4,web,1,r7-base-sources.tar,sources/124
+grep,3.8-5,api postgres worker,3,r7-base-sources.tar,sources/026
+gst-plugins-base1.0,1.22.0-3+deb12u7,worker,1,r7-review.tar,sources/debian
+gstreamer1.0,1.22.0-2+deb12u1,worker,1,r7-review.tar,sources/debian
+gzip,1.12-1,api postgres worker,3,r7-base-sources.tar,sources/027
+gzip,1.13-1+deb13u1,web,1,r7-base-sources.tar,sources/125
+harfbuzz,6.0.0+dfsg-3,worker,2,r7-review.tar,sources/debian
+hostname,3.23+nmu1,api postgres worker,3,r7-base-sources.tar,sources/028
+hostname,3.25,web,1,r7-base-sources.tar,sources/126
+hunspell,1.7.1-1,worker,1,r7-review.tar,sources/debian
+hyphen,2.8.8-7,worker,1,r7-review.tar,sources/debian
+icu,72.1-3+deb12u1,postgres worker,2,r7-review.tar,sources/debian
+init-system-helpers,1.65.2+deb12u1,api postgres worker,3,r7-base-sources.tar,sources/029
+init-system-helpers,1.69~deb13u1,web,1,r7-base-sources.tar,sources/127
+iptables,1.8.9-2,postgres,1,r7-base-sources.tar,sources/030
+iso-codes,4.15.0-1,worker,1,r7-review.tar,sources/debian
+jbigkit,2.1-6.1,web worker,2,r7-review.tar,sources/debian
+json-c,0.16-2,postgres,1,r7-base-sources.tar,sources/031
+keyutils,1.6.3-2,api postgres worker,3,r7-base-sources.tar,sources/032
+keyutils,1.6.3-6,web,1,r7-base-sources.tar,sources/128
+kmod,30+20221128-1,postgres,1,r7-base-sources.tar,sources/033
+krb5,1.20.1-2+deb12u5,api postgres worker,12,r7-base-sources.tar,sources/076
+krb5,1.21.3-5+deb13u2,web,4,r7-base-sources.tar,sources/192
+lcms2,2.14-2+deb12u1,worker,1,r7-review.tar,sources/debian
+lerc,4.0.0+ds-2,worker,1,r7-review.tar,sources/debian
+lerc,4.0.0+ds-5,web,1,r7-base-sources.tar,sources/129
+less,590-2.1~deb12u2,postgres,1,r7-base-sources.tar,sources/077
+libabw,0.1.3-1,worker,1,r7-review.tar,sources/debian
+libassuan,2.5.5-5,postgres worker,2,r7-review.tar,sources/debian
+libavif,1.2.1-1.2,web,1,r7-base-sources.tar,sources/130
+libbsd,0.11.7-2,postgres worker,2,r7-review.tar,sources/debian
+libbsd,0.12.2-2,web,1,r7-base-sources.tar,sources/131
+libcap-ng,0.8.3-1,api postgres worker,3,r7-base-sources.tar,sources/034
+libcap-ng,0.8.5-4,web,1,r7-base-sources.tar,sources/132
+libcap2,1:2.66-4+deb12u3,api postgres worker,4,r7-review.tar,sources/debian
+libcap2,1:2.75-10+deb13u1,web,1,r7-base-sources.tar,sources/133
+libde265,1.1.3-0+deb13u1,web,1,r7-base-sources.tar,sources/193
+libdeflate,1.14-1,worker,1,r7-review.tar,sources/debian
+libdeflate,1.23-2,web,1,r7-base-sources.tar,sources/134
+libe-book,0.1.3-2,worker,1,r7-review.tar,sources/debian
+libedit,3.1-20221030-2,postgres,1,r7-base-sources.tar,sources/035
+libedit,3.1-20250104-1,web,1,r7-base-sources.tar,sources/135
+libeot,0.01-5+deb12u1,worker,1,r7-review.tar,sources/debian
+libepoxy,1.5.10-1,worker,1,r7-review.tar,sources/debian
+libepubgen,0.1.1-1,worker,1,r7-review.tar,sources/debian
+libetonyek,0.1.10-3,worker,1,r7-review.tar,sources/debian
+libexttextcat,3.4.5-1,worker,2,r7-review.tar,sources/debian
+libffi,3.4.4-1,api postgres worker,3,r7-base-sources.tar,sources/036
+libffi,3.4.8-2,web,1,r7-base-sources.tar,sources/136
+libgav1,0.19.0-3,web,1,r7-base-sources.tar,sources/137
+libgcrypt20,1.10.1-3+deb12u1,api postgres worker,3,r7-base-sources.tar,sources/078
+libgcrypt20,1.11.0-7+deb13u1,web,1,r7-base-sources.tar,sources/138
+libgd2,2.3.3-14~deb13u3,web,1,r7-base-sources.tar,sources/194
+libgpg-error,1.46-1,api postgres worker,3,r7-base-sources.tar,sources/037
+libgpg-error,1.51-4,web,1,r7-base-sources.tar,sources/139
+libheif,1.23.6-2~deb13u1,web,3,r7-base-sources.tar,sources/140
+libice,2:1.0.10-1,worker,1,r7-review.tar,sources/debian
+libidn2,2.3.3-1,api postgres worker,3,r7-base-sources.tar,sources/038
+libidn2,2.3.8-2,web,1,r7-base-sources.tar,sources/141
+libimagequant,2.18.0-1,web,1,r7-base-sources.tar,sources/142
+libjpeg-turbo,1:2.1.5-2,worker,1,r7-review.tar,sources/debian
+libjpeg-turbo,1:2.1.5-4,web,1,r7-base-sources.tar,sources/143
+libjson-perl,4.10000-1,postgres,1,r7-base-sources.tar,sources/144
+libksba,1.6.3-2,postgres worker,2,r7-review.tar,sources/debian
+liblangtag,0.6.4-2,worker,2,r7-review.tar,sources/debian
+libmd,1.0.4-2,api postgres worker,3,r7-base-sources.tar,sources/039
+libmd,1.1.0-2,web,1,r7-base-sources.tar,sources/145
+libmwaw,0.3.21-1,worker,1,r7-review.tar,sources/debian
+libnsl,1.3.0-2,api worker,2,r7-base-sources.tar,sources/040
+libnumbertext,1.0.11-1,worker,2,r7-review.tar,sources/debian
+libodfgen,0.1.8-2,worker,1,r7-review.tar,sources/debian
+liborcus,0.17.2-2,worker,2,r7-review.tar,sources/debian
+libpng1.6,1.6.39-2+deb12u6,worker,1,r7-review.tar,sources/debian
+libpng1.6,1.6.48-1+deb13u6,web,1,r7-base-sources.tar,sources/146
+libpsl,0.21.2-1,worker,1,r7-review.tar,sources/debian
+libpsl,0.21.2-1.1,web,1,r7-base-sources.tar,sources/147
+libreoffice,4:7.4.7-1+deb12u14,worker,13,r7-review.tar,sources/debian
+librevenge,0.0.5-3,worker,1,r7-review.tar,sources/debian
+libseccomp,2.5.4-1+deb12u1,api postgres worker,3,r7-base-sources.tar,sources/041
+libseccomp,2.6.0-2,web,1,r7-base-sources.tar,sources/148
+libselinux,3.4-1,api postgres worker,3,r7-base-sources.tar,sources/042
+libselinux,3.8.1-1,web,1,r7-base-sources.tar,sources/149
+libsemanage,3.4-1,api postgres worker,6,r7-base-sources.tar,sources/043
+libsemanage,3.8.1-1,web,2,r7-base-sources.tar,sources/150
+libsepol,3.4-2.1,api postgres worker,3,r7-base-sources.tar,sources/044
+libsepol,3.8.1-1,web,1,r7-base-sources.tar,sources/151
+libsm,2:1.2.3-1,worker,1,r7-review.tar,sources/debian
+libssh2,1.10.0-3+deb12u1,worker,1,r7-review.tar,sources/debian
+libssh2,1.11.1-1+deb13u2,web,1,r7-base-sources.tar,sources/152
+libstaroffice,0.0.7-1,worker,1,r7-review.tar,sources/debian
+libtasn1-6,4.19.0-2+deb12u1,api postgres worker,3,r7-base-sources.tar,sources/079
+libtasn1-6,4.20.0-2+deb13u1,web,1,r7-base-sources.tar,sources/153
+libtirpc,1.3.3+ds-1,api worker,4,r7-base-sources.tar,sources/045
+libtool,2.4.7-7~deb12u1,worker,1,r7-review.tar,sources/debian
+libunistring,1.0-2,api postgres worker,3,r7-base-sources.tar,sources/046
+libunistring,1.3-2,web,1,r7-base-sources.tar,sources/154
+libunwind,1.6.2-3,worker,1,r7-review.tar,sources/debian
+libwebp,1.2.4-0.2+deb12u1,worker,1,r7-review.tar,sources/debian
+libwebp,1.5.0-0.1,web,2,r7-base-sources.tar,sources/155
+libwpd,0.10.3-2,worker,1,r7-review.tar,sources/debian
+libwpg,0.3.3-1,worker,1,r7-review.tar,sources/debian
+libwps,0.4.13-1,worker,1,r7-review.tar,sources/debian
+libx11,2:1.8.12-1,web,2,r7-base-sources.tar,sources/156
+libx11,2:1.8.4-2+deb12u2,worker,3,r7-review.tar,sources/debian
+libxau,1:1.0.11-1,web,1,r7-base-sources.tar,sources/157
+libxau,1:1.0.9-1,worker,1,r7-review.tar,sources/debian
+libxcb,1.15-1,worker,3,r7-review.tar,sources/debian
+libxcb,1.17.0-2,web,1,r7-base-sources.tar,sources/158
+libxcrypt,1:4.4.33-2,api postgres worker,3,r7-base-sources.tar,sources/047
+libxcrypt,1:4.4.38-1,web,1,r7-base-sources.tar,sources/159
+libxdmcp,1:1.1.2-3,worker,1,r7-review.tar,sources/debian
+libxdmcp,1:1.1.5-1,web,1,r7-base-sources.tar,sources/160
+libxext,2:1.3.4-1,worker,1,r7-review.tar,sources/debian
+libxinerama,2:1.1.4-3,worker,1,r7-review.tar,sources/debian
+libxml2,2.12.7+dfsg+really2.9.14-2.1+deb13u3,web,1,r7-base-sources.tar,sources/161
+libxml2,2.9.14+dfsg-1.3~deb12u6,postgres worker,2,r7-review.tar,sources/debian
+libxpm,1:3.5.17-1+deb13u1,web,1,r7-base-sources.tar,sources/162
+libxrandr,2:1.5.2-2,worker,1,r7-review.tar,sources/debian
+libxrender,1:0.9.10-1.1,worker,1,r7-review.tar,sources/debian
+libxslt,1.1.35-1+deb12u4,postgres worker,2,r7-review.tar,sources/debian
+libxslt,1.1.35-1.2+deb13u3,web,1,r7-base-sources.tar,sources/163
+libyuv,0.0.1904.20250204-1,web,1,r7-base-sources.tar,sources/164
+libzstd,1.5.4+dfsg2-5,api worker,2,r7-base-sources.tar,sources/048
+libzstd,1.5.4+dfsg2-5+deb12u1,postgres,2,r7-base-sources.tar,sources/080
+libzstd,1.5.7+dfsg-1,web,1,r7-base-sources.tar,sources/165
+llvm-toolchain-19,1:19.1.7-3~deb12u1,postgres,1,r7-base-sources.tar,sources/049
+lvm2,2.03.16-2,postgres,2,r7-base-sources.tar,sources/050
+lz4,1.10.0-4,web,1,r7-base-sources.tar,sources/166
+lz4,1.9.4-1,api postgres worker,3,r7-base-sources.tar,sources/051
+mawk,1.3.4.20200120-3.1,api postgres worker,3,r7-base-sources.tar,sources/052
+mawk,1.3.4.20250131-1,web,1,r7-base-sources.tar,sources/167
+mhash,0.9.9.9-9,worker,1,r7-review.tar,sources/debian
+mythes,2:1.2.5-1,worker,1,r7-review.tar,sources/debian
+ncurses,6.4-4,api postgres worker,12,r7-base-sources.tar,sources/053
+ncurses,6.5+20250216-2,web,3,r7-base-sources.tar,sources/168
+netbase,6.4,api postgres worker,3,r7-base-sources.tar,sources/054
+nettle,3.10.1-1,web,2,r7-base-sources.tar,sources/169
+nettle,3.8.1-2,api postgres worker,6,r7-base-sources.tar,sources/055
+nghttp2,1.52.0-1+deb12u3,worker,1,r7-review.tar,sources/debian
+nghttp2,1.64.0-1.1+deb13u2,web,1,r7-base-sources.tar,sources/170
+nghttp3,1.8.0-1,web,1,r7-base-sources.tar,sources/171
+nginx,1.30.9-1~trixie,web,1,r7-base-sources.tar,sources/196
+nginx-module-acme,1.30.9+0.4.2-1~trixie,web,1,r7-base-sources.tar,sources/197
+nginx-module-geoip,1.30.9-1~trixie,web,1,r7-base-sources.tar,sources/198
+nginx-module-image-filter,1.30.9-1~trixie,web,1,r7-base-sources.tar,sources/199
+nginx-module-njs,1.30.9+1.0.2-1~trixie,web,1,r7-base-sources.tar,sources/200
+nginx-module-xslt,1.30.9-1~trixie,web,1,r7-base-sources.tar,sources/201
+npth,1.6-3,postgres worker,2,r7-review.tar,sources/debian
+nspr,2:4.35-1,worker,1,r7-review.tar,sources/debian
+nss,2:3.87.1-1+deb12u4,worker,1,r7-review.tar,sources/debian
+nss-wrapper,1.1.12-1,postgres,1,r7-base-sources.tar,sources/056
+openjpeg2,2.5.0-2+deb12u3,worker,1,r7-review.tar,sources/debian
+openldap,2.5.13+dfsg-5,postgres worker,2,r7-review.tar,sources/debian
+openldap,2.6.10+dfsg-1,web,1,r7-base-sources.tar,sources/172
+openssl,3.0.22-1~deb12u2,api postgres worker,6,r7-base-sources.tar,sources/081
+openssl,3.5.10-1~deb13u1,web,3,r7-base-sources.tar,sources/195
+orc,1:0.4.33-2,worker,1,r7-review.tar,sources/debian
+p11-kit,0.24.1-2,api postgres worker,3,r7-base-sources.tar,sources/057
+p11-kit,0.25.5-3,web,1,r7-base-sources.tar,sources/173
+pam,1.5.2-6+deb12u2,api postgres worker,12,r7-base-sources.tar,sources/058
+pam,1.7.0-5,web,4,r7-base-sources.tar,sources/174
+pcre2,10.42-1+deb12u2,api postgres worker,3,r7-base-sources.tar,sources/082
+pcre2,10.46-1~deb13u3,web,1,r7-base-sources.tar,sources/175
+perl,5.36.0-7+deb12u4,api postgres worker,6,r7-base-sources.tar,sources/083
+perl,5.40.1-6+deb13u1,web,1,r7-base-sources.tar,sources/176
+pinentry,1.2.1-1,postgres worker,2,r7-review.tar,sources/debian
+pixman,0.42.2-1,worker,1,r7-review.tar,sources/debian
+poppler,22.12.0-2+deb12u3,worker,1,r7-review.tar,sources/debian
+postgresql-16,16.16-1.pgdg12+1,postgres,2,r7-base-sources.tar,sources/202
+postgresql-19,19.0-2.pgdg12+1,postgres,1,r7-base-sources.tar,sources/203
+postgresql-common,297.pgdg12+1,postgres,2,r7-base-sources.tar,sources/204
+raptor2,2.0.15-4+deb12u1,worker,1,r7-review.tar,sources/debian
+rasqal,0.9.33-2,worker,1,r7-review.tar,sources/debian
+readline,8.2-1.3,api postgres worker,6,r7-base-sources.tar,sources/059
+redland,1.0.17-3,worker,1,r7-review.tar,sources/debian
+rtmpdump,2.4+20151223.gitfa8646d.1-2,web worker,2,r7-review.tar,sources/debian
+rust-rav1e,0.7.1-9,web,1,r7-base-sources.tar,sources/177
+rust-sequoia-sqv,1.3.0-3,web,1,r7-base-sources.tar,sources/178
+sed,4.9-1+deb12u1,api postgres worker,3,r7-base-sources.tar,sources/060
+sed,4.9-2+deb13u1,web,1,r7-base-sources.tar,sources/179
+sensible-utils,0.0.17+nmu1,postgres worker,2,r7-review.tar,sources/debian
+shadow,1:4.13+dfsg1-1+deb12u2,api postgres worker,6,r7-base-sources.tar,sources/061
+shadow,1:4.17.4-2,web,2,r7-base-sources.tar,sources/180
+sqlite3,3.40.1-2+deb12u2,api postgres worker,3,r7-base-sources.tar,sources/062
+sqlite3,3.46.1-7+deb13u2,web,1,r7-base-sources.tar,sources/181
+ssl-cert,1.1.2,postgres,1,r7-base-sources.tar,sources/063
+svt-av1,2.3.0+dfsg-1,web,1,r7-base-sources.tar,sources/182
+systemd,252.39-1~deb12u2,api postgres worker,8,r7-base-sources.tar,sources/064
+systemd,257.13-1~deb13u1,web,2,r7-base-sources.tar,sources/183
+sysvinit,3.06-4,api postgres worker,3,r7-base-sources.tar,sources/065
+sysvinit,3.14-4,web,1,r7-base-sources.tar,sources/184
+tar,1.34+dfsg-1.2+deb12u1,api postgres worker,3,r7-base-sources.tar,sources/066
+tar,1.35+dfsg-3.1,web,1,r7-base-sources.tar,sources/185
+tiff,4.5.0-6+deb12u5,worker,1,r7-review.tar,sources/debian
+tiff,4.7.0-3+deb13u3,web,1,r7-base-sources.tar,sources/186
+tzdata,2026f-0+deb12u1,api postgres worker,3,r7-base-sources.tar,sources/084
+tzdata,2026f-0+deb13u1,web,1,r7-base-sources.tar,sources/187
+ucf,3.0043+nmu1+deb12u1,postgres worker,2,r7-review.tar,sources/debian
+usrmerge,37~deb12u1,api postgres worker,3,r7-base-sources.tar,sources/067
+util-linux,2.38.1-5+deb12u3,api worker,16,r7-base-sources.tar,sources/068
+util-linux,2.38.1-5+deb12u4,postgres,9,r7-base-sources.tar,sources/085
+util-linux,2.41.5-0+deb13u1,web,9,r7-base-sources.tar,sources/188
+xmlsec1,1.2.37-2,worker,2,r7-review.tar,sources/debian
+xorg,1:7.7+23,worker,1,r7-review.tar,sources/debian
+xxhash,0.8.1-1,api postgres worker,3,r7-base-sources.tar,sources/069
+xxhash,0.8.3-2,web,1,r7-base-sources.tar,sources/189
+xz-utils,5.4.1-1+deb12u2,api postgres worker,4,r7-base-sources.tar,sources/086
+xz-utils,5.8.1-1+deb13u2,web,1,r7-base-sources.tar,sources/190
+yajl,2.1.0-3+deb12u2,worker,1,r7-review.tar,sources/debian
+z3,4.8.12-3.1,postgres,1,r7-base-sources.tar,sources/070
+zlib,1:1.2.13.dfsg-1,api postgres worker,3,r7-base-sources.tar,sources/087
+zlib,1:1.3.dfsg+really1.3.1-1+deb13u1,web,1,r7-base-sources.tar,sources/191
+zxing-cpp,1.4.0-3,worker,1,r7-review.tar,sources/debian

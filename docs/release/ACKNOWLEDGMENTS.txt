@@ -1,0 +1,41 @@
+BizToolbox OSS — Third-party acknowledgments
+
+The following acknowledgments concern bundled components. None of the
+upstream projects endorses BizToolbox. Retain the applicable licenses,
+copyrights, conditions and disclaimers alongside these credits.
+
+OpenSSL 1.1.1w and Original SSLeay
+
+This product includes software developed by the OpenSSL Project
+for use in the OpenSSL Toolkit (http://www.openssl.org/)
+This product includes cryptographic software written by Eric Young
+(eay@cryptsoft.com)
+This product includes software written by Tim Hudson (tjh@cryptsoft.com).
+
+Independent JPEG Group and libjpeg-turbo
+
+This software is based in part on the work of the Independent JPEG Group.
+It uses libjpeg-turbo. See the IJG README, libjpeg-turbo license and
+SIMD attribution in the accompanying notices.
+
+FreeType
+
+This software uses The FreeType Project (https://freetype.org/).
+See the FreeType Project License and the notices in the component packages.
+
+FFmpeg and GEOS
+
+This software uses libraries from the FFmpeg project (https://ffmpeg.org/)
+and GEOS (https://libgeos.org/). The shared libraries in the OpenCV and
+Shapely packages carry LGPL notices. See the accompanying license texts.
+
+RapidOCR and PaddleOCR
+
+RapidOCR code is credited to the RapidOCR Authors. Model weights are
+attributed to Baidu and/or the applicable PaddleOCR rights holders.
+See ocr/MODEL_LICENSES.md for the full upstream attribution.
+
+dingtalk-jsapi 3.2.9 — bundled dingtalk-javascript-env module only
+
+Copyright (c) 2017 钉钉开放平台团队
+See web/third-party-licenses.txt for the accompanying MIT terms.

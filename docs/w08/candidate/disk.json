@@ -1,0 +1,28 @@
+{
+  "worker_reserve": {
+    "generation": 1,
+    "state": "failed",
+    "code": "STORAGE"
+  },
+  "worker_inodes": {
+    "generation": 1,
+    "state": "failed",
+    "code": "STORAGE"
+  },
+  "recovered": {
+    "generation": 1,
+    "state": "succeeded",
+    "code": null
+  },
+  "temporary_write": 507,
+  "library_space": 507,
+  "library_write": 507,
+  "library_recovered": true,
+  "pending": 0,
+  "restarts": 0,
+  "worker_image_sha256": {
+    "worker.py": "05c009f899fc3f94970ca0620ed314e410386b19ff915e6a12a991343b18e4d5",
+    "core/storage.py": "4b7f8e09d49a20569b8ee579ad61b1b37fbb44113ef742a3e9d2da3b6541f19e"
+  },
+  "worker_bind_mounts": 0
+}

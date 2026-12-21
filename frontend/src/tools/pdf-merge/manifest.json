@@ -1,0 +1,12 @@
+{
+  "id": "pdf-merge",
+  "name": "PDF 合并",
+  "category": "文档",
+  "description": "按文件列表顺序合并 2 至 30 份 PDF，合计最多 100 页。",
+  "aliases": ["拼接", "合并"],
+  "icon": "document",
+  "type": "tool",
+  "processing": "server",
+  "version": "1.0.0",
+  "apiVersion": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "timestamp",
+  "name": "时间戳",
+  "category": "文本与编码",
+  "description": "秒或毫秒与 UTC 日期时间互转。日期格式为 YYYY-MM-DD HH:mm:ss，可带三位毫秒。",
+  "aliases": ["Unix", "UTC", "毫秒"],
+  "icon": "code",
+  "type": "tool",
+  "processing": "browser",
+  "version": "1.0.0",
+  "apiVersion": 1
+}
