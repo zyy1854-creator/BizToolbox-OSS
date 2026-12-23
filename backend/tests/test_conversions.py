@@ -107,3 +107,95 @@ def test_bad_office(tmp_path):
         )
     with pytest.raises(SystemExit, match="12"):
         convert("word-to-pdf", {}, "pdf", [src], tmp_path / "out")
+
+
+def test_duration_roundtrip(tmp_path):
+    from datetime import timedelta
+
+    from openpyxl import Workbook
+
+    book = Workbook()
+    value = timedelta(hours=49, minutes=25)
+    book.active["A1"] = value
+    book.active["A1"].number_format = "[h]:mm"
+    out = tmp_path / "duration.xls"
+    sheets.to_xls(book, out)
+    old = xlrd.open_workbook(str(out), formatting_info=True)
+    cell = old.sheet_by_index(0).cell(0, 0)
+    assert cell.value == pytest.approx(value.total_seconds() / 86400)
+    assert old.format_map[old.xf_list[cell.xf_index].format_key].format_str.startswith(
+        "[h]"
+    )
+    sheets.from_xls(out, tmp_path / "again.xlsx")
+    assert load_workbook(tmp_path / "again.xlsx").active["A1"].value == value
+
+
+@pytest.mark.parametrize(
+    ("failure", "exit_code"), [("font", 9), ("timeout", 13), ("program", 9)]
+)
+def test_office_failures(tmp_path, monkeypatch, failure, exit_code):
+    import subprocess
+
+    from app.processors import office
+
+    monkeypatch.chdir(tmp_path)
+    src = tmp_path / "file.docx"
+    with ZipFile(src, "w") as z:
+        z.writestr("word/document.xml", "<doc/>")
+    monkeypatch.setattr(office.shutil, "which", lambda name: name)
+
+    def fonts(*a, **kw):
+        if failure == "font":
+            raise subprocess.TimeoutExpired("fc-list", 5)
+        return b"font"
+
+    def run(args, **kwargs):
+        if failure == "timeout":
+            raise subprocess.TimeoutExpired("soffice", 95)
+        return subprocess.CompletedProcess(args, 1)
+
+    monkeypatch.setattr(subprocess, "check_output", fonts)
+    monkeypatch.setattr(subprocess, "run", run)
+    with pytest.raises(SystemExit) as caught:
+        office.word_pdf(src, tmp_path / "out")
+    assert caught.value.code == exit_code
+
+
+@pytest.mark.parametrize("rotation", [0, 90, 180])
+def test_rotated_label(tmp_path, rotation):
+    from pypdf.generic import DictionaryObject
+
+    writer = PdfWriter()
+    page = writer.add_blank_page(200, 400)
+    font = DictionaryObject(
+        {
+            NameObject("/Type"): NameObject("/Font"),
+            NameObject("/Subtype"): NameObject("/Type1"),
+            NameObject("/BaseFont"): NameObject("/Helvetica"),
+        }
+    )
+    page[NameObject("/Resources")] = DictionaryObject(
+        {NameObject("/Font"): DictionaryObject({NameObject("/F1"): font})}
+    )
+    stream = DecodedStreamObject()
+    stream.set_data(b"BT /F1 12 Tf 0 1 -1 0 80 100 Tm (ORDER) Tj ET")
+    page[NameObject("/Contents")] = writer._add_object(stream)
+    page.rotate(rotation)
+    writer.write(tmp_path / "src")
+    convert("pdf-to-word", {"ocr": False}, "docx", [tmp_path / "src"], tmp_path / "out")
+    assert "ORDER" in [p.text for p in Document(tmp_path / "out").paragraphs]
+
+
+def test_empty_scan_ocr(tmp_path, monkeypatch):
+    from app.processors import layout
+
+    writer = PdfWriter()
+    writer.add_blank_page(100, 100)
+    writer.write(tmp_path / "src")
+
+    def empty(image):
+        raise SystemExit(11)
+
+    monkeypatch.setattr(layout, "recognizer", lambda: empty)
+    with pytest.raises(SystemExit, match="11"):
+        layout.to_word(tmp_path / "src", tmp_path / "out", True)

@@ -40,7 +40,9 @@ const messages = {
   INVALID_IMAGE: '图片损坏或格式不支持，请检查后重新上传',
   LIMIT: '像素、行数、页数或资源消耗超过限制',
   IO: '临时存储异常，请稍后重试',
-  STORAGE: '输出过大或可用空间不足',
+  INTERRUPTED: '处理服务停止，请重试',
+  PROCESSOR_ERROR: '转换进程异常退出，请重试或联系管理员',
+  STORAGE: '磁盘或存储配额不足，请联系管理员',
   TIMEOUT: '转换超时，请减少文件大小或页数',
   LEASE_LOST: '处理进程中断，请重试',
 }

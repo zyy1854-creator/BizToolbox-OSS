@@ -209,6 +209,7 @@ onUnmounted(() => {
           v-for="item in choices"
           :key="item.key"
           :class="{ selected: item.key === view }"
+          :aria-current="item.key === view ? 'page' : undefined"
           @click="go(item.key)"
         >
           <component :is="item.icon" />{{ item.name }}

@@ -7,6 +7,7 @@ from http.cookiejar import CookieJar
 from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.error import HTTPError
 from urllib.parse import urlparse
 from urllib.request import HTTPCookieProcessor, Request, build_opener
 from uuid import uuid4
@@ -61,15 +62,25 @@ def run(tool, files, params=None, error=None, ext="pdf"):
             timeout=12,
         ) as response:
             ids.append(json.load(response)["id"])
-    job = api(
-        "jobs",
-        {
-            "files": ids,
-            "request_id": str(uuid4()),
-            "processor": tool,
-            "params": params or {},
-        },
-    )
+    try:
+        job = api(
+            "jobs",
+            {
+                "files": ids,
+                "request_id": str(uuid4()),
+                "processor": tool,
+                "params": params or {},
+            },
+        )
+    except HTTPError as exc:
+        if exc.code != 409 or error not in {"OFFICE_MISSING", "OCR_MISSING"}:
+            raise
+        expected = "LibreOffice" if error == "OFFICE_MISSING" else "OCR"
+        assert expected in json.load(exc)["detail"]
+        for key in ids:
+            api("files/" + key, {}, "DELETE")
+        print(tool, "rejected at admission", error, flush=True)
+        return
     path = "jobs/" + job["id"]
     for _ in range(500):
         row = api(path)

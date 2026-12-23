@@ -175,6 +175,7 @@ frontend/src/app/App.vue
 frontend/src/app/Theme.vue
 frontend/src/app/catalog.css
 frontend/src/app/jobs.css
+frontend/src/boot/theme.js
 frontend/src/features/Catalog.vue
 frontend/src/features/Identities.vue
 frontend/src/features/Jobs.vue

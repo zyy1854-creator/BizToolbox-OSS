@@ -86,10 +86,36 @@ def prepare(root, lock, fetch=False):
     print(f"Verified {len(expected)} packages for Linux amd64")
 
 
+def pinned(lock, requirements):
+    """Print hash-locked CPython requirements for the Linux amd64 image."""
+    wheels = {
+        re.sub("[-_.]+", "-", r["package"].lower()): r
+        for path, r in entries(lock).items()
+        if path.suffix == ".whl"
+    }
+    for raw in requirements.read_text(encoding="utf8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        name, sep, version = line.partition(";")[0].strip().partition("==")
+        wheel = wheels.get(re.sub("[-_.]+", "-", name.lower()))
+        if (
+            not sep
+            or not wheel
+            or wheel["version"] != version
+            or not re.fullmatch("[0-9a-f]{64}", wheel["sha256"])
+        ):
+            raise ValueError("Missing or inconsistent Linux wheel: " + name)
+        print(line + " --hash=sha256:" + wheel["sha256"])
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["fetch", "verify"])
+    parser.add_argument("mode", choices=["fetch", "verify", "pin"])
     parser.add_argument("directory", type=Path)
     parser.add_argument("--lock", type=Path, default=LOCK)
     args = parser.parse_args()
-    prepare(args.directory, args.lock, args.mode == "fetch")
+    if args.mode == "pin":
+        pinned(args.lock, args.directory)
+    else:
+        prepare(args.directory, args.lock, args.mode == "fetch")

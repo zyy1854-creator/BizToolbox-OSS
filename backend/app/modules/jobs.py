@@ -3,6 +3,7 @@
 import asyncio
 import json
 import os
+from contextlib import AsyncExitStack, asynccontextmanager
 from uuid import UUID, uuid4
 
 from fastapi import APIRouter, HTTPException, Request
@@ -17,7 +18,7 @@ from app.core.database import engine, one
 from app.core.security import identity
 
 from .accounts import Input
-from .catalog import available
+from .catalog import available, worker_engines
 
 router = APIRouter(prefix="/api/jobs")
 PUBLIC = """id,processor,version,parent_id,state,created_at,finished_at,progress,seq,
@@ -104,6 +105,23 @@ async def enqueue(
             ):
                 raise HTTPException(409, "同一请求编号不能更改文件、顺序或参数")
             return {"id": previous["id"]}
+        # Existing request IDs must remain replayable across worker changes.
+        required = (
+            "office"
+            if processor == "word-to-pdf"
+            else "ocr"
+            if params.get("ocr")
+            else None
+        )
+        if required:
+            capabilities = await worker_engines(db)
+            if not capabilities:
+                raise HTTPException(503, "暂未收到转换服务的能力信息，请稍后再试")
+            if not capabilities[required]:
+                raise HTTPException(
+                    409,
+                    "未安装 LibreOffice" if required == "office" else "未安装本地 OCR",
+                )
         if parent:
             alive(source)
             if source["state"] not in ("failed", "cancelled"):
@@ -313,6 +331,28 @@ async def download(key: UUID, request: Request):
                     "Content-Disposition": f'attachment; filename="{filename}"',
                 },
             )
-        return FileResponse(
+        return OpenResult(
             storage.path(result["id"]), filename=filename, media_type=result["mime"]
         )
+
+
+class OpenResult(FileResponse):
+    """Open before sending headers. Preserve Starlette ranges and conditional headers."""
+
+    @asynccontextmanager
+    async def _open_file(self):
+        yield self.handle
+
+    async def __call__(self, scope, receive, send):
+        async with AsyncExitStack() as stack:
+            try:
+                self.handle = await stack.enter_async_context(super()._open_file())
+            except FileNotFoundError:
+                await Response(status_code=410)(scope, receive, send)
+                return
+            self.stat_result = os.fstat(self.handle.fileno())
+            self.set_stat_headers(self.stat_result)
+            # A pathsend extension would reopen the path after the expiry check.
+            extensions = dict(scope.get("extensions", {}))
+            extensions.pop("http.response.pathsend", None)
+            await super().__call__({**scope, "extensions": extensions}, receive, send)

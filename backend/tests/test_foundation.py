@@ -278,7 +278,25 @@ def test_foundation():
         )
         for _ in range(5):
             login(fresh, "alice", "wrong-password", 401)
-        login(fresh, "alice", "reset-secret", 429)
+        login(fresh, "alice", "reset-secret", 401)
+
+        async def backoff(seconds):
+            async with engine.begin() as db:
+                row = await one(
+                    db,
+                    "SELECT failures,extract(epoch from retry_after-now()) AS delay FROM users WHERE username='alice'",
+                )
+                assert seconds - 10 < row["delay"] <= seconds
+                await db.execute(
+                    text(
+                        "UPDATE users SET retry_after=now()-interval '1 second' WHERE username='alice'"
+                    )
+                )
+
+        fresh.portal.call(backoff, 60)
+        login(fresh, "alice", "wrong-password", 401)
+        fresh.portal.call(backoff, 120)
+        login(fresh, "alice", "reset-secret")
     asyncio.run(check_maintenance())
 
 

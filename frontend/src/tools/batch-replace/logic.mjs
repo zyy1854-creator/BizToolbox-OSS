@@ -1,5 +1,6 @@
 export function run({ text, rules }) {
-  const rows = rules.split(/\r?\n/)
+  const rows = rules.split(/\r\n?|\n/).filter((row) => row.trim() !== '')
+  if (!rows.length) throw Error('请至少填写一条替换规则')
   if (rows.length > 100) throw Error('最多 100 条规则')
   for (const row of rows) {
     const i = row.indexOf('=>')

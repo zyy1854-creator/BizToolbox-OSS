@@ -5,6 +5,7 @@ import { ElMessage } from 'element-plus'
 const props = defineProps({ admin: Boolean, query: String })
 const site = useSite(),
   rows = ref([]),
+  deleting = ref(null),
   busy = ref(false),
   error = ref('')
 const blank = () => ({ name: '', url: '', enabled: true, position: 100 })
@@ -28,7 +29,8 @@ async function load() {
 async function save(remove = false) {
   if (busy.value) return
   const { name, url, enabled, position, id } = form.value
-  if (remove && !confirm('删除外链“' + name + '”？')) return
+  if (remove && (!id || deleting.value !== id)) return
+  deleting.value = null
   busy.value = true
   error.value = ''
   try {
@@ -59,7 +61,7 @@ onMounted(load)
       <a v-else :href="row.url" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"
         >{{ row.name }} ↗ <small>{{ row.host }}</small></a
       >
-      <button v-if="admin" :disabled="busy" @click="form = { ...row }">
+      <button v-if="admin" :disabled="busy" @click="deleting = null; form = { ...row }">
         {{ row.enabled ? '编辑' : '已停用 · 编辑' }}
       </button>
     </div>
@@ -82,12 +84,15 @@ onMounted(load)
       <div class="actions">
         <button class="primary" :disabled="busy">{{ form.id ? '保存外链' : '新增外链' }}</button><button
           type="button"
-          @click="form = blank()"
+          @click="deleting = null; form = blank()"
         >
           清空</button
-        ><button v-if="form.id" type="button" class="danger" :disabled="busy" @click="save(true)">
-          删除外链
-        </button>
+        ><template v-if="form.id && deleting === form.id">
+          <span>删除外链“{{ form.name }}”？</span>
+          <button type="button" class="danger" :disabled="busy" @click="save(true)">确认删除</button>
+          <button type="button" @click="deleting = null">保留</button>
+        </template>
+        <button v-else-if="form.id" type="button" class="danger" :disabled="busy" @click="deleting = form.id">删除外链</button>
       </div>
     </form>
   </section>

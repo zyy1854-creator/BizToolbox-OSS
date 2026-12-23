@@ -97,9 +97,9 @@ async function submit() {
       </table>
     </div>
   </section>
-  <dialog ref="modal" @close="form.password = ''">
+  <dialog ref="modal" aria-labelledby="account-dialog-title" @close="form.password = ''">
     <form @submit.prevent="submit">
-      <h2>{{ action }}</h2>
+      <h2 id="account-dialog-title">{{ action }}</h2>
       <p v-if="current" class="muted">将对 {{ current.username }} 执行此操作，已有会话会立即失效。</p>
       <template v-else>
         <label

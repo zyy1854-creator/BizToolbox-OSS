@@ -26,6 +26,7 @@ const bundledLicenses = {
 }
 
 export default defineConfig({
+  publicDir: 'src/boot',
   plugins: [catalogPlugin(), vue(), bundledLicenses],
   build: { license: { fileName: 'third-party-licenses.txt' } },
   server: {

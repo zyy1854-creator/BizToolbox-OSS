@@ -2,7 +2,7 @@
   "id": "regex",
   "name": "正则测试",
   "category": "文本与编码",
-  "description": "全局匹配，显示位置与内容。可随时停止，超过两秒自动中止。",
+  "description": "使用 JavaScript Unicode 语法全局匹配，显示位置与内容。可随时停止，超过两秒自动中止。",
   "aliases": ["正则表达式", "RegExp"],
   "icon": "code",
   "type": "tool",

@@ -61,7 +61,7 @@ async def run(service):
     except NotImplementedError:
         pass  # Windows event loops have no Unix signal watcher.
     extras = engines() if service == "worker" else ()
-    runner = asyncio.create_task(work(stop)) if service == "worker" else None
+    runner = asyncio.create_task(work(stop, extras)) if service == "worker" else None
     try:
         while not stop.is_set():
             if runner and runner.done():

@@ -11,4 +11,5 @@ test('金额精度', () => {
     assert.equal(run({ text }), s)
   assert.throws(() => run({ text: '1000000000000' }))
   assert.throws(() => run({ text: '999999999999.995' }))
+  assert.equal(run({ text: '0.50' }), '零元伍角')
 })
