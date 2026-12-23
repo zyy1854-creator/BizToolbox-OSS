@@ -14,7 +14,8 @@ RUN --mount=type=bind,from=frontend_cache,target=/packages \
 COPY index.html vite.config.js ./
 COPY src ./src
 COPY build ./build
-RUN npm run build
+ARG LOCAL_AUTH_ONLY=$OFFLINE_BUILD
+RUN BIZ_LOCAL_AUTH_ONLY="$LOCAL_AUTH_ONLY" npm run build
 
 FROM nginx@sha256:c3f899dfd6a13c4ef53d4337cd87a0cef3f0cd8c908dd6f37ba72caefa06bfbe
 COPY nginx.conf /etc/nginx/nginx.conf

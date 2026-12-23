@@ -205,6 +205,19 @@ def verify_caches(context, cache):
 def prepare(archive, cache, stage, expected):
     files = source_files(archive, expected)
     more = additions(cache / "w08-r7-notices/r7-notices-review.tar", files.pop(CREDITS))
+    if b"ARG LOCAL_AUTH_ONLY=$OFFLINE_BUILD" in files["frontend/Dockerfile"]:
+        # Expected inventory only. Never edit the notice emitted by the bundler.
+        blocks = re.split(rb"(?m)(?=^## )", more["checks/web.txt"])
+        more["checks/web.txt"] = b"".join(
+            block
+            for block in blocks
+            if not block.startswith((b"## dingtalk-jsapi ", b"## promise-polyfill "))
+        )
+        require(
+            digest(more["checks/web.txt"])
+            == "bcdcf88169508cf9e8b1874517abc766bc9dcdbd13349494443d5145d2aea486",
+            "Unexpected local-only web notices",
+        )
     require(not files.keys() & more.keys(), "Duplicated notices")
     files.update(more)
     plan = {

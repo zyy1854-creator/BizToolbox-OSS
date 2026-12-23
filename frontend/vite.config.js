@@ -5,10 +5,23 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { catalogPlugin } from './build/catalog.mjs'
 
+const localOnly = process.env.BIZ_LOCAL_AUTH_ONLY === '1'
+
 // Worker-only imports and tree-shaken entry modules can be absent from Vite's inventory.
 const bundledLicenses = {
   name: 'biz-bundled-licenses',
   apply: 'build',
+  generateBundle(_, bundle) {
+    if (!localOnly) return
+    for (const file of Object.values(bundle)) {
+      if (file.type !== 'chunk') continue
+      for (const id of Object.keys(file.modules)) {
+        if (/node_modules\/(dingtalk-jsapi|promise-polyfill)\//.test(id.replaceAll('\\', '/'))) {
+          throw new Error('Unexpected enterprise SDK module in local-only build: ' + id)
+        }
+      }
+    }
+  },
   writeBundle({ dir }) {
     const output = join(dir, 'third-party-licenses.txt')
     for (const pkg of ['jsqr', 'vue']) {
@@ -26,6 +39,7 @@ const bundledLicenses = {
 }
 
 export default defineConfig({
+  define: { 'import.meta.env.BIZ_LOCAL_AUTH_ONLY': JSON.stringify(localOnly) },
   publicDir: 'src/boot',
   plugins: [catalogPlugin(), vue(), bundledLicenses],
   build: { license: { fileName: 'third-party-licenses.txt' } },

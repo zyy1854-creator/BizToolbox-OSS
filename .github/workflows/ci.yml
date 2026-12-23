@@ -74,6 +74,11 @@ jobs:
           node --check tests/w07.cjs
           npm test
           npm run build
+          grep -q '^## dingtalk-jsapi ' dist/third-party-licenses.txt
+          BIZ_LOCAL_AUTH_ONLY=1 npm run build -- --outDir "$RUNNER_TEMP/local-auth"
+          cd "$RUNNER_TEMP/local-auth"
+          echo "bcdcf88169508cf9e8b1874517abc766bc9dcdbd13349494443d5145d2aea486  third-party-licenses.txt" | sha256sum -c -
+          cd -
           ./node_modules/.bin/playwright-core install --with-deps --only-shell chromium
       - name: Prepare images
         run: |

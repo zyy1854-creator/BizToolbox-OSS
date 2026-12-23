@@ -24,6 +24,7 @@ export function workbenchEntry() {
 }
 
 async function dingCode({ corpId, clientId }) {
+  if (import.meta.env?.BIZ_LOCAL_AUTH_ONLY) throw new Error('离线模式仅支持本地账号')
   const { requestAuthCode$ } = await import('dingtalk-jsapi/api/union/requestAuthCode.js')
   let timer
   try {
