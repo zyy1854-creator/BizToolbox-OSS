@@ -1,49 +1,62 @@
 # BizToolbox-OSS · 企业工具箱
 
-**1.0 发布候选 · v1.0.0-rc.1**
+[![集成测试](https://github.com/zyy1854-creator/BizToolbox-OSS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zyy1854-creator/BizToolbox-OSS/actions/workflows/ci.yml) · [v1.0.0-rc.1 预发布](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/tag/v1.0.0-rc.1) · [Apache-2.0](LICENSE)
 
-Copyright 2026 BizToolbox Contributors
+在自己的服务器上部署一个团队共用的工具箱。**19 个工具在浏览器内运行，11 个工具交给内网服务器处理。** 员工从同一个页面搜索工具、提交文件、下载结果，管理员可以管理账号、工具权限和审计记录。
 
-公共核心采用 [Apache License 2.0](LICENSE)，署名见 [NOTICE](NOTICE)。第三方组件各自遵循其许可，详见[第三方声明](THIRD_PARTY_NOTICES.md)。预构建镜像与离线安装包单独管理。
+[快速安装](#快速安装) · [离线部署](#离线部署) · [安装与运维](docs/34-w09-operations.md) · [参与开发](CONTRIBUTING.md)
 
-BizToolbox 为组织提供浏览器工具、内网文档转换、本地账号、工具管理和审计。19 个工具在浏览器运行，11 个工具使用内网任务队列。软件中心和工具分享默认关闭。企业个性化扩展及客户部署资料独立保管。
+## 文件在哪里处理？
 
-## 选择工具
+| 使用场景 | 常用功能 | 数据去向 |
+| --- | --- | --- |
+| 浏览器工具 | 格式化 JSON、整理文本、计算哈希、生成二维码、调整图片 | 在当前浏览器处理，离开页面前请保存结果 |
+| 内网转换 | 合并或拆分 PDF、PDF 与 Word 互转、Excel 处理、图片转 PDF | 文件上传到自建服务器，在「我的任务」查看进度、取消或下载。结果默认在任务结束 30 分钟后过期 |
+| 团队共享 | 软件中心、工具分享 | 默认关闭。启用后由管理员审核，长期附件单独备份 |
 
-| 任务 | 使用入口 | 数据去向 |
-|---|---|---|
-| 整理文本、格式化 JSON、核对哈希、生成二维码、调整图片 | 搜索工具名称或别名，按页面标识选择本地工具 | 浏览器内处理，切换页面前自行保存结果 |
-| PDF 合并拆分、Word 互转、Excel 处理、图片转 PDF | 选择内网转换工具，提交后从「我的任务」查看、取消或下载 | 上传到自有部署，受权限与过期策略限制 |
-| 维护共享资源 | 管理员按需打开软件中心和工具分享，审核后开放下载 | 长期附件单独备份，与临时转换结果分开管理 |
+## 快速安装
 
-## 从源码开始
+适用于**联网构建、全新部署**。准备 Linux amd64、Git、Python 3.12、Docker Engine 和 Compose v2。已有数据请先阅读[备份与恢复说明](docs/34-w09-operations.md#停写备份)。
 
-Linux amd64，准备 Python 3.12、Docker Engine 和 Compose v2。在全新目录和空闲项目名下运行以下命令。首次源码构建需要网络。命令会在项目目录生成配置。
-
-~~~sh
+```bash
+git clone --branch v1.0.0-rc.1 --depth 1 https://github.com/zyy1854-creator/BizToolbox-OSS.git
+cd BizToolbox-OSS
 python3 scripts/ops.py install -p bizoss-source-first
-~~~
+```
 
-在部署机访问命令输出的回环地址，从本机 .env 读取 BIZ_SETUP_KEY，创建首个本地管理员。确认四项健康后再配置访问入口。切勿将 .env 上传到仓库。双引擎启用、备份、恢复及卸载见[运维手册](docs/34-w09-operations.md)。钉钉、飞书和企业微信配置见[企业登录](docs/21-w05-identity.md)。真实租户及独立 Linux 主机仍待验收。
+1. 在部署机打开命令输出的本地地址。
+2. 从项目目录的 `.env` 读取 `BIZ_SETUP_KEY`，创建第一个管理员。请勿分享或提交这个文件。
+3. 打开「服务状态」，确认 API、数据库、Worker 和维护服务均正常，再配置团队访问入口。
 
-- [文件转换与任务管理](docs/22-w06-tools.md)
-- [参与开发](CONTRIBUTING.md)
-- [私密报告安全问题](SECURITY.md)
-- [测试流程](.github/workflows/ci.yml)
+**需要 Word 转 PDF 或 OCR？** 源码安装默认关闭这两个引擎。按[源码首装说明](docs/34-w09-operations.md#源码首装)启用后重建 Worker。
 
-docs/w04 与 docs/w08 中的历史数据供回归测试使用，不代表生产环境吞吐量。示例电子表格由程序生成。请勿将环境文件、安装包、业务文件或测试数据卷加入源码目录。
+## 离线部署
 
-## 1.0 候选版适用范围
+[下载 RC 制包工具和 SHA256SUMS](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/tag/v1.0.0-rc.1)。当前公开附件含源码和制包脚本，预构建镜像仍在分发审核中。
 
-| 场景 | 已验证范围 | 使用前还需确认 |
-|---|---|---|
-| 本地工具和任务 | 项目专用 WSL2，Linux amd64，Docker 29.1.3，Compose 2.40.3，Python 3.12 | 独立主机、实际浏览器组合、存储容量和并发 |
-| 转换 | R8.1 离线版包含 Office、OCR，源码构建默认关闭这两个引擎 | 核对字体、扫描质量、金额及复杂排版。临时结果默认在任务结束 30 分钟后过期 |
-| 身份与网络 | 离线版仅本地登录。联网版已做三平台模拟联调 | 企业实际租户的扫码、工作台免登、回调及绑定 |
-| 数据恢复 | 冷备份覆盖数据库和已绑定长期附件 | 保管原配置，换新卷恢复。会话及临时结果需重新建立 |
+1. **联网构建机**　准备上述环境和 Docker Buildx。按发布页说明核验附件、解压并运行 `python3 -B build-kit.py`，生成带 Office 和 OCR 的安装包。
+2. **离线目标机**　转入 `output/` 中的安装包和校验文件，独立核对摘要后，按制包工具内的 `README.md` 首装。使用本次制包的摘要，旧版 R8.1 的摘要不适用。
 
-### 性能记录及限制
+离线部署仅支持本地账号。联网部署可配置[钉钉、飞书和企业微信](docs/21-w05-identity.md)。
 
-R7 长测在 12 个逻辑 CPU 的 WSL2 环境运行，客户端共享物理机。预热后 5 个账号以每秒 0.5 次普通请求、每 72 秒一次转换运行 23 小时。345 个完整窗口内共 41,400 次普通请求，零错误，四分钟窗口 P95 最大 10.53 毫秒。805 次图片、230 次 Word、115 次 OCR 转换均通过校验。这个数值只反映给定负载下的稳定性。
+## 试用前须知
 
-R8.1 另做 23 个转换及短时混合测试。二维码下载等待超时和 100 MiB 上传读取中断各出现过一次，复跑通过，原因待查。请按[性能测试说明](tests/performance/README.md)在独立主机复测。当前没有生产吞吐或支持期限承诺。
+当前版本供试用评估。已在项目专用 WSL2 环境验证离线首装和 34 项转换检查。独立 Linux 主机、真实企业租户登录及真人试用仍待验收。处理扫描件、金额或复杂排版时，请人工核对转换结果。
+
+<details>
+<summary>查看历史稳定性测试和已知限制</summary>
+
+R7 在 12 个逻辑 CPU 的 WSL2 环境连续测试 23 小时，客户端与服务端共享物理机。5 个账号合计每秒 0.5 次普通请求、每 72 秒一次转换。41,400 次普通请求零错误，345 个四分钟窗口中最大的 P95 为 10.53 毫秒。805 次图片、230 次 Word、115 次 OCR 转换通过校验。
+
+R8.1 另做了 23 项转换和短时混合测试。二维码下载等待超时和 100 MiB 上传读取中断各出现过一次，复跑通过，原因待查。请在目标主机按[性能测试说明](tests/performance/README.md)评估容量。历史结果不代表当前版本的生产吞吐量。
+
+</details>
+
+## 文档与支持
+
+- [文件转换与任务管理](docs/22-w06-tools.md) · [运行检查](docs/34-w09-operations.md#运行检查) · [恢复与回退](docs/34-w09-operations.md#空机恢复)
+- [贡献指南](CONTRIBUTING.md) · [持续集成](.github/workflows/ci.yml) · [私密报告安全问题](SECURITY.md)
+
+公共核心采用 [Apache License 2.0](LICENSE)。企业定制开发、部署和技术支持可另行提供。第三方组件遵循各自的许可，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
+
+Copyright 2026 BizToolbox Contributors · [NOTICE](NOTICE)
