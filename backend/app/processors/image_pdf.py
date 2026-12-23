@@ -1,5 +1,6 @@
 """Single-use image decoder. Invoked in isolated mode, without app imports."""
 
+import errno
 import sys
 from io import BytesIO
 from pathlib import Path
@@ -54,6 +55,8 @@ if __name__ == "__main__":
     except (OverflowError, MemoryError):
         sys.exit(3)
     except OSError as exc:
-        sys.exit(4 if exc.errno in (28, 27, 122) else 2)
+        if exc.errno == errno.EFBIG:
+            sys.exit(3)
+        sys.exit(4 if exc.errno in (errno.ENOSPC, getattr(errno, "EDQUOT", 122)) else 2)
     except (ValueError, SyntaxError, TypeError, EOFError, IndexError):
         sys.exit(2)

@@ -64,13 +64,16 @@ async function load() {
     if (current === ticket) loading.value = false
   }
 }
+const deleting = ref(null)
 function editCategory(c) {
+  deleting.value = null
   name.value = c?.name || ''
   editing.value = c?.id || ''
 }
 async function saveCategory(remove) {
   if (saving.value) return
-  if (remove && !confirm('删除分类“' + remove.name + '”？')) return
+  if (remove && deleting.value !== remove.id) return
+  deleting.value = null
   saving.value = true
   try {
     const id = remove?.id || editing.value
@@ -128,7 +131,12 @@ onMounted(load)
         <span>{{ item.name }}</span>
         <div class="actions">
           <button @click="editCategory(item)">重命名</button
-          ><button class="danger" :disabled="saving" @click="saveCategory(item)">删除</button>
+          ><template v-if="deleting === item.id">
+            <span>删除此分类？</span>
+            <button class="danger" :disabled="saving" @click="saveCategory(item)">确认删除</button>
+            <button @click="deleting = null">保留</button>
+          </template>
+          <button v-else class="danger" :disabled="saving" @click="deleting = item.id">删除</button>
         </div>
       </div>
     </section>

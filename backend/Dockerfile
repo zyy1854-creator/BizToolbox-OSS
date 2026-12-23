@@ -11,7 +11,8 @@ RUN --mount=type=bind,from=worker_cache,target=/packages \
     set -e; if [ "$OFFLINE_BUILD" = 1 ]; then \
       python /verify.py verify /packages --lock /lock.csv; \
       export PIP_NO_INDEX=1 PIP_FIND_LINKS=/packages/wheels; fi; \
-    pip install --no-cache-dir --only-binary=:all: -r requirements.txt && pip check
+    python /verify.py pin requirements.txt --lock /lock.csv >/tmp/base.lock; \
+    pip install --require-hashes --no-cache-dir --only-binary=:all: -r /tmp/base.lock && pip check
 # Only the worker opts into the offline engines. Never fetch packages at job time.
 ARG WITH_OFFICE=0
 ARG WITH_OCR=0
@@ -26,9 +27,12 @@ RUN --mount=type=bind,from=worker_cache,target=/packages \
         apt-get install -y --no-install-recommends libreoffice-writer fontconfig fonts-wqy-zenhei; \
       fi; fc-list :lang=zh | grep -q .; soffice --version; apt-get clean; fi
 RUN --mount=type=bind,from=worker_cache,target=/packages \
+    --mount=type=bind,source=backend/worker-linux-amd64.csv,target=/lock.csv \
+    --mount=type=bind,source=scripts/worker_cache.py,target=/verify.py \
     set -e; if [ "$WITH_OCR" = 1 ]; then \
       if [ "$OFFLINE_BUILD" = 1 ]; then export PIP_NO_INDEX=1 PIP_FIND_LINKS=/packages/wheels; fi; \
-      pip install --no-cache-dir --only-binary=:all: -r requirements-ocr.txt; pip check; \
+      python /verify.py pin requirements-ocr.txt --lock /lock.csv >/tmp/ocr.lock; \
+      pip install --require-hashes --no-cache-dir --only-binary=:all: -r /tmp/ocr.lock; pip check; \
       cd /usr/local/lib/python3.12/site-packages/onnxruntime/datasets; \
       rm logreg_iris.onnx mul_1.onnx sigmoid.onnx; \
       test "$(find /usr/local -name '*.onnx' -type f | wc -l)" -eq 3; fi

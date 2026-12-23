@@ -47,6 +47,10 @@ services:
 
   api:
     <<: *runtime
+    cap_drop: [ALL]
+    mem_limit: 1024m
+    cpus: 2.0
+    pids_limit: 128
     volumes: ["jobdata:/files", "librarydata:/library"]
     networks: [private, default]
     environment:
@@ -73,6 +77,7 @@ services:
 
   worker:
     <<: *runtime
+    init: true
     build:
       context: .
       dockerfile: backend/Dockerfile
@@ -88,6 +93,10 @@ services:
 
   maintenance:
     <<: *runtime
+    cap_drop: [ALL]
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 64
     volumes: ["jobdata:/files", "librarydata:/library"]
     command: ["python", "-m", "app.service", "maintenance"]
 

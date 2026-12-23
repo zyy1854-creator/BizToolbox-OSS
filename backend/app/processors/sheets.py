@@ -1,5 +1,6 @@
 """Bounded, value-oriented XLS/XLSX conversions."""
 
+from datetime import timedelta
 from io import BytesIO
 from zipfile import ZipFile
 
@@ -56,7 +57,16 @@ def from_xls(source, output):
             for cell in row:
                 value = cell.value
                 if cell.ctype == xlrd.XL_CELL_DATE:
-                    value = xlrd.xldate_as_datetime(value, old.datemode)
+                    fmt = old.format_map[
+                        old.xf_list[cell.xf_index].format_key
+                    ].format_str.lower()
+                    if any(
+                        tag in fmt
+                        for tag in ("[h]", "[hh]", "[m]", "[mm]", "[s]", "[ss]")
+                    ):
+                        value = timedelta(days=value)
+                    else:
+                        value = xlrd.xldate_as_datetime(value, old.datemode)
                 elif cell.ctype == xlrd.XL_CELL_BOOLEAN:
                     value = bool(value)
                 elif cell.ctype in (xlrd.XL_CELL_BLANK, xlrd.XL_CELL_EMPTY):
@@ -75,11 +85,19 @@ def to_xls(book, output):
 
     new = xlwt.Workbook()
     date = xlwt.easyxf(num_format_str="YYYY-MM-DD HH:MM:SS")
+    duration = xlwt.easyxf(num_format_str="[h]:mm:ss")
     for sheet in book.worksheets:
         dest = new.add_sheet(sheet.title)
         for row in sheet:
             for cell in row:
-                if cell.value is not None:
+                if isinstance(cell.value, timedelta):
+                    dest.write(
+                        cell.row - 1,
+                        cell.column - 1,
+                        cell.value.total_seconds() / 86400,
+                        duration,
+                    )
+                elif cell.value is not None:
                     dest.write(
                         cell.row - 1,
                         cell.column - 1,

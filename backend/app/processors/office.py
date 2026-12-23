@@ -49,12 +49,13 @@ def check_package(source, main):
 def word_pdf(source, output):
     check_package(source, "word/document.xml")
     program = shutil.which("soffice")
-    if (
-        not program
-        or not shutil.which("fc-list")
-        or not subprocess.check_output(["fc-list", ":lang=zh"], timeout=5).strip()
-    ):
+    if not program or not shutil.which("fc-list"):
         raise SystemExit(9)
+    try:
+        if not subprocess.check_output(["fc-list", ":lang=zh"], timeout=5).strip():
+            raise SystemExit(9)
+    except (subprocess.SubprocessError, OSError) as exc:
+        raise SystemExit(9) from exc
     work = Path.cwd()
     shutil.copyfile(source, "source.docx")
     args = [
@@ -69,16 +70,22 @@ def word_pdf(source, output):
         str(work / "source.docx"),
     ]
     for _ in range(2):
-        result = subprocess.run(
-            args,
-            check=False,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-            timeout=95,
-        )
+        try:
+            result = subprocess.run(
+                args,
+                check=False,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                timeout=95,
+            )
+        except subprocess.TimeoutExpired as exc:
+            raise SystemExit(13) from exc
+        except OSError as exc:
+            raise SystemExit(9) from exc
         if result.returncode != 81:
             break
-    result.check_returncode()
+    if result.returncode:
+        raise SystemExit(9)
     from pypdf import PdfReader
 
     pdf = work / "source.pdf"

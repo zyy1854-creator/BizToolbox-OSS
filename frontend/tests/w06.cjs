@@ -248,8 +248,10 @@ async function main() {
     }
     await page.goto(origin + '/manage-tools')
     await page.locator('.links .row button').first().click()
-    page.once('dialog', (dialog) => dialog.accept())
     await button('删除外链').click()
+    await button('保留').click()
+    await button('删除外链').click()
+    await button('确认删除').click()
     await page.getByText('外链已删除').waitFor()
     assert.deepEqual(errors, [])
     console.log('W06 browser checks passed')

@@ -39,7 +39,7 @@ async def recover():
         )
 
 
-async def claim():
+async def claim(engines=()):
     async with engine.begin() as db:
         # The short admission lock also makes slot counts consistent across replicas.
         await storage.lifecycle_lock(db)
@@ -48,6 +48,8 @@ async def claim():
             """
    SELECT j.id FROM jobs j WHERE j.state='queued' AND j.processor=ANY(CAST(:tools AS text[]))
    AND j.version='1.0.0'
+   AND (j.processor!='word-to-pdf' OR :office)
+   AND (coalesce(j.params->>'ocr','false')!='true' OR :ocr)
    AND (NOT (j.processor='word-to-pdf' OR coalesce(j.params->>'ocr','false')='true')
         OR NOT EXISTS (SELECT 1 FROM jobs h WHERE h.state IN ('running','cancelling')
         AND (h.processor='word-to-pdf' OR h.params->>'ocr'='true')))
@@ -55,6 +57,8 @@ async def claim():
    AND (SELECT count(*) FROM jobs WHERE state IN ('running','cancelling'))<:slots
    ORDER BY priority DESC,created_at,id LIMIT 1 FOR UPDATE OF j SKIP LOCKED
   """,
+            office="worker-office" in engines,
+            ocr="worker-ocr" in engines,
             slots=SLOTS,
             tools=list(TOOLS),
         )
@@ -137,7 +141,7 @@ async def finish(job, error=None):
             return False  # The reservation expires independently. Never touch a newer result.
         if current["state"] == "cancelling":
             state, error = "cancelled", None
-        elif error == "IO" and job["generation"] < 2:
+        elif error in ("IO", "INTERRUPTED") and job["generation"] < 2:
             state, error = "queued", None
         elif error:
             state = "failed"
@@ -184,6 +188,19 @@ async def finish(job, error=None):
         return True
 
 
+async def read_progress(stream, count, report):
+    # A library may log arbitrary text, including lines longer than StreamReader's limit.
+    pending = b""
+    while chunk := await stream.read(8192):
+        parts = chunk.split(b"\n")
+        for part in parts[:-1]:
+            value = (pending + part).strip()
+            if len(value) <= 9 and value.isdigit() and int(value) <= count:
+                report(int(value) * 95 // count)
+            pending = b""
+        pending = (pending + parts[-1])[:32]
+
+
 async def execute(job, stop):
     output = storage.path(job["output"])
     inputs = [storage.path(key) for key in job["files"]]
@@ -223,17 +240,21 @@ async def execute(job, stop):
             )
             progress = 0
 
-            async def read_progress():
+            def report(value):
                 nonlocal progress
-                async for line in child.stdout:
-                    progress = min(95, int(line) * 95 // len(inputs))
+                progress = max(progress, value)
 
-            reader = asyncio.create_task(read_progress())
+            reader = asyncio.create_task(
+                read_progress(child.stdout, len(inputs), report)
+            )
             code = "TIMEOUT"
             try:
                 async with asyncio.timeout(120):
                     while child.returncode is None:
-                        if stop.is_set() or not await pulse(job, progress):
+                        if stop.is_set():
+                            code = "INTERRUPTED"
+                            break
+                        if not await pulse(job, progress):
                             code = "IO"
                             break
                         try:
@@ -254,11 +275,16 @@ async def execute(job, stop):
                             10: "SHEET_MISMATCH",
                             11: "NO_TEXT",
                             12: "UNSAFE_DOCUMENT",
-                        }.get(child.returncode, "LIMIT")
+                            13: "TIMEOUT",
+                            -getattr(signal, "SIGXFSZ", 25): "LIMIT",
+                            -getattr(signal, "SIGXCPU", 24): "LIMIT",
+                        }.get(child.returncode, "PROCESSOR_ERROR")
             except TimeoutError:
                 pass
             finally:
-                if child.returncode is None:
+                # Office descendants inherit this job's group. The direct process
+                # can already have exited after its own, shorter timeout.
+                if os.name == "posix" or child.returncode is None:
                     try:
                         if os.name == "posix":
                             os.killpg(child.pid, signal.SIGKILL)
@@ -270,8 +296,11 @@ async def execute(job, stop):
                 await reader
     except OSError as exc:
         # Quota and space failures need operator action, not an immediate retry.
-        full = exc.errno in (errno.ENOSPC, errno.EFBIG, getattr(errno, "EDQUOT", 122))
-        code = "STORAGE" if full else "IO"
+        code = {
+            errno.ENOSPC: "STORAGE",
+            getattr(errno, "EDQUOT", 122): "STORAGE",
+            errno.EFBIG: "LIMIT",
+        }.get(exc.errno, "IO")
     await finish(job, code)
 
 
@@ -286,11 +315,11 @@ def connection_lost(error):
     return state.startswith("08") or state in ("57P01", "57P02", "57P03", "53300")
 
 
-async def work(stop):
+async def work(stop, engines=None):
     failures = 0
     while not stop.is_set():
         try:
-            job = await claim()
+            job = await claim() if engines is None else await claim(engines)
             if job:
                 await execute(job, stop)
             failures = 0

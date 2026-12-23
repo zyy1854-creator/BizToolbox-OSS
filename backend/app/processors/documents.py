@@ -1,5 +1,6 @@
 """One-shot process, isolated working directory and an allowlisted dispatch."""
 
+import errno
 import json
 import sys
 from pathlib import Path
@@ -33,12 +34,16 @@ if __name__ == "__main__":
         ):
             resource.setrlimit(getattr(resource, "RLIMIT_" + name), (limit, limit))
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    from pypdf.errors import LimitReachedError
+
     try:
         tool, params, ext = json.loads(Path("options.json").read_text("utf-8"))
         convert(tool, params, ext, list(map(Path, sys.argv[2:])), Path(sys.argv[1]))
-    except (OverflowError, MemoryError):
+    except (OverflowError, MemoryError, LimitReachedError):
         sys.exit(3)
     except OSError as exc:
-        sys.exit(4 if exc.errno in (28, 27, 122) else 5)
+        if exc.errno == errno.EFBIG:
+            sys.exit(3)
+        sys.exit(4 if exc.errno in (errno.ENOSPC, getattr(errno, "EDQUOT", 122)) else 5)
     except Exception:  # noqa: BLE001 - parser exceptions must not expose document contents
         sys.exit(5)

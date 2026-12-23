@@ -1,6 +1,6 @@
 export function run({ text, other }) {
   if (!text && !other) throw Error('请至少输入一侧文本')
-  const lines = (s) => (s ? s.split(/\r?\n/) : [])
+  const lines = (s) => (s ? s.split(/\r\n?|\n/) : [])
   const a = lines(text),
     b = lines(other),
     stride = b.length + 1

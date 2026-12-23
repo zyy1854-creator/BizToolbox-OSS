@@ -149,7 +149,7 @@ def test_limits_and_interruption(site, monkeypatch):
     assert not storage.path(fid).exists()
 
 
-def test_order_access_and_recovery(site):
+def test_order_access_and_recovery(site, monkeypatch):
     c, call, user, admin = site
     ids = [upload(c, user, image(color)).json()["id"] for color in ("red", "blue")]
     ids.reverse()
@@ -186,6 +186,20 @@ def test_order_access_and_recovery(site):
     assert c.get(url + "/result", headers=admin).status_code == 404
     result = c.get(url + "/result", headers=user)
     assert result.status_code == 200
+    part = c.get(url + "/result", headers={**user, "Range": "bytes=0-4"})
+    assert part.status_code == 206 and part.content == b"%PDF-"
+    from app.modules.jobs import OpenResult
+
+    original = OpenResult.__call__
+
+    async def raced(self, scope, receive, send):
+        self.path = tmp_missing
+        await original(self, scope, receive, send)
+
+    tmp_missing = storage.ROOT / "missing"
+    with monkeypatch.context() as patch:
+        patch.setattr(OpenResult, "__call__", raced)
+        assert c.get(url + "/result", headers=user).status_code == 410
     pdf = PdfReader(BytesIO(result.content))
     assert len(pdf.pages) == 3
     for page, channel in zip(pdf.pages, [2, 0]):
@@ -381,3 +395,70 @@ def test_link_roles(site):
     )
     assert c.get("/api/links", headers=user).json() == []
     assert delete(c, admin, url + "/" + key).status_code == 200
+
+
+def test_engine_admission_and_replay(site):
+    from app.service import tick
+
+    c, call, user, _ = site
+    try:
+        call(tick, "worker")
+        requests = []
+        for processor, ext, mime, content, opts in [
+            (
+                "word-to-pdf",
+                "docx",
+                "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                b"PK\x03\x04sample",
+                {},
+            ),
+            ("pdf-to-word", "pdf", "application/pdf", b"%PDF-sample", {"ocr": True}),
+        ]:
+            fid = c.post(
+                "/api/files",
+                headers={
+                    **user,
+                    "Content-Type": mime,
+                    "X-File-Ext": ext,
+                    "X-Processor": processor,
+                },
+                content=content,
+            ).json()["id"]
+            body = {
+                "files": [fid],
+                "processor": processor,
+                "request_id": str(uuid4()),
+                "params": opts,
+            }
+            assert c.post("/api/jobs", headers=user, json=body).status_code == 409
+            requests.append(body)
+        call(tick, "worker", ["worker-office", "worker-ocr"])
+        for body in requests:
+            assert c.post("/api/jobs", headers=user, json=body).status_code == 202
+        call(tick, "worker")
+        assert c.post("/api/jobs", headers=user, json=requests[0]).status_code == 202
+        assert call(worker.claim) is None
+        attempt = call(worker.claim, ["worker-office"])
+        assert attempt["processor"] == "word-to-pdf"
+        call(
+            sql,
+            "UPDATE jobs SET heartbeat_at=now()-interval '15 seconds' WHERE owner_id=-31 AND state='running'",
+        )
+        assert call(worker.pulse, attempt, 42)
+        row = call(
+            sql,
+            "SELECT progress,lease_until>now()+interval '55 seconds' AS renewed FROM jobs WHERE owner_id=-31 AND state='running'",
+        )[0]
+        assert row["renewed"] and row["progress"] == 42
+        call(worker.finish, attempt, "INTERRUPTED")
+        again = call(worker.claim, ["worker-office"])
+        assert again["generation"] == 2
+        call(worker.finish, again, "INTERRUPTED")
+        assert (
+            call(
+                sql, "SELECT error_code FROM jobs WHERE owner_id=-31 AND state='failed'"
+            )[0]["error_code"]
+            == "INTERRUPTED"
+        )
+    finally:
+        call(sql, "DELETE FROM heartbeats WHERE service LIKE 'worker%'")

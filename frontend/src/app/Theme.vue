@@ -11,6 +11,8 @@ const media = matchMedia('(prefers-color-scheme: dark)')
 function apply() {
   document.documentElement.dataset.theme =
     theme.value === 'auto' ? (media.matches ? 'dark' : 'light') : theme.value
+  document.documentElement.style.colorScheme = document.documentElement.dataset.theme
+  document.documentElement.classList.toggle('dark', document.documentElement.dataset.theme === 'dark')
 }
 media.addEventListener('change', apply)
 onUnmounted(() => media.removeEventListener('change', apply))

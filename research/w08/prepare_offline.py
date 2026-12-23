@@ -55,11 +55,17 @@ def source_files(archive, stamp):
     )
     # These sealed reviews predate the three GitHub templates. Keep checking
     # their entire original path set, including every build input.
-    if stamp in {
+    historical = {
         "522c5a3c14973bb39907b3396c719156ec792693415b6eab74ae86593fc08034",
         "f4ea8244343fa9894dd5556068bb32dae2064344c234fbdddc9159c0b2b2c4a8",
         "01f06449c1e01f889bf5c64d97ace4a52ee6fdd63a2217294749b0cda62ae221",
-    }:
+    }
+    if (
+        stamp in historical
+        or stamp == "4718d82222d17f8bcf80e8dbfe06e8d46df743ebd754f2dcb2cbd8b05bb75359"
+    ):
+        allowed.discard("frontend/src/boot/theme.js")
+    if stamp in historical:
         allowed.difference_update(
             {
                 ".github/ISSUE_TEMPLATE/bug.md",

@@ -2,7 +2,7 @@
   "id": "amount-uppercase",
   "name": "金额大写",
   "category": "办公",
-  "description": "人民币金额按十进制四舍五入至分，绝对值小于一万亿。",
+  "description": "人民币金额按十进制四舍五入至分，绝对值小于一万亿。不足一元保留“零元”。",
   "aliases": ["中文大写", "人民币"],
   "icon": "office",
   "type": "tool",

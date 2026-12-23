@@ -4,7 +4,7 @@ export function run({ pattern, text, ignore, multi }) {
   try {
     re = new RegExp(pattern, 'gu' + (ignore ? 'i' : '') + (multi ? 'm' : ''))
   } catch {
-    throw Error('表达式错误，请检查语法')
+    throw Error('请检查 JavaScript Unicode 正则语法，最多两次可写为 {0,2}')
   }
   const rows = []
   let size = 0

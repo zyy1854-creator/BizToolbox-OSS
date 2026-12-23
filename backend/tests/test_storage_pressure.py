@@ -14,7 +14,7 @@ from app.core import storage
     ("issue", "code"),
     [
         (errno.ENOSPC, "STORAGE"),
-        (errno.EFBIG, "STORAGE"),
+        (errno.EFBIG, "LIMIT"),
         (getattr(errno, "EDQUOT", 122), "STORAGE"),
         (errno.EIO, "IO"),
     ],

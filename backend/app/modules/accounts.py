@@ -126,30 +126,38 @@ async def login(body: Credentials, request: Request, response: Response):
         """,
             username=body.username,
         )
-        if user and user["blocked"]:
-            raise HTTPException(429, "尝试次数过多，请稍后再试")
         valid = await matches(
-            user["password_hash"] if user and user["password_hash"] else DUMMY,
+            user["password_hash"]
+            if user and not user["blocked"] and user["password_hash"]
+            else DUMMY,
             body.password,
         )
-        if user and user["active"] and user["password_hash"] and valid:
+        if (
+            user
+            and not user["blocked"]
+            and user["active"]
+            and user["password_hash"]
+            and valid
+        ):
             await db.execute(
                 text("UPDATE users SET failures=0,retry_after=NULL WHERE id=:id"),
                 {"id": user["id"]},
             )
             token = await issue_session(db, request, response, user["id"])
             return {"user": public(user), "csrf": csrf(token)}
-        if user and user["active"]:
+        if user and user["active"] and not user["blocked"]:
             await db.execute(
                 text("""
-                UPDATE users SET failures=(failures+1)%5,
-                  retry_after=CASE WHEN failures>=4 THEN now()+interval '1 minute' END
+                UPDATE users SET failures=CASE WHEN retry_after < now()-interval '15 minutes'
+                    THEN 1 ELSE least(failures+1,9) END,
+                  retry_after=CASE WHEN retry_after < now()-interval '15 minutes' THEN NULL
+                    WHEN failures>=4 THEN now()+interval '1 minute' * least(15,1 << least(4,failures-4)) END
                 WHERE id=:id
             """),
                 {"id": user["id"]},
             )
     # Commit the failed-login counter before returning an error.
-    raise HTTPException(401, "账号或密码不正确，或账号已停用")
+    raise HTTPException(401, "登录失败，请检查账号和密码或稍后再试")
 
 
 @router.get("/auth/me")

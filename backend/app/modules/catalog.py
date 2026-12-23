@@ -96,20 +96,24 @@ async def catalog(request: Request):
     return await listing(request, False)
 
 
+async def worker_engines(db):
+    # A new worker must not inherit capabilities from a previous build.
+    return await one(
+        db,
+        """SELECT
+    EXISTS (SELECT 1 FROM heartbeats h WHERE h.service='worker-office' AND h.seen_at=w.seen_at) AS office,
+    EXISTS (SELECT 1 FROM heartbeats h WHERE h.service='worker-ocr' AND h.seen_at=w.seen_at) AS ocr
+    FROM heartbeats w WHERE w.service='worker' AND w.seen_at>now()-interval '20 seconds'""",
+    )
+
+
 @router.get("/tools/{key}")
 async def detail(key: str, request: Request):
     async with engine.begin() as db:
         await identity(request, db)
         tool = await available(db, key)
         if key in ("word-to-pdf", "pdf-to-word"):
-            # A new worker must not inherit capabilities from a previous build.
-            status = await one(
-                db,
-                """SELECT
-            EXISTS (SELECT 1 FROM heartbeats h WHERE h.service='worker-office' AND h.seen_at=w.seen_at) AS office,
-            EXISTS (SELECT 1 FROM heartbeats h WHERE h.service='worker-ocr' AND h.seen_at=w.seen_at) AS ocr
-            FROM heartbeats w WHERE w.service='worker' AND w.seen_at>now()-interval '20 seconds'""",
-            )
+            status = await worker_engines(db)
             tool["engines"] = dict(status) if status else None
         return tool
 
