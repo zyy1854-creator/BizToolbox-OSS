@@ -105,12 +105,13 @@ SCAN_PDF 指向上述单页输入。保持主机测试组在线。包装脚本�
 
 ### 服务端
 
-按 安装步骤 创建专属项目，保留尚未初始化的状态。先启动采集，再发起负载。默认每 15 秒采样一次，示例总时长比预热与稳态合计多 10 分钟。观察端以只读事务查队列、连接、重复执行与文件清理情况。主机 CPU 和内存包含并行程序的消耗。
+按 [RC.2 离线首装](../../docs/34-w09-operations.md#离线首装)创建专属项目，将 `project` 设为该测试项目名，保留尚未初始化的状态。先启动采集，再发起负载。默认每 15 秒采样一次，示例总时长比预热与稳态合计多 10 分钟。观察端以只读事务查队列、连接、重复执行与文件清理情况。主机 CPU 和内存包含并行程序的消耗。
 
 ~~~sh
 mkdir -p .local
 export BIZ_E2E_TEST=disposable
-python3 tests/performance/monitor.py biz-oss-new .local/g-host.jsonl --seconds 87300 --interval 15
+: "${project:?请先设置测试项目名}"
+python3 tests/performance/monitor.py "$project" .local/g-host.jsonl --seconds 87300 --interval 15
 ~~~
 
 ### 负载端
@@ -146,7 +147,7 @@ python3 tests/performance/soak_report.py docs/w08/soak docs/w08/soak/host.jsonl 
 
 ## W08 场景短测
 
-使用第五轮内部包及部署步骤，确保 Office、OCR 已预置。只对可丢弃的新实例运行，不接触生产账号、共享库或真实身份平台。按上文准备 Python 3.12 和开发锁文件，在[制样环境](../../docs/22-w06-tools.md)执行 `python research/w00/fixtures.py "$CJK_TTF" .local/samples`。目录须包含 contract.docx、mixed.pdf 和 scan.pdf。
+按 [RC.2 离线首装](../../docs/34-w09-operations.md#离线首装)部署全量包，确认 Office 和 OCR 可用。只对可丢弃的新实例运行，不接触生产账号、共享库或真实身份平台。按上文准备 Python 3.12 和开发锁文件，在[制样环境](../../docs/22-w06-tools.md)执行 `python research/w00/fixtures.py "$CJK_TTF" .local/samples`。目录须包含 contract.docx、mixed.pdf 和 scan.pdf。
 
 在仓库根目录运行。先用受控环境注入测试实例的 BIZ_ORIGIN、BIZ_SETUP_KEY 和独立随机 LAB_PASSWORD。独立客户端仅使用同端口回环隧道，实例不对公网开放。首次初始化生成 w04_0 至 w04_4 五个账号，已有同组账号时跳过第一条 Python 命令。各次执行均使用新输出路径。
 
@@ -163,34 +164,24 @@ python tests/performance/sizes.py .local/samples .local/sizes.jsonl
 
 - `--cases A B C D E F` 默认全选。A 在基础速率的 1、2、4 倍各运行指定秒数，B 单次并发 5 人。D 每组 10 个任务，`--repeat` 控制每组重复次数，`--interval` 指定间隔秒数，`--rate` 是并发普通 API 每秒请求数，可选 0.5、1、2。各转换耗时从提交算到观察到终态，含排队及轮询。
 - E 最多运行 60 秒，临时启用软件库并在结束时恢复开关。合成分类和发布文件会保留到测试实例回收。F 客户端执行取消竞争，完成先于取消时仍核验结果。sizes.py 要求上传上限为默认 50 MiB，含 100 MiB 合成文件和 50 万行工作簿。预期拒绝会写入任务记录，与 G 使用独立时间段或实例。
-- 负载完全停止后，在部署主机注入同一 LAB_PASSWORD 和 BIZ_E2E_TEST，使用上文验收步骤的 kit、project、out 变量。下列故障演练会依次停启指定实例的 Worker、API 和 PostgreSQL，检查重连、会话、重复提交、结果一致性和隔离。禁止使用 Python 优化模式。脚本中断后先核对服务状态，恢复后再做验收。
 
-~~~sh
-python3 tests/deployment/faults.py "$kit" "$project" > "$out/faults.json"
-python3 tests/deployment/acceptance.py after "$kit" "$project" > "$out/complete.json"
-unset LAB_PASSWORD BIZ_E2E_TEST
-~~~
-
-完成后在客户端清除测试凭据。保留报告和脱敏的采集记录。按容量计划另做独立重复压测。本组短测仅用于复现功能和故障行为。
-
-磁盘故障需另建限额 tmpfs 实例，参照第六轮演练步骤。测试项目名必须以 -disk 结尾。
+负载停止后在客户端清除测试凭据，保留脱敏报告。在部署目录执行[运行检查](../../docs/34-w09-operations.md#运行检查)。历史 W08 故障演练脚本依赖旧包清单，不能直接用于 RC.2，请勿绕过摘要校验。
 
 ## W08 双引擎长测
 
-使用第七轮离线包，在专用实验部署和独立负载机上同步时钟。准备全新数据库和工作卷，避免历史失败、重试及未回收文件污染本轮峰值。长测与故障注入、边界拒绝、备份等试验分开。主机端要求本地 Linux Docker、cgroup v2 和 Python 3.12。客户端按上文安装开发依赖、生成合成样本，配置同端口的回环隧道及三个实验环境变量。任何一端的输出都要使用新路径。
+历史长测使用第七轮离线包。复测请按 [RC.2 离线首装](../../docs/34-w09-operations.md#离线首装)部署，在专用实验部署和独立负载机上同步时钟。准备全新数据库和工作卷，避免历史失败、重试及未回收文件污染本轮峰值。长测与故障注入、边界拒绝、备份等试验分开。主机端要求本地 Linux Docker、cgroup v2 和 Python 3.12。客户端按上文安装开发依赖、生成合成样本，配置同端口的回环隧道及三个实验环境变量。任何一端的输出都要使用新路径。
 
 ### 先启动主机采样
 
-以下命令假设在可信源码根目录，`kit` 指向已安装的工作副本，`project` 为其项目名。记录机器、网络、CPU 型号和磁盘条件。先执行安装后检查，再采样 87,300 秒。等待第一条记录后，建议在两分钟内启动客户端，给结束后的队列和文件清理留出时间。
+以下命令在可信源码根目录执行，`project` 为实际测试项目名。采样前后分别在安装目录执行[运行检查](../../docs/34-w09-operations.md#运行检查)，留存脱敏结果。记录机器、网络、CPU 型号和磁盘条件。先执行安装后检查，再采样 87,300 秒。等待第一条记录后，建议在两分钟内启动客户端，给结束后的队列和文件清理留出时间。
 
 ~~~sh
 set -eu
 umask 077
 export BIZ_E2E_TEST=disposable
 mkdir -p .local
-python3 tests/deployment/acceptance.py after "$kit" "$project" > .local/host-before.json
+: "${project:?请先设置测试项目名}"
 python3 tests/performance/monitor.py "$project" .local/host.jsonl --seconds 87300 --interval 15
-python3 tests/deployment/acceptance.py after "$kit" "$project" > .local/host-after.json
 ~~~
 
 ### 再启动客户端

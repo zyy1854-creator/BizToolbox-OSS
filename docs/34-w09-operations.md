@@ -1,10 +1,12 @@
-# W09 安装与运维手册
+# BizToolbox-OSS v1.0.0-rc.2 安装与运维手册
 
-适用于维护者和试用组织的 Linux amd64 内部验收。R8.1 仍是候选包。当前验证环境为 WSL2，独立主机、生产容量和公开分发尚未核准。首装、恢复和升级使用不同的流程。
+适用于 Linux amd64。[v1.0.0-rc.2 预发布版](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/tag/v1.0.0-rc.2)已在 WSL2 环境验证。独立主机、真实企业登录及真人试用仍待验收，生产容量请在目标环境评估。
+
+**[下载全量离线包（707.8 MB）](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/download/v1.0.0-rc.2/biztoolbox-oss-v1.0.0-rc.2-linux-amd64.tar.gz)** · [SHA256SUMS](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/download/v1.0.0-rc.2/SHA256SUMS) · [对应源码与许可](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/download/v1.0.0-rc.2/SOURCES.md)
 
 | 目标 | 入口 |
 |---|---|
-| 没有历史数据，需要 Office 和 OCR | [R8.1 离线首装](#离线首装) |
+| 没有历史数据，需要 Office 和 OCR | [RC.2 离线首装](#离线首装) |
 | 没有历史数据，从源码联网构建 | [源码首装](#源码首装) |
 | 已有实例，需要例行维护 | [运行检查](#运行检查)与[停写备份](#停写备份) |
 | 有备份，需要空机恢复或演练升级 | 跳过首装，直接看[空机恢复](#空机恢复) |
@@ -39,20 +41,22 @@ df -h "$(docker info --format '{{.DockerRootDir}}')"
 
 ## 离线首装
 
-使用独立取得的 R8.1 摘要，只对该版有效。安装包是 biztoolbox-oss-w08-r8.1-linux-amd64.tar.gz，前端构建缓存和源码复核包均不可用于安装。在 Linux 本地文件系统的传输包目录执行。另有两份复核归档时先按随附试用说明检查三件套。核对摘要的来源，随包提供的摘要本身不能证明发送方身份。
+1. 在联网机器上下载上方的全量离线包。安装只需这一个文件。转交离线发行材料时请带齐[全部 8 个附件](../THIRD_PARTY_NOTICES.md)，在同一目录用 `sha256sum -c SHA256SUMS` 校验其余 7 个文件。
+2. 将原名安装包复制到目标机独立、可写的空目录，在该目录执行下列命令。确认项目名 `bizoss-rc2` 未被占用。
+3. 从可信发布页独立核对两份 SHA-256。第一份用于解压前校验压缩包，`manifest` 用于校验包内的 `checksums.json`。自建包和备份有各自的摘要。
 
 ~~~sh
 set -eu
 umask 077
-archive=biztoolbox-oss-w08-r8.1-linux-amd64.tar.gz
-manifest=f31a4d66bd668bce6224f9953de8402b3567685bff51aad78ccbb9c5b626df1b
-echo "04295e08376bc75d73b805a6690cb142b33791554fae55e73e0744e3be43c50a  $archive" | sha256sum -c -
-mkdir r81-first
-tar -xzf "$archive" -C r81-first
-cd r81-first/biztoolbox-oss
-project=bizoss-r81-first
+archive=biztoolbox-oss-v1.0.0-rc.2-linux-amd64.tar.gz
+manifest=83c873f836e4d80dc3d9965c08cae8b0253f2dc9659d6b3aa41e9beb8b616c26
+echo "3b70d7adae509738930742d38fe34739987653b773e1466c034f996c85c68045  $archive" | sha256sum -c -
+test ! -e biztoolbox-oss
+tar -xzf "$archive"
+cd biztoolbox-oss
+project=bizoss-rc2
 date -u '+install-start %FT%TZ'
-python3 scripts/ops.py install -p "$project" "$PWD" --sha256 "$manifest"
+python3 -B scripts/ops.py install -p "$project" "$PWD" --sha256 "$manifest"
 date -u '+services-ready %FT%TZ'
 ~~~
 
@@ -60,16 +64,18 @@ date -u '+services-ready %FT%TZ'
 
 ## 源码首装
 
-在没有 .env 的全新源码检出目录执行。首次构建需要联网访问镜像仓库、PyPI 和 npm。
+准备 Git，从空目录检出 RC.2 标签。首次构建需要联网访问 GitHub、镜像仓库、PyPI 和 npm。已有同版本的干净检出时，直接在仓库根目录从设置项目名开始。
 
 ~~~sh
 set -eu
 umask 077
+git clone --branch v1.0.0-rc.2 --depth 1 https://github.com/zyy1854-creator/BizToolbox-OSS.git
+cd BizToolbox-OSS
 project=bizoss-source-first
 python3 scripts/ops.py install -p "$project"
 ~~~
 
-自动首装会清除继承的 BIZ_* 和 COMPOSE_* 变量，源码版默认不含 Office 与 OCR。需要双引擎时，在源码首装成功后把 `BIZ_WITH_OFFICE=1` 与 `BIZ_WITH_OCR=1` 分别写入项目 .env，保留原有配置。确认没有运行中的转换，再重建 Worker。禁网重建另见后端缓存和前端缓存。R8.1 离线包跳过此步。
+自动首装会清除继承的 BIZ_* 和 COMPOSE_* 变量，源码版默认不含 Office 与 OCR。需要双引擎时，在源码首装成功后把 `BIZ_WITH_OFFICE=1` 与 `BIZ_WITH_OCR=1` 分别写入项目 .env，保留原有配置。确认没有运行中的转换，再重建 Worker。RC.2 全量离线包已启用双引擎，请跳过此步。
 
 ~~~sh
 : "${project:?请先设置原项目名}"
@@ -88,9 +94,9 @@ docker compose -p "$project" up -d --build --wait worker
 
 ## 配置与数据保留
 
-### 源码修订后的部署检查
+### 部署检查
 
-以下变更需要从修订后的源码重新构建，已有 R8.1 离线包保持原样。
+以下为 RC.2 的部署检查项。离线实例使用随包镜像，启动时无需联网构建。
 
 - API 默认上限为 2 CPU、1024 MiB、128 个进程或线程，维护服务为 1 CPU、512 MiB、64 个进程或线程。两者移除全部 Linux capabilities，Worker 由容器 init 回收退出的后代进程。部署后验证登录并发和文件吞吐，再结合机器余量调整。
 - 本地账号第五次连续失败后暂停一分钟，后续失败按 2、4、8、15 分钟递增，暂停期间不续期。登录成功或管理员重置密码清除计数。暂停结束后超过 15 分钟再失败，从首次计数。账号不存在、已停用、凭据错误及暂停登录均返回相同的 401。网关仍可因整体流量返回 429。
@@ -120,7 +126,7 @@ curl --noproxy '*' --max-time 10 -fsS "$origin/api/health"
 curl --noproxy '*' --max-time 10 -fsS "$origin/api/bootstrap"
 ~~~
 
-health 的 api、database、worker、maintenance 应全部为 ok。migrate 正常退出码为 0，其余五个服务应运行。首次初始化后 bootstrap 的 initialized 应为 true，R8.1 离线包的 offline 也应为 true。使用自定义域名时须从可访问该域名的位置检查。例行停启保留卷。
+health 的 api、database、worker、maintenance 应全部为 ok。migrate 正常退出码为 0，其余五个服务应运行。首次初始化后 bootstrap 的 initialized 应为 true，RC.2 离线包的 offline 也应为 true。使用自定义域名时须从可访问该域名的位置检查。例行停启保留卷。
 
 ~~~sh
 docker compose -p "$project" stop
@@ -169,19 +175,19 @@ python3 scripts/ops.py backup -p "$project" "$backup"
 
 ## 空机恢复
 
-在目标端使用独立目录、全新项目名和与备份兼容的可信包。下例使用 R8.1，支持 005_links 和 006_library。不要运行 install、初始化管理员或提前启动全栈。先从可信渠道取得 BACKUP_SHA256，并把 BACKUP_DIR 设置为绝对路径。重新执行安装前检查，核实同名项目和卷均不存在。在传输包目录重新执行以下命令。import 校验载荷、载入镜像并设置初始化 SQL 权限，不可跳过。configure 生成新的回环地址与密码，无需手工复制旧 .env。
+在目标端使用独立目录、全新项目名和与备份兼容的可信包。下例使用与[离线首装](#离线首装)相同的 RC.2 全量包，支持 005_links 和 006_library。不要运行 install、初始化管理员或提前启动全栈。先从可信渠道取得 BACKUP_SHA256，并把 BACKUP_DIR 设置为绝对路径。重新执行安装前检查，核实同名项目和卷均不存在。在传输包目录重新执行以下命令。import 校验载荷、载入镜像并设置初始化 SQL 权限，不可跳过。configure 生成新的回环地址与密码，无需手工复制旧 .env。
 
 ~~~sh
 set -eu
 umask 077
 : "${BACKUP_DIR:?请设置备份目录}" "${BACKUP_SHA256:?请提供独立保存的备份清单摘要}"
-archive=biztoolbox-oss-w08-r8.1-linux-amd64.tar.gz
-echo "04295e08376bc75d73b805a6690cb142b33791554fae55e73e0744e3be43c50a  $archive" | sha256sum -c -
-mkdir r81-recovery
-tar -xzf "$archive" -C r81-recovery
-cd r81-recovery/biztoolbox-oss
-project=bizoss-r81-recovery
-python3 scripts/ops.py import "$PWD" --sha256 f31a4d66bd668bce6224f9953de8402b3567685bff51aad78ccbb9c5b626df1b
+archive=biztoolbox-oss-v1.0.0-rc.2-linux-amd64.tar.gz
+echo "3b70d7adae509738930742d38fe34739987653b773e1466c034f996c85c68045  $archive" | sha256sum -c -
+mkdir rc2-recovery
+tar -xzf "$archive" -C rc2-recovery
+cd rc2-recovery/biztoolbox-oss
+project=bizoss-rc2-recovery
+python3 -B scripts/ops.py import -p "$project" "$PWD" --sha256 83c873f836e4d80dc3d9965c08cae8b0253f2dc9659d6b3aa41e9beb8b616c26
 python3 scripts/configure.py
 docker compose -p "$project" config --quiet
 python3 scripts/ops.py restore -p "$project" "$BACKUP_DIR" --sha256 "$BACKUP_SHA256"

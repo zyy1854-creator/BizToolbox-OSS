@@ -1,6 +1,6 @@
 # 企业登录接入
 
-真实租户与客户端待验。
+本节适用于[联网源码部署](34-w09-operations.md#源码首装)。RC.2 全量离线包仅支持本地账号，不包含钉钉 SDK。真实租户与客户端待验。
 
 ## 管理员首次接入
 
@@ -25,10 +25,13 @@
 
 例如站点源为 https://toolbox.example.invalid 时，钉钉回调为 https://toolbox.example.invalid/api/auth/dingtalk/callback。示例域名不可用于生产。工作台入口发起前清除启动路径，取消和失败都不会自动反复跳转。已登录用户进入工作台保持当前账号。普通工具深链登录后恢复合法原路径。
 
+在原部署目录执行。将 `project` 设为安装时的 Compose 项目名，可用 `docker compose ls -a` 核对。
+
 ~~~sh
-docker compose -p biztoolbox-oss config --quiet
-docker compose -p biztoolbox-oss up -d --build
-docker compose -p biztoolbox-oss ps -a
+: "${project:?请先设置原项目名}"
+docker compose -p "$project" config --quiet
+docker compose -p "$project" up -d --build
+docker compose -p "$project" ps -a
 ~~~
 
 ### 授权和排障
