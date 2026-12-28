@@ -1,10 +1,10 @@
 # BizToolbox-OSS · 企业工具箱
 
-[![集成测试](https://github.com/zyy1854-creator/BizToolbox-OSS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zyy1854-creator/BizToolbox-OSS/actions/workflows/ci.yml) · [v1.0.0-rc.1 预发布](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/tag/v1.0.0-rc.1) · [Apache-2.0](LICENSE)
+[![集成测试](https://github.com/zyy1854-creator/BizToolbox-OSS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zyy1854-creator/BizToolbox-OSS/actions/workflows/ci.yml) · [v1.0.0-rc.2 预发布](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/tag/v1.0.0-rc.2) · [Apache-2.0](LICENSE)
 
 在自己的服务器上部署一个团队共用的工具箱。**19 个工具在浏览器内运行，11 个工具交给内网服务器处理。** 员工从同一个页面搜索工具、提交文件、下载结果，管理员可以管理账号、工具权限和审计记录。
 
-[快速安装](#快速安装) · [离线部署](#离线部署) · [安装与运维](docs/34-w09-operations.md) · [参与开发](CONTRIBUTING.md)
+**[下载全量离线包（Linux amd64，707.8 MB）](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/download/v1.0.0-rc.2/biztoolbox-oss-v1.0.0-rc.2-linux-amd64.tar.gz)** · [离线部署](#离线部署) · [源码安装](#快速安装) · [安装与运维](docs/34-w09-operations.md) · [参与开发](CONTRIBUTING.md)
 
 ## 文件在哪里处理？
 
@@ -19,7 +19,7 @@
 适用于**联网构建、全新部署**。准备 Linux amd64、Git、Python 3.12、Docker Engine 和 Compose v2。已有数据请先阅读[备份与恢复说明](docs/34-w09-operations.md#停写备份)。
 
 ```bash
-git clone --branch v1.0.0-rc.1 --depth 1 https://github.com/zyy1854-creator/BizToolbox-OSS.git
+git clone --branch v1.0.0-rc.2 --depth 1 https://github.com/zyy1854-creator/BizToolbox-OSS.git
 cd BizToolbox-OSS
 python3 scripts/ops.py install -p bizoss-source-first
 ```
@@ -32,12 +32,34 @@ python3 scripts/ops.py install -p bizoss-source-first
 
 ## 离线部署
 
-[下载 RC 制包工具和 SHA256SUMS](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/tag/v1.0.0-rc.1)。当前公开附件含源码和制包脚本，预构建镜像仍在分发审核中。
+**[下载 v1.0.0-rc.2 全量离线安装包](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/download/v1.0.0-rc.2/biztoolbox-oss-v1.0.0-rc.2-linux-amd64.tar.gz)** · [SHA256SUMS](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/download/v1.0.0-rc.2/SHA256SUMS) · [对应源码与许可](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/download/v1.0.0-rc.2/SOURCES.md)
 
-1. **联网构建机**　准备上述环境和 Docker Buildx。按发布页说明核验附件、解压并运行 `python3 -B build-kit.py`，生成带 Office 和 OCR 的安装包。
-2. **离线目标机**　转入 `output/` 中的安装包和校验文件，独立核对摘要后，按制包工具内的 `README.md` 首装。使用本次制包的摘要，旧版 R8.1 的摘要不适用。
+安装只需下载上面的 `.tar.gz` 文件。包内已包含应用和数据库镜像，Office 与 OCR 已启用，目标机无需联网构建。离线模式仅支持本地账号。
 
-离线部署仅支持本地账号。联网部署可配置[钉钉、飞书和企业微信](docs/21-w05-identity.md)。
+### 1. 准备目标机
+
+使用 Linux amd64，预装 Python 3.12、Docker Engine、Compose v2、GNU tar、sha256sum 和 curl。将安装包复制到独立、可写的空目录。以下步骤用于**全新部署**，请确认项目名 `bizoss-rc2` 未被占用。已有实例请先[备份数据](docs/34-w09-operations.md#停写备份)，不要覆盖原目录。
+
+### 2. 校验并安装
+
+在安装包所在目录用 Bash 执行以下命令。第一处摘要校验压缩包，最后一处校验包内清单。两个摘要仅适用于 RC.2，请勿套用运维手册中 R8.1 的示例值。
+
+```bash
+(
+  set -eu
+  package=biztoolbox-oss-v1.0.0-rc.2-linux-amd64.tar.gz
+  printf '%s  %s\n' 3b70d7adae509738930742d38fe34739987653b773e1466c034f996c85c68045 "$package" | sha256sum -c -
+  tar -xzf "$package"
+  cd biztoolbox-oss
+  python3 -B scripts/ops.py install -p bizoss-rc2 "$PWD" --sha256 83c873f836e4d80dc3d9965c08cae8b0253f2dc9659d6b3aa41e9beb8b616c26
+)
+```
+
+### 3. 初始化并检查服务
+
+在部署机打开安装命令输出的本地地址，从 `biztoolbox-oss/.env` 读取 `BIZ_SETUP_KEY`，创建首位管理员。进入「服务状态」，确认 API、数据库、Worker 和维护服务均正常。请妥善保管 `.env`。
+
+如需转交离线包，请一并提供[发布页](https://github.com/zyy1854-creator/BizToolbox-OSS/releases/tag/v1.0.0-rc.2)的全部 8 个附件。需要[钉钉、飞书或企业微信登录](docs/21-w05-identity.md)时，请选择[联网源码安装](#快速安装)。
 
 ## 试用前须知
 
